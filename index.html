@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Last Airport: Survival — Gizlilik Politikası / Privacy Policy</title>
-<meta name="description" content="Last Airport: Survival gizlilik politikası / privacy policy — TuncerStudio Games">
+<meta name="description" content="Last Airport: Survival — Gizlilik Politikası / Privacy Policy — TuncerStudio Games">
 <style>
 :root { --bg:#0f1420; --card:#171e2e; --text:#e6e9ef; --muted:#9aa4b5; --accent:#f5a623; --line:#2a3347; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-header { position:sticky; top:0; background:rgba(15,20,32,.95); border-bottom:1px solid var(--line); }
-.bar { max-width:860px; margin:0 auto; padding:12px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+header { position:sticky; top:0; background:rgba(15,20,32,.96); border-bottom:1px solid var(--line); z-index:2; }
+.bar { max-width:900px; margin:0 auto; padding:10px 20px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
 .bar a { color:var(--text); text-decoration:none; font-weight:600; }
-.lang button { background:none; border:1px solid var(--line); color:var(--muted); padding:6px 12px; border-radius:6px; cursor:pointer; font:inherit; }
+.lang { display:flex; gap:6px; flex-wrap:wrap; }
+.lang button { background:none; border:1px solid var(--line); color:var(--muted); padding:5px 10px; border-radius:6px; cursor:pointer; font:inherit; font-size:.9rem; }
 .lang button.on { border-color:var(--accent); color:var(--accent); }
-main { max-width:860px; margin:0 auto; padding:24px 20px 60px; }
-article { scroll-margin-top:70px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 28px 24px; }
+main { max-width:900px; margin:0 auto; padding:24px 20px 60px; }
+article { scroll-margin-top:110px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 28px 24px; }
 h1 { font-size:1.7rem; line-height:1.3; }
 h2 { font-size:1.2rem; margin-top:2rem; color:var(--accent); }
 a { color:var(--accent); }
@@ -23,6 +24,16 @@ code { background:#0b0f18; padding:1px 6px; border-radius:4px; }
 table { width:100%; border-collapse:collapse; font-size:.95rem; display:block; overflow-x:auto; }
 th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
 th { background:#0b0f18; }
+.other { margin-top:2rem; padding-top:1rem; border-top:1px solid var(--line); }
+@media (max-width:640px) {
+  article { padding:4px 16px 20px; }
+  table, tbody, tr, td { display:block; width:100%; }
+  thead { display:none; }
+  tr { border:1px solid var(--line); border-radius:8px; margin:0 0 12px; padding:6px 10px; }
+  td { border:none; padding:4px 0; }
+  td:first-child { font-weight:600; color:var(--accent); }
+  td[data-label]:not(:first-child)::before { content:attr(data-label); display:block; font-size:.8rem; color:var(--muted); }
+}
 footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 30px; }
 [hidden] { display:none !important; }
 </style>
@@ -30,13 +41,13 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <body>
 <header><div class="bar">
 <a href="https://games.tuncerbilisim.net/">TuncerStudio Games</a>
-<div class="lang"><button id="b-tr" class="on" onclick="setLang('tr')">TR</button> <button id="b-en" onclick="setLang('en')">EN</button></div>
+<div class="lang"><button id="b-tr" onclick="setLang('tr')">TR</button> <button id="b-en" onclick="setLang('en')">EN</button> <button id="b-de" onclick="setLang('de')">DE</button> <button id="b-es" onclick="setLang('es')">ES</button> <button id="b-fr" onclick="setLang('fr')">FR</button> <button id="b-pt" onclick="setLang('pt')">PT</button></div>
 </div></header>
 <main>
-<article id="tr" lang="tr">
+<article id="tr" lang="tr" hidden>
 <h1>Last Airport: Survival — Gizlilik Politikası</h1>
 <p><strong>Yürürlük tarihi:</strong> 21 Aralık 2026</p>
-<p>Bu Gizlilik Politikası, TuncerStudio ("biz") tarafından geliştirilen <strong>Last Airport: Survival</strong> mobil oyununu (Android paket adı <code>com.erenfrt.lastairport</code>), oyunun sunucularını ve oyunun web mağazasını ("Hizmet") kullanırken kişisel verilerinizin nasıl toplandığını, kullanıldığını, paylaşıldığını ve korunduğunu açıklar. Hizmeti kullanarak bu politikayı okuduğunuzu kabul etmiş olursunuz.</p>
+<p>Bu Gizlilik Politikası, TuncerStudio ("biz") tarafından geliştirilen <strong>Last Airport: Survival</strong> mobil oyununu (Android paket adı <code>com.erenfrt.lastairport</code>), oyunun sunucularını ve oyunun web mağazasını ("Hizmet") kullanırken kişisel verilerinizin nasıl toplandığını, kullanıldığını, paylaşıldığını ve korunduğunu açıklar. Hizmeti kullanarak bu politikayı okuduğunuzu kabul etmiş olursunuz. Hizmetin kullanım kuralları için <a href="sartlar.html">Hizmet Şartları</a>'na bakın.</p>
 <p>Veri sorumlusu: <strong>TuncerStudio</strong> — İletişim: <strong>tuncerstudio@gmail.com</strong></p>
 <h2>1. Topladığımız veriler</h2>
 <p><strong>Hesap verileri</strong></p>
@@ -50,14 +61,19 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <ul>
 <li>İlerlemeniz: binalar, kaynaklar, kahramanlar, birlikler, araştırmalar, envanter, VIP seviyesi, etkinlik ve sıralama sonuçları.</li>
 <li>Oyun içinde yaptığınız işlemlerin kayıtları (hile ve hataların tespiti için sunucu tarafında doğrulanır).</li>
+<li>Kullandığınız hediye kodları, etkinlik katılımlarınız, sunucu transferi ve birleştirme kayıtları.</li>
+<li>Oyun ayarlarınız: dil, bildirim tercihleri, sohbet gizlilik ayarları, harcama hatırlatıcısı.</li>
 </ul>
 <p><strong>İletişim içerikleri</strong></p>
 <ul>
 <li>Dünya, ittifak, grup ve özel sohbet mesajları, oyun içi posta, ittifak duyuruları.</li>
-<li>Gönderdiğiniz veya hakkınızda yapılan şikâyetler, engelleme listeniz.</li>
+<li>Arkadaş listeniz, arkadaşlık istekleri, grup üyelikleri ve engelleme listeniz.</li>
+<li>Gönderdiğiniz veya hakkınızda yapılan şikâyetler, moderasyon kararları ve itirazlar.</li>
+<li>Sohbet çeviri ayarlarınız ve çeviri için gönderilen mesaj metinleri.</li>
 </ul>
 <p><strong>Satın alma verileri</strong></p>
 <ul>
+<li>Satın alma geçmişiniz, abonelik ve süreli kart durumunuz, iade ve ters ibraz kayıtları.</li>
 <li>Google Play üzerinden yapılan satın almalarda sipariş numarası, satın alma jetonu, ürün, tarih ve tutar. Kart veya banka bilgileriniz bize ulaşmaz; ödemeyi Google işler.</li>
 <li>Web mağazasında: oyuncu kimliğiniz, giriş için oyun içi postanıza gönderilen tek kullanımlık 6 haneli kod, satın alınan ürün ve tutar. Ödeme, ödeme hizmeti sağlayıcısı tarafından işlenir; kart bilgilerinizi saklamayız.</li>
 </ul>
@@ -67,10 +83,65 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </ul>
 <p><strong>Destek yazışmaları</strong></p>
 <ul>
+<li>Oyun içi destek talepleriniz, talep numarası, eklediğiniz fotoğraf ve videolar ile talebe otomatik eklenen hesap, sunucu ve cihaz bilgileri.</li>
 <li>Bize e-posta ile yazdığınızda e-posta adresiniz ve yazışmanın içeriği.</li>
 </ul>
-<p>Oyun şu anda <strong>reklam göstermez</strong> ve <strong>üçüncü taraf reklam ya da analiz yazılımı (SDK) içermez</strong>. Konum, rehber, kamera, mikrofon veya fotoğraflarınıza erişmeyiz.</p>
-<h2>2. Verileri neden kullanırız</h2>
+<p><strong>Profil fotoğrafı</strong></p>
+<ul>
+<li>Yüklemeyi seçerseniz profil fotoğrafınız (ayrıntılar 2. bölümde).</li>
+</ul>
+<p>Oyun şu anda <strong>reklam göstermez</strong> ve <strong>üçüncü taraf reklam ya da analiz yazılımı (SDK) içermez</strong>. Hangi cihaz izinlerinin neden istendiği 2. bölümde açıklanmıştır.</p>
+<h2>2. Cihaz izinleri, fotoğraflar ve profil fotoğrafı</h2>
+<p>Oyun yalnızca bir özelliği kullanmak istediğinizde ilgili izni ister. İzni vermezseniz o özellik dışında oyunu oynamaya devam edebilirsiniz. İzinleri istediğiniz zaman telefonunuzun <strong>Ayarlar &gt; Uygulamalar &gt; Last Airport: Survival &gt; İzinler</strong> bölümünden geri alabilirsiniz.</p>
+<table>
+<thead>
+<tr>
+<th>İzin</th>
+<th>Ne zaman istenir</th>
+<th>Ne için kullanılır</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>İnternet ve ağ durumu</td>
+<td>Her zaman (izin penceresi çıkmaz)</td>
+<td>Oyun sunucusuna bağlanmak, ilerlemenizi kaydetmek, sohbet ve satın almalar</td>
+</tr>
+<tr>
+<td>Fotoğraflar ve medya (galeri)</td>
+<td>Profil fotoğrafı seçerken veya destek talebine fotoğraf ya da video eklerken</td>
+<td>Yalnızca <strong>sizin seçtiğiniz</strong> fotoğrafı veya videoyu almak. Android 13 ve üzerinde sistemin fotoğraf seçicisi kullanılır; oyun galerinizin tamamını göremez. Eski Android sürümlerinde depolama/medya okuma izni istenir, ancak yine yalnızca seçtiğiniz dosya okunur.</td>
+</tr>
+<tr>
+<td>Kamera</td>
+<td>Yalnızca profil fotoğrafını "Fotoğraf çek" seçeneğiyle çekmek isterseniz</td>
+<td>O an çektiğiniz tek fotoğrafı almak. Kamera arka planda hiçbir zaman çalıştırılmaz.</td>
+</tr>
+<tr>
+<td>Bildirimler</td>
+<td>İlk bildirim ayarında (Android 13 ve üzeri)</td>
+<td>Bina/araştırma tamamlanması, saldırı uyarısı, etkinlik ve sohbet bildirimleri. Hangi bildirimleri alacağınızı oyun içi ayarlardan seçebilirsiniz.</td>
+</tr>
+<tr>
+<td>Google Play faturalandırma</td>
+<td>Satın alma yaparken</td>
+<td>Google Play üzerinden ödeme ve satın alma doğrulaması</td>
+</tr>
+</tbody>
+</table>
+<p>Oyun <strong>konumunuza, rehberinize, mikrofonunuza, arama kayıtlarınıza, SMS'lerinize veya diğer uygulamalarınıza erişmez.</strong> Galerinizdeki fotoğrafları kendi başına taramaz, listelemez veya yüklemez.</p>
+<p><strong>Profil fotoğrafı nasıl işlenir</strong></p>
+<ul>
+<li><strong>Ne alınır:</strong> Yalnızca profil fotoğrafı olarak seçtiğiniz tek görsel. Görsel cihazınızda kırpılır ve küçültülür; yüklenmeden önce fotoğrafın içindeki konum, cihaz modeli, çekim tarihi gibi gizli bilgiler (EXIF meta verileri) silinir.</li>
+<li><strong>Nerede saklanır:</strong> Sunucularımızda, hesabınıza bağlı olarak saklanır.</li>
+<li><strong>Kimler görür:</strong> Profil fotoğrafınız avatarınızın yerine kullanılır; profilinizde, sohbette, ittifak listelerinde, sıralamalarda ve haritada <strong>diğer oyuncular tarafından görülebilir.</strong> Görmesini istemediğiniz bir fotoğrafı yüklemeyin.</li>
+<li><strong>Denetim:</strong> Fotoğraflar otomatik ve/veya ekibimiz tarafından manuel olarak incelenebilir. Oyuncular uygunsuz fotoğrafları şikâyet edebilir. Hizmet Şartları'na aykırı (ör. çıplaklık, şiddet, nefret, başkasına ait yüz veya kişisel bilgi) fotoğraflar bildirimsiz kaldırılır ve hesabınıza yaptırım uygulanabilir.</li>
+<li><strong>Ne kadar saklanır:</strong> Fotoğrafınız siz değiştirene veya kaldırana kadar saklanır. Değiştirdiğiniz veya kaldırdığınız eski fotoğraf en geç 30 gün içinde sunuculardan silinir. Şikâyet edilen bir fotoğraf inceleme sonuçlanana kadar saklanabilir.</li>
+<li><strong>Silme:</strong> Profil fotoğrafınızı istediğiniz an kaldırıp hazır avatarlardan birine dönebilirsiniz. Hesabınız silindiğinde fotoğrafınız da silinir.</li>
+<li><strong>Başka amaçla kullanılmaz:</strong> Fotoğrafınızı yüz tanıma, reklam veya yapay zekâ eğitimi için kullanmayız ve satmayız.</li>
+</ul>
+<p><strong>Destek taleplerine eklenen fotoğraf ve videolar</strong> yalnızca talebinizi çözmek için destek ekibimiz tarafından görülür, diğer oyunculara gösterilmez ve talep kapandıktan sonra en fazla 1 yıl saklanır.</p>
+<h2>3. Verileri neden kullanırız</h2>
 <table>
 <thead>
 <tr>
@@ -100,8 +171,20 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <td>Meşru menfaat</td>
 </tr>
 <tr>
+<td>Seçtiğiniz profil fotoğrafını saklamak ve diğer oyunculara göstermek</td>
+<td>Sözleşmenin ifası (fotoğrafı kendi isteğinizle yüklersiniz)</td>
+</tr>
+<tr>
+<td>Profil fotoğraflarını uygunsuz içeriğe karşı denetlemek</td>
+<td>Meşru menfaat</td>
+</tr>
+<tr>
 <td>Destek taleplerinizi yanıtlamak</td>
 <td>Sözleşmenin ifası, meşru menfaat</td>
+</tr>
+<tr>
+<td>Yeni cihazdan girişte güvenlik bildirimi göndermek</td>
+<td>Meşru menfaat</td>
 </tr>
 <tr>
 <td>Bildirim göndermek</td>
@@ -113,44 +196,51 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tr>
 </tbody>
 </table>
-<h2>3. Diğer oyuncuların görebildikleri</h2>
-<p>Oyuncu adınız, avatarınız, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.</p>
-<h2>4. Verileri kimlerle paylaşırız</h2>
-<p>Kişisel verilerinizi <strong>satmayız</strong>. Yalnızca aşağıdaki durumlarda, gerektiği kadar paylaşırız:
-- <strong>Google:</strong> Google Play satın almalarının doğrulanması ve Google ile oturum açma için.
-- <strong>Barındırma ve altyapı sağlayıcıları:</strong> Oyun sunucularımızın ve veritabanımızın çalıştığı hizmetler.
-- <strong>Ödeme hizmeti sağlayıcısı:</strong> Web mağazasındaki ödemelerin işlenmesi için.
-- <strong>Çeviri hizmeti:</strong> Sohbette çeviri özelliğini kullandığınızda yalnızca çevrilecek mesaj metni.
-- <strong>Yetkili kurumlar:</strong> Yasal bir zorunluluk olduğunda veya haklarımızı ve oyuncularımızı korumak için gerektiğinde.</p>
+<h2>4. Diğer oyuncuların görebildikleri</h2>
+<p>Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, ekibimizin yanında <strong>gönüllü oyuncu moderatörler</strong> de inceleme amacıyla görebilir. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.</p>
+<h2>5. Verileri kimlerle paylaşırız</h2>
+<p>Kişisel verilerinizi <strong>satmayız</strong>. Yalnızca aşağıdaki durumlarda, gerektiği kadar paylaşırız:</p>
+<ul>
+<li><strong>Google:</strong> Google Play satın almalarının doğrulanması ve Google ile oturum açma için.</li>
+<li><strong>Barındırma ve altyapı sağlayıcıları:</strong> Oyun sunucularımızın ve veritabanımızın çalıştığı hizmetler.</li>
+<li><strong>Ödeme hizmeti sağlayıcısı:</strong> Web mağazasındaki ödemelerin işlenmesi için.</li>
+<li><strong>Görsel denetim hizmeti:</strong> Kullanılması halinde, uygunsuz içerik kontrolü için yalnızca yüklediğiniz profil fotoğrafı.</li>
+<li><strong>Çeviri hizmeti:</strong> Sohbette çeviri özelliğini kullandığınızda yalnızca çevrilecek mesaj metni.</li>
+<li><strong>Yetkili kurumlar:</strong> Yasal bir zorunluluk olduğunda veya haklarımızı ve oyuncularımızı korumak için gerektiğinde.</li>
+</ul>
 <p>Hizmet sağlayıcılarımız verileri yalnızca bizim talimatımızla ve bu politikayla uyumlu şekilde işler.</p>
-<h2>5. Yurt dışına aktarım</h2>
+<h2>6. Yurt dışına aktarım</h2>
 <p>Sunucularımız ve hizmet sağlayıcılarımız Türkiye dışında bulunabilir. Bu durumda verileriniz, KVKK ve GDPR'nin öngördüğü güvencelere (örneğin standart sözleşme hükümleri) uygun şekilde aktarılır.</p>
-<h2>6. Saklama süreleri</h2>
+<h2>7. Saklama süreleri</h2>
 <ul>
 <li>Hesap ve oyun verileri hesabınız var olduğu sürece saklanır.</li>
 <li>Hesap silme talebinden sonra 30 günlük bir bekleme süresi vardır; bu sürede talebinizi iptal edebilirsiniz. Süre dolunca hesap ve oyun verileriniz en geç 30 gün içinde silinir veya anonim hale getirilir.</li>
 <li>Satın alma ve fatura kayıtları ilgili mevzuatın öngördüğü süre boyunca saklanır.</li>
+<li>Sunucu ve ittifak sohbeti mesajları 30 gün, özel mesajlar 90 gün saklanır. Şikâyet edilen mesajlar inceleme sonuçlanana kadar silinmez.</li>
+<li>Profil fotoğrafı siz değiştirene veya kaldırana kadar; eski fotoğraf en geç 30 gün içinde silinir.</li>
+<li>Destek talepleri ve ekleri, talep kapandıktan sonra en fazla 1 yıl saklanır.</li>
 <li>Şikâyet ve yaptırım kayıtları, kötüye kullanımın tekrarını önlemek için en fazla 1 yıl saklanır.</li>
 <li>Teknik ve güvenlik kayıtları en fazla 90 gün saklanır.</li>
 </ul>
-<h2>7. Güvenlik</h2>
+<h2>8. Güvenlik</h2>
 <p>Sunucuyla bağlantı şifreli (HTTPS) yapılır, gizli anahtarlar özetlenerek saklanır, her yeni girişte önceki cihazın oturumu kapatılır ve verilere erişim sınırlandırılır. Hiçbir sistem tamamen güvenli olmasa da verilerinizi korumak için makul teknik ve idari önlemleri alırız.</p>
-<h2>8. Çocuklar</h2>
+<h2>9. Çocuklar</h2>
 <p>Hizmet 13 yaşın altındaki çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek kişisel veri toplamayız. Ülkenizde dijital hizmetler için daha yüksek bir yaş sınırı varsa o sınır geçerlidir. 13 yaşından küçük bir çocuğun bize veri verdiğini düşünüyorsanız bize yazın, verileri sileriz.</p>
-<h2>9. Haklarınız</h2>
+<h2>10. Haklarınız</h2>
 <p>6698 sayılı KVKK'nın 11. maddesi ve (AB/AEA'da bulunuyorsanız) GDPR kapsamında şu haklara sahipsiniz: verilerinizin işlenip işlenmediğini öğrenme, verilerinize erişme ve kopyasını alma, düzeltilmesini veya silinmesini isteme, işlemenin kısıtlanmasını isteme veya itiraz etme, verilerinizin taşınmasını isteme, verdiğiniz rızayı geri alma ve ilgili veri koruma otoritesine (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunma.</p>
 <p>Talepleriniz için <strong>tuncerstudio@gmail.com</strong> adresine oyuncu kimliğinizle birlikte yazın. Kimliğinizi doğruladıktan sonra en geç 30 gün içinde yanıt veririz.</p>
-<h2>10. Hesabınızı silme</h2>
-<p>Hesap silme talebini oyun içinde <strong>Ayarlar &gt; Kullanıcı Merkezi &gt; Hesap Silme</strong> bölümünden veya oyunu yüklemeden, <strong>tuncerstudio@gmail.com</strong> adresine "Hesap silme talebi" konulu ve oyuncu kimliğinizi içeren bir e-posta göndererek iletebilirsiniz. Talep, destek ekibimizce doğrulanıp onaylandıktan sonra 30 günlük bekleme süresi başlar. Hesap silindiğinde ilerlemeniz, satın aldığınız içerikler ve oyun içi para birimleri kalıcı olarak kaybolur ve geri getirilemez.</p>
-<h2>11. Bu politikadaki değişiklikler</h2>
+<h2>11. Hesabınızı silme</h2>
+<p>Hesap silme talebini oyun içinde <strong>Ayarlar &gt; Kullanıcı Merkezi &gt; Hesap Silme</strong> bölümünden veya oyunu yüklemeden, <strong>tuncerstudio@gmail.com</strong> adresine "Hesap silme talebi" konulu ve oyuncu kimliğinizi içeren bir e-posta göndererek iletebilirsiniz. Talep, destek ekibimizce doğrulanıp onaylandıktan sonra 30 günlük bekleme süresi başlar. Hesap silindiğinde ilerlemeniz, satın aldığınız içerikler ve oyun içi para birimleri kalıcı olarak kaybolur ve geri getirilemez. Satın alma kayıtları yasal saklama süresi boyunca, yaptırım kayıtları ise kötüye kullanımın tekrarını önlemek için yukarıdaki sürelerle sınırlı olarak saklanabilir.</p>
+<h2>12. Bu politikadaki değişiklikler</h2>
 <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikleri oyun içinde duyururuz. Güncel sürüm her zaman bu sayfada yayımlanır ve en üstteki yürürlük tarihi güncellenir.</p>
-<h2>12. İletişim</h2>
+<h2>13. İletişim</h2>
 <p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#tr">Hizmet Şartları →</a></p>
 </article>
 <article id="en" lang="en" hidden>
 <h1>Last Airport: Survival — Privacy Policy</h1>
 <p><strong>Effective date:</strong> December 21, 2026</p>
-<p>This Privacy Policy explains how TuncerStudio ("we", "us") collects, uses, shares and protects your personal data when you use the <strong>Last Airport: Survival</strong> mobile game (Android package <code>com.erenfrt.lastairport</code>), its game servers and its web store (the "Service"). By using the Service you acknowledge that you have read this policy.</p>
+<p>This Privacy Policy explains how TuncerStudio ("we", "us") collects, uses, shares and protects your personal data when you use the <strong>Last Airport: Survival</strong> mobile game (Android package <code>com.erenfrt.lastairport</code>), its game servers and its web store (the "Service"). By using the Service you acknowledge that you have read this policy. For the rules of using the Service, see the <a href="sartlar.html">Terms of Service</a>.</p>
 <p>Data controller: <strong>TuncerStudio</strong> — Contact: <strong>tuncerstudio@gmail.com</strong></p>
 <h2>1. Data we collect</h2>
 <p><strong>Account data</strong></p>
@@ -164,14 +254,19 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <ul>
 <li>Your progress: buildings, resources, heroes, troops, research, inventory, VIP level, event and ranking results.</li>
 <li>Records of actions you take in the game (validated on the server to detect cheating and bugs).</li>
+<li>Gift codes you redeem, your event participation, and server transfer and merge records.</li>
+<li>Your game settings: language, notification preferences, chat privacy settings, spending reminder.</li>
 </ul>
 <p><strong>Communications</strong></p>
 <ul>
 <li>World, alliance, group and private chat messages, in-game mail and alliance announcements.</li>
-<li>Reports you send or that are made about you, and your block list.</li>
+<li>Your friend list, friend requests, group memberships and block list.</li>
+<li>Reports you send or that are made about you, moderation decisions and appeals.</li>
+<li>Your chat translation settings and the message texts sent for translation.</li>
 </ul>
 <p><strong>Purchase data</strong></p>
 <ul>
+<li>Your purchase history, subscription and timed-card status, refund and chargeback records.</li>
 <li>For Google Play purchases: order number, purchase token, product, date and amount. Your card or bank details never reach us; Google processes the payment.</li>
 <li>In the web store: your player ID, the one-time 6-digit login code sent to your in-game mail, and the product and amount purchased. Payments are processed by a payment service provider; we do not store your card details.</li>
 </ul>
@@ -181,10 +276,65 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </ul>
 <p><strong>Support correspondence</strong></p>
 <ul>
+<li>Your in-game support tickets, ticket number, the photos and videos you attach, and the account, server and device information added to the ticket automatically.</li>
 <li>Your email address and the content of your messages when you email us.</li>
 </ul>
-<p>The game currently <strong>shows no ads</strong> and <strong>contains no third-party advertising or analytics SDKs</strong>. We do not access your location, contacts, camera, microphone or photos.</p>
-<h2>2. How we use your data</h2>
+<p><strong>Profile picture</strong></p>
+<ul>
+<li>Your profile picture, if you choose to upload one (details in section 2).</li>
+</ul>
+<p>The game currently <strong>shows no ads</strong> and <strong>contains no third-party advertising or analytics SDKs</strong>. Which device permissions are requested and why is explained in section 2.</p>
+<h2>2. Device permissions, photos and profile picture</h2>
+<p>The game asks for a permission only when you want to use the feature that needs it. If you refuse, you can keep playing without that feature. You can revoke permissions at any time in your phone's <strong>Settings &gt; Apps &gt; Last Airport: Survival &gt; Permissions</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>When it is requested</th>
+<th>What it is used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet and network state</td>
+<td>Always (no permission prompt)</td>
+<td>Connecting to the game server, saving your progress, chat and purchases</td>
+</tr>
+<tr>
+<td>Photos and media (gallery)</td>
+<td>When you choose a profile picture or attach a photo or video to a support ticket</td>
+<td>Getting <strong>only the photo or video you select</strong>. On Android 13 and later the system photo picker is used, so the game cannot see your whole gallery. On older Android versions a storage/media read permission is requested, but still only the file you select is read.</td>
+</tr>
+<tr>
+<td>Camera</td>
+<td>Only if you take a profile picture with the "Take photo" option</td>
+<td>Getting the single photo you take at that moment. The camera never runs in the background.</td>
+</tr>
+<tr>
+<td>Notifications</td>
+<td>At the first notification setting (Android 13 and later)</td>
+<td>Building/research completion, attack alerts, event and chat notifications. You can choose which notifications you get in the game settings.</td>
+</tr>
+<tr>
+<td>Google Play billing</td>
+<td>When you make a purchase</td>
+<td>Payment and purchase verification through Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>The game <strong>does not access your location, contacts, microphone, call logs, SMS or other apps.</strong> It never scans, lists or uploads photos from your gallery on its own.</p>
+<p><strong>How your profile picture is handled</strong></p>
+<ul>
+<li><strong>What is collected:</strong> Only the single image you choose as your profile picture. The image is cropped and resized on your device, and hidden information inside the photo such as location, device model and capture date (EXIF metadata) is removed before upload.</li>
+<li><strong>Where it is stored:</strong> On our servers, linked to your account.</li>
+<li><strong>Who can see it:</strong> Your profile picture replaces your avatar and <strong>is visible to other players</strong> on your profile, in chat, in alliance lists, in rankings and on the map. Do not upload a photo you do not want others to see.</li>
+<li><strong>Moderation:</strong> Photos may be reviewed automatically and/or manually by our team. Players can report inappropriate photos. Photos that break the Terms of Service (e.g. nudity, violence, hate, someone else's face or personal information) are removed without notice and your account may be sanctioned.</li>
+<li><strong>How long it is kept:</strong> Your photo is kept until you change or remove it. An old photo you replaced or removed is deleted from our servers within 30 days. A reported photo may be kept until the review is finished.</li>
+<li><strong>Deletion:</strong> You can remove your profile picture at any time and go back to one of the built-in avatars. When your account is deleted, your photo is deleted too.</li>
+<li><strong>No other use:</strong> We do not use your photo for face recognition, advertising or AI training, and we do not sell it.</li>
+</ul>
+<p><strong>Photos and videos attached to support tickets</strong> are seen only by our support team to resolve your ticket, are never shown to other players, and are kept for up to 1 year after the ticket is closed.</p>
+<h2>3. How we use your data</h2>
 <table>
 <thead>
 <tr>
@@ -214,8 +364,20 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <td>Legitimate interest</td>
 </tr>
 <tr>
+<td>Storing the profile picture you choose and showing it to other players</td>
+<td>Performance of a contract (you upload it by your own choice)</td>
+</tr>
+<tr>
+<td>Checking profile pictures for inappropriate content</td>
+<td>Legitimate interest</td>
+</tr>
+<tr>
 <td>Answering your support requests</td>
 <td>Performance of a contract, legitimate interest</td>
+</tr>
+<tr>
+<td>Sending a security notice when you log in from a new device</td>
+<td>Legitimate interest</td>
 </tr>
 <tr>
 <td>Sending notifications</td>
@@ -227,54 +389,841 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tr>
 </tbody>
 </table>
-<h2>3. What other players can see</h2>
-<p>Your player name, avatar, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Please do not share personal information (phone, address, email, etc.) in chat.</p>
-<h2>4. Who we share data with</h2>
-<p>We <strong>do not sell</strong> your personal data. We share it only where needed, with:
-- <strong>Google:</strong> to verify Google Play purchases and for Google sign-in.
-- <strong>Hosting and infrastructure providers:</strong> the services that run our game servers and database.
-- <strong>Payment service provider:</strong> to process web store payments.
-- <strong>Translation service:</strong> only the text of a message, when you use the chat translation feature.
-- <strong>Authorities:</strong> when legally required, or when necessary to protect our rights and our players.</p>
+<h2>4. What other players can see</h2>
+<p>Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team and by <strong>volunteer player moderators</strong>. When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.</p>
+<h2>5. Who we share data with</h2>
+<p>We <strong>do not sell</strong> your personal data. We share it only where needed, with:</p>
+<ul>
+<li><strong>Google:</strong> to verify Google Play purchases and for Google sign-in.</li>
+<li><strong>Hosting and infrastructure providers:</strong> the services that run our game servers and database.</li>
+<li><strong>Payment service provider:</strong> to process web store payments.</li>
+<li><strong>Image moderation service:</strong> if used, only the profile picture you upload, to check it for inappropriate content.</li>
+<li><strong>Translation service:</strong> only the text of a message, when you use the chat translation feature.</li>
+<li><strong>Authorities:</strong> when legally required, or when necessary to protect our rights and our players.</li>
+</ul>
 <p>Our service providers process data only on our instructions and in line with this policy.</p>
-<h2>5. International transfers</h2>
+<h2>6. International transfers</h2>
 <p>Our servers and service providers may be located outside Türkiye or your country. In that case your data is transferred with the safeguards required by KVKK and the GDPR (such as standard contractual clauses).</p>
-<h2>6. Retention</h2>
+<h2>7. Retention</h2>
 <ul>
 <li>Account and game data are kept for as long as your account exists.</li>
 <li>After an account deletion request there is a 30-day waiting period during which you can cancel the request. After that, your account and game data are deleted or anonymised within 30 days.</li>
 <li>Purchase and billing records are kept for the period required by law.</li>
+<li>Server and alliance chat messages are kept for 30 days, private messages for 90 days. Reported messages are not deleted until the review is finished.</li>
+<li>Profile picture: until you change or remove it; an old photo is deleted within 30 days.</li>
+<li>Support tickets and their attachments are kept for up to 1 year after the ticket is closed.</li>
 <li>Report and sanction records are kept for up to 1 year to prevent repeated abuse.</li>
 <li>Technical and security logs are kept for up to 90 days.</li>
 </ul>
-<h2>7. Security</h2>
+<h2>8. Security</h2>
 <p>Connections to our server are encrypted (HTTPS), secret keys are stored hashed, the previous device's session is ended at every new login, and access to data is restricted. No system is perfectly secure, but we take reasonable technical and organisational measures to protect your data.</p>
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>The Service is not directed to children under 13, and we do not knowingly collect personal data from children under 13. If your country sets a higher age for digital services, that age applies. If you believe a child under 13 has given us data, contact us and we will delete it.</p>
-<h2>9. Your rights</h2>
+<h2>10. Your rights</h2>
 <p>Under Article 11 of Turkish Law No. 6698 (KVKK) and, if you are in the EU/EEA, the GDPR, you have the right to: learn whether your data is processed, access and get a copy of your data, request correction or deletion, request restriction of or object to processing, request data portability, withdraw consent, and complain to the relevant data protection authority (in Türkiye, the Personal Data Protection Authority).</p>
 <p>To make a request, email <strong>tuncerstudio@gmail.com</strong> with your player ID. We will respond within 30 days after verifying your identity.</p>
-<h2>10. Deleting your account</h2>
-<p>You can request account deletion in the game under <strong>Settings &gt; User Center &gt; Delete Account</strong>, or without installing the game by emailing <strong>tuncerstudio@gmail.com</strong> with the subject "Account deletion request" and your player ID. After our support team verifies and approves the request, a 30-day waiting period begins. When your account is deleted, your progress, purchased content and in-game currencies are permanently lost and cannot be restored.</p>
-<h2>11. Changes to this policy</h2>
+<h2>11. Deleting your account</h2>
+<p>You can request account deletion in the game under <strong>Settings &gt; User Center &gt; Delete Account</strong>, or without installing the game by emailing <strong>tuncerstudio@gmail.com</strong> with the subject "Account deletion request" and your player ID. After our support team verifies and approves the request, a 30-day waiting period begins. When your account is deleted, your progress, purchased content and in-game currencies are permanently lost and cannot be restored. Purchase records may be kept for the legally required period, and sanction records for the periods above to prevent repeated abuse.</p>
+<h2>12. Changes to this policy</h2>
 <p>We may update this policy from time to time. We will announce significant changes in the game. The current version is always published on this page, with the effective date at the top updated.</p>
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#en">Terms of Service →</a></p>
+</article>
+<article id="de" lang="de" hidden>
+<h1>Last Airport: Survival — Datenschutzerklärung</h1>
+<p><strong>Gültig ab:</strong> 21. Dezember 2026</p>
+<p>Diese Datenschutzerklärung erläutert, wie TuncerStudio („wir“, „uns“) Ihre personenbezogenen Daten erhebt, verwendet, weitergibt und schützt, wenn Sie das Mobilspiel <strong>Last Airport: Survival</strong> (Android-Paket <code>com.erenfrt.lastairport</code>), seine Spielserver und seinen Webshop (der „Dienst“) nutzen. Mit der Nutzung des Dienstes bestätigen Sie, diese Erklärung gelesen zu haben. Die Regeln zur Nutzung des Dienstes finden Sie in den <a href="sartlar.html">Nutzungsbedingungen</a>.</p>
+<p>Verantwortlicher: <strong>TuncerStudio</strong> — Kontakt: <strong>tuncerstudio@gmail.com</strong></p>
+<h2>1. Welche Daten wir erheben</h2>
+<p><strong>Kontodaten</strong></p>
+<ul>
+<li>Die vom Spiel erzeugte 10-stellige Spieler-ID und Charakter-IDs.</li>
+<li>Der geheime Schlüssel Ihres Gastkontos, der auf Ihrem Gerät gespeichert ist. Unser Server speichert nur einen nicht umkehrbaren Hash dieses Schlüssels.</li>
+<li>Wenn Sie Ihr Konto mit Google verknüpfen, die Kontokennung, die Google uns übermittelt. Ihr Google-Passwort sehen wir nie.</li>
+<li>Der von Ihnen gewählte Spielername, Avatar sowie Allianzname und -kürzel.</li>
+</ul>
+<p><strong>Spieldaten</strong></p>
+<ul>
+<li>Ihr Fortschritt: Gebäude, Ressourcen, Helden, Truppen, Forschung, Inventar, VIP-Stufe, Event- und Ranglistenergebnisse.</li>
+<li>Aufzeichnungen Ihrer Aktionen im Spiel (serverseitig geprüft, um Cheats und Fehler zu erkennen).</li>
+<li>Eingelöste Geschenkcodes, Ihre Event-Teilnahmen sowie Aufzeichnungen zu Servertransfers und Serverzusammenlegungen.</li>
+<li>Ihre Spieleinstellungen: Sprache, Benachrichtigungen, Chat-Privatsphäre, Ausgabenerinnerung.</li>
+</ul>
+<p><strong>Kommunikation</strong></p>
+<ul>
+<li>Welt-, Allianz-, Gruppen- und Privatchat-Nachrichten, Spielpost und Allianzankündigungen.</li>
+<li>Ihre Freundesliste, Freundschaftsanfragen, Gruppenmitgliedschaften und Blockierliste.</li>
+<li>Meldungen, die Sie senden oder die über Sie eingehen, Moderationsentscheidungen und Einsprüche.</li>
+<li>Ihre Chat-Übersetzungseinstellungen und die zur Übersetzung gesendeten Nachrichtentexte.</li>
+</ul>
+<p><strong>Kaufdaten</strong></p>
+<ul>
+<li>Ihr Kaufverlauf, Abo- und Zeitkartenstatus, Erstattungs- und Rückbuchungsdaten.</li>
+<li>Bei Käufen über Google Play: Bestellnummer, Kauftoken, Produkt, Datum und Betrag. Ihre Karten- oder Bankdaten erreichen uns nicht; Google wickelt die Zahlung ab.</li>
+<li>Im Webshop: Ihre Spieler-ID, der einmalige 6-stellige Anmeldecode, der an Ihre Spielpost gesendet wird, sowie gekauftes Produkt und Betrag. Zahlungen wickelt ein Zahlungsdienstleister ab; wir speichern keine Kartendaten.</li>
+</ul>
+<p><strong>Technische Daten</strong></p>
+<ul>
+<li>IP-Adresse, Gerätemodell, Betriebssystem und Version, Spielversion, Sprach- und Regionseinstellung, Anmeldezeiten, Sitzungstokens und Fehlerprotokolle.</li>
+</ul>
+<p><strong>Support-Korrespondenz</strong></p>
+<ul>
+<li>Ihre Support-Anfragen im Spiel, die Ticketnummer, angehängte Fotos und Videos sowie automatisch hinzugefügte Konto-, Server- und Geräteinformationen.</li>
+<li>Ihre E-Mail-Adresse und der Inhalt Ihrer Nachrichten, wenn Sie uns per E-Mail schreiben.</li>
+</ul>
+<p><strong>Profilbild</strong></p>
+<ul>
+<li>Ihr Profilbild, falls Sie eines hochladen (Details in Abschnitt 2).</li>
+</ul>
+<p>Das Spiel <strong>zeigt derzeit keine Werbung</strong> und <strong>enthält keine Werbe- oder Analyse-SDKs von Drittanbietern</strong>. Welche Geräteberechtigungen warum angefragt werden, erklärt Abschnitt 2.</p>
+<h2>2. Geräteberechtigungen, Fotos und Profilbild</h2>
+<p>Das Spiel fragt eine Berechtigung nur dann an, wenn Sie die Funktion nutzen möchten, die sie benötigt. Lehnen Sie ab, können Sie ohne diese Funktion weiterspielen. Berechtigungen können Sie jederzeit unter <strong>Einstellungen &gt; Apps &gt; Last Airport: Survival &gt; Berechtigungen</strong> auf Ihrem Telefon widerrufen.</p>
+<table>
+<thead>
+<tr>
+<th>Berechtigung</th>
+<th>Wann sie angefragt wird</th>
+<th>Wofür sie verwendet wird</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet und Netzwerkstatus</td>
+<td>Immer (keine Abfrage)</td>
+<td>Verbindung zum Spielserver, Speichern des Fortschritts, Chat und Käufe</td>
+</tr>
+<tr>
+<td>Fotos und Medien (Galerie)</td>
+<td>Wenn Sie ein Profilbild auswählen oder einer Support-Anfrage ein Foto oder Video anhängen</td>
+<td>Nur das <strong>von Ihnen ausgewählte</strong> Foto oder Video erhalten. Ab Android 13 wird die Fotoauswahl des Systems verwendet; das Spiel sieht Ihre Galerie nicht vollständig. Bei älteren Android-Versionen wird eine Speicher-/Medien-Leseberechtigung angefragt, gelesen wird aber nur die ausgewählte Datei.</td>
+</tr>
+<tr>
+<td>Kamera</td>
+<td>Nur wenn Sie ein Profilbild mit „Foto aufnehmen“ erstellen</td>
+<td>Das eine Foto erhalten, das Sie in dem Moment aufnehmen. Die Kamera läuft nie im Hintergrund.</td>
+</tr>
+<tr>
+<td>Benachrichtigungen</td>
+<td>Bei der ersten Benachrichtigungseinstellung (ab Android 13)</td>
+<td>Abschluss von Bau/Forschung, Angriffswarnungen, Event- und Chat-Benachrichtigungen. Welche Sie erhalten, wählen Sie in den Spieleinstellungen.</td>
+</tr>
+<tr>
+<td>Google-Play-Abrechnung</td>
+<td>Beim Kauf</td>
+<td>Zahlung und Kaufprüfung über Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>Das Spiel <strong>greift nicht auf Ihren Standort, Ihre Kontakte, Ihr Mikrofon, Anrufprotokolle, SMS oder andere Apps zu.</strong> Es durchsucht, listet oder lädt nie selbstständig Fotos aus Ihrer Galerie hoch.</p>
+<p><strong>Wie Ihr Profilbild verarbeitet wird</strong></p>
+<ul>
+<li><strong>Was erhoben wird:</strong> Nur das eine Bild, das Sie als Profilbild auswählen. Es wird auf Ihrem Gerät zugeschnitten und verkleinert; versteckte Angaben im Foto wie Standort, Gerätemodell und Aufnahmedatum (EXIF-Metadaten) werden vor dem Hochladen entfernt.</li>
+<li><strong>Wo es gespeichert wird:</strong> Auf unseren Servern, verknüpft mit Ihrem Konto.</li>
+<li><strong>Wer es sieht:</strong> Ihr Profilbild ersetzt Ihren Avatar und <strong>ist für andere Spieler sichtbar</strong> – im Profil, im Chat, in Allianzlisten, Ranglisten und auf der Karte. Laden Sie kein Foto hoch, das andere nicht sehen sollen.</li>
+<li><strong>Moderation:</strong> Fotos können automatisch und/oder manuell von unserem Team geprüft werden. Spieler können unangemessene Fotos melden. Fotos, die gegen die Nutzungsbedingungen verstoßen (z. B. Nacktheit, Gewalt, Hass, fremde Gesichter oder persönliche Daten), werden ohne Ankündigung entfernt, und Ihr Konto kann sanktioniert werden.</li>
+<li><strong>Speicherdauer:</strong> Ihr Foto wird gespeichert, bis Sie es ändern oder entfernen. Ein ersetztes oder entferntes Foto wird innerhalb von 30 Tagen von unseren Servern gelöscht. Ein gemeldetes Foto kann bis zum Abschluss der Prüfung aufbewahrt werden.</li>
+<li><strong>Löschung:</strong> Sie können Ihr Profilbild jederzeit entfernen und zu einem der vorgegebenen Avatare zurückkehren. Bei Löschung Ihres Kontos wird auch Ihr Foto gelöscht.</li>
+<li><strong>Keine andere Nutzung:</strong> Wir verwenden Ihr Foto nicht für Gesichtserkennung, Werbung oder KI-Training und verkaufen es nicht.</li>
+</ul>
+<p><strong>Fotos und Videos in Support-Anfragen</strong> sieht nur unser Support-Team zur Lösung Ihrer Anfrage; sie werden anderen Spielern nie gezeigt und bis zu 1 Jahr nach Abschluss des Tickets gespeichert.</p>
+<h2>3. Wofür wir Ihre Daten verwenden</h2>
+<table>
+<thead>
+<tr>
+<th>Zweck</th>
+<th>Rechtsgrundlage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Konto erstellen, Fortschritt speichern und zwischen Geräten übertragen</td>
+<td>Vertragserfüllung</td>
+</tr>
+<tr>
+<td>Käufe prüfen, ausliefern und Erstattungen bearbeiten</td>
+<td>Vertragserfüllung, rechtliche Verpflichtung</td>
+</tr>
+<tr>
+<td>Chat, Allianzen, Ranglisten und andere Mehrspielerfunktionen betreiben</td>
+<td>Vertragserfüllung</td>
+</tr>
+<tr>
+<td>Cheats, Betrug, Kontoübernahmen und Missbrauch verhindern; Chat moderieren</td>
+<td>Berechtigtes Interesse</td>
+</tr>
+<tr>
+<td>Fehler beheben, das Spiel ausbalancieren und verbessern</td>
+<td>Berechtigtes Interesse</td>
+</tr>
+<tr>
+<td>Ihr gewähltes Profilbild speichern und anderen Spielern zeigen</td>
+<td>Vertragserfüllung (Sie laden es freiwillig hoch)</td>
+</tr>
+<tr>
+<td>Profilbilder auf unangemessene Inhalte prüfen</td>
+<td>Berechtigtes Interesse</td>
+</tr>
+<tr>
+<td>Ihre Support-Anfragen beantworten</td>
+<td>Vertragserfüllung, berechtigtes Interesse</td>
+</tr>
+<tr>
+<td>Sicherheitshinweis bei Anmeldung von einem neuen Gerät senden</td>
+<td>Berechtigtes Interesse</td>
+</tr>
+<tr>
+<td>Benachrichtigungen senden</td>
+<td>Geräteberechtigung (Einwilligung); jederzeit abschaltbar</td>
+</tr>
+<tr>
+<td>Rechtliche Anfragen erfüllen und Buchhaltungsunterlagen führen</td>
+<td>Rechtliche Verpflichtung</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Was andere Spieler sehen können</h2>
+<p>Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team und von <strong>ehrenamtlichen Spieler-Moderatoren</strong> eingesehen werden. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).</p>
+<h2>5. An wen wir Daten weitergeben</h2>
+<p>Wir <strong>verkaufen</strong> Ihre personenbezogenen Daten <strong>nicht</strong>. Wir geben sie nur im erforderlichen Umfang weiter an:</p>
+<ul>
+<li><strong>Google:</strong> zur Prüfung von Google-Play-Käufen und für die Google-Anmeldung.</li>
+<li><strong>Hosting- und Infrastrukturanbieter:</strong> die Dienste, auf denen unsere Spielserver und Datenbank laufen.</li>
+<li><strong>Zahlungsdienstleister:</strong> zur Abwicklung von Zahlungen im Webshop.</li>
+<li><strong>Bildmoderationsdienst:</strong> falls genutzt, nur das hochgeladene Profilbild zur Prüfung auf unangemessene Inhalte.</li>
+<li><strong>Übersetzungsdienst:</strong> nur der Nachrichtentext, wenn Sie die Chat-Übersetzung nutzen.</li>
+<li><strong>Behörden:</strong> wenn gesetzlich vorgeschrieben oder zum Schutz unserer Rechte und unserer Spieler erforderlich.</li>
+</ul>
+<p>Unsere Dienstleister verarbeiten Daten nur nach unseren Weisungen und im Einklang mit dieser Erklärung.</p>
+<h2>6. Internationale Übermittlungen</h2>
+<p>Unsere Server und Dienstleister können sich außerhalb der Türkei oder Ihres Landes befinden. In diesem Fall werden Ihre Daten mit den von KVKK und DSGVO geforderten Garantien (z. B. Standardvertragsklauseln) übermittelt.</p>
+<h2>7. Speicherdauer</h2>
+<ul>
+<li>Konto- und Spieldaten werden gespeichert, solange Ihr Konto besteht.</li>
+<li>Nach einem Antrag auf Kontolöschung gilt eine Wartezeit von 30 Tagen, in der Sie den Antrag zurückziehen können. Danach werden Ihre Konto- und Spieldaten innerhalb von 30 Tagen gelöscht oder anonymisiert.</li>
+<li>Kauf- und Rechnungsunterlagen werden für die gesetzlich vorgeschriebene Dauer aufbewahrt.</li>
+<li>Server- und Allianzchat-Nachrichten werden 30 Tage, Privatnachrichten 90 Tage gespeichert. Gemeldete Nachrichten werden bis zum Abschluss der Prüfung nicht gelöscht.</li>
+<li>Profilbild: bis Sie es ändern oder entfernen; ein altes Foto wird innerhalb von 30 Tagen gelöscht.</li>
+<li>Support-Anfragen und Anhänge werden bis zu 1 Jahr nach Abschluss des Tickets gespeichert.</li>
+<li>Meldungs- und Sanktionsdaten werden bis zu 1 Jahr gespeichert, um wiederholten Missbrauch zu verhindern.</li>
+<li>Technische und Sicherheitsprotokolle werden bis zu 90 Tage gespeichert.</li>
+</ul>
+<h2>8. Sicherheit</h2>
+<p>Verbindungen zu unserem Server sind verschlüsselt (HTTPS), geheime Schlüssel werden gehasht gespeichert, bei jeder neuen Anmeldung wird die Sitzung des vorherigen Geräts beendet, und der Zugriff auf Daten ist beschränkt. Kein System ist völlig sicher, aber wir treffen angemessene technische und organisatorische Maßnahmen zum Schutz Ihrer Daten.</p>
+<h2>9. Kinder</h2>
+<p>Der Dienst richtet sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine Daten von Kindern unter 13. Wenn Ihr Land für digitale Dienste ein höheres Alter vorschreibt (in Deutschland für die Einwilligung 16 Jahre), gilt dieses. Wenn Sie glauben, dass ein Kind unter 13 uns Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie.</p>
+<h2>10. Ihre Rechte</h2>
+<p>Nach Art. 11 des türkischen Gesetzes Nr. 6698 (KVKK) und, wenn Sie sich in der EU/im EWR befinden, nach der DSGVO haben Sie das Recht auf: Auskunft, ob Ihre Daten verarbeitet werden, Zugang zu Ihren Daten und eine Kopie davon, Berichtigung oder Löschung, Einschränkung der Verarbeitung oder Widerspruch, Datenübertragbarkeit, Widerruf einer Einwilligung sowie Beschwerde bei der zuständigen Datenschutzbehörde.</p>
+<p>Senden Sie Ihre Anfrage mit Ihrer Spieler-ID an <strong>tuncerstudio@gmail.com</strong>. Wir antworten innerhalb von 30 Tagen nach Prüfung Ihrer Identität.</p>
+<h2>11. Konto löschen</h2>
+<p>Sie können die Kontolöschung im Spiel unter <strong>Einstellungen &gt; Nutzerzentrum &gt; Konto löschen</strong> beantragen oder, ohne das Spiel zu installieren, eine E-Mail mit dem Betreff „Antrag auf Kontolöschung“ und Ihrer Spieler-ID an <strong>tuncerstudio@gmail.com</strong> senden. Nachdem unser Support-Team den Antrag geprüft und bestätigt hat, beginnt eine Wartezeit von 30 Tagen. Nach der Löschung sind Ihr Fortschritt, gekaufte Inhalte und Spielwährungen dauerhaft verloren und können nicht wiederhergestellt werden. Kaufunterlagen können für die gesetzliche Dauer und Sanktionsdaten für die oben genannten Fristen aufbewahrt werden, um wiederholten Missbrauch zu verhindern.</p>
+<h2>12. Änderungen dieser Erklärung</h2>
+<p>Wir können diese Erklärung von Zeit zu Zeit aktualisieren. Wesentliche Änderungen kündigen wir im Spiel an. Die aktuelle Fassung wird stets auf dieser Seite veröffentlicht, mit aktualisiertem Gültigkeitsdatum oben.</p>
+<h2>13. Kontakt</h2>
+<p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#de">Nutzungsbedingungen →</a></p>
+</article>
+<article id="es" lang="es" hidden>
+<h1>Last Airport: Survival — Política de privacidad</h1>
+<p><strong>Fecha de entrada en vigor:</strong> 21 de diciembre de 2026</p>
+<p>Esta Política de privacidad explica cómo TuncerStudio («nosotros») recopila, usa, comparte y protege tus datos personales cuando usas el juego móvil <strong>Last Airport: Survival</strong> (paquete de Android <code>com.erenfrt.lastairport</code>), sus servidores y su tienda web (el «Servicio»). Al usar el Servicio confirmas que has leído esta política. Para las normas de uso del Servicio, consulta los <a href="sartlar.html">Términos del servicio</a>.</p>
+<p>Responsable del tratamiento: <strong>TuncerStudio</strong> — Contacto: <strong>tuncerstudio@gmail.com</strong></p>
+<h2>1. Datos que recopilamos</h2>
+<p><strong>Datos de la cuenta</strong></p>
+<ul>
+<li>El ID de jugador de 10 dígitos y los ID de personaje generados por el juego.</li>
+<li>La clave secreta de tu cuenta de invitado, guardada en tu dispositivo. Nuestro servidor solo guarda un hash irreversible de esa clave.</li>
+<li>Si vinculas tu cuenta con Google, el identificador de cuenta que Google nos facilita. Nunca vemos tu contraseña de Google.</li>
+<li>El nombre de jugador, avatar, nombre y etiqueta de alianza que elijas.</li>
+</ul>
+<p><strong>Datos de juego</strong></p>
+<ul>
+<li>Tu progreso: edificios, recursos, héroes, tropas, investigaciones, inventario, nivel VIP, resultados de eventos y clasificaciones.</li>
+<li>Registros de las acciones que realizas en el juego (validadas en el servidor para detectar trampas y errores).</li>
+<li>Códigos de regalo canjeados, tu participación en eventos y registros de transferencias y fusiones de servidores.</li>
+<li>Tus ajustes de juego: idioma, notificaciones, privacidad del chat, recordatorio de gasto.</li>
+</ul>
+<p><strong>Comunicaciones</strong></p>
+<ul>
+<li>Mensajes del chat mundial, de alianza, de grupo y privados, correo del juego y anuncios de alianza.</li>
+<li>Tu lista de amigos, solicitudes de amistad, grupos y lista de bloqueados.</li>
+<li>Denuncias que envías o que se hacen sobre ti, decisiones de moderación y apelaciones.</li>
+<li>Tus ajustes de traducción del chat y los textos de mensajes enviados para traducir.</li>
+</ul>
+<p><strong>Datos de compra</strong></p>
+<ul>
+<li>Tu historial de compras, estado de suscripciones y tarjetas temporales, registros de reembolsos y contracargos.</li>
+<li>En compras por Google Play: número de pedido, token de compra, producto, fecha e importe. Tus datos de tarjeta o bancarios nunca nos llegan; Google procesa el pago.</li>
+<li>En la tienda web: tu ID de jugador, el código único de 6 dígitos enviado a tu correo del juego para iniciar sesión, y el producto e importe. Los pagos los procesa un proveedor de servicios de pago; no guardamos datos de tarjetas.</li>
+</ul>
+<p><strong>Datos técnicos</strong></p>
+<ul>
+<li>Dirección IP, modelo de dispositivo, sistema operativo y versión, versión del juego, idioma y región, horas de inicio de sesión, tokens de sesión y registros de errores.</li>
+</ul>
+<p><strong>Correspondencia con soporte</strong></p>
+<ul>
+<li>Tus solicitudes de soporte en el juego, el número de solicitud, las fotos y vídeos que adjuntes y la información de cuenta, servidor y dispositivo añadida automáticamente.</li>
+<li>Tu dirección de correo y el contenido de tus mensajes cuando nos escribes por correo.</li>
+</ul>
+<p><strong>Foto de perfil</strong></p>
+<ul>
+<li>Tu foto de perfil, si decides subir una (detalles en la sección 2).</li>
+</ul>
+<p>Actualmente el juego <strong>no muestra anuncios</strong> y <strong>no contiene SDK de publicidad ni de analítica de terceros</strong>. En la sección 2 se explica qué permisos del dispositivo se piden y por qué.</p>
+<h2>2. Permisos del dispositivo, fotos y foto de perfil</h2>
+<p>El juego solo pide un permiso cuando quieres usar la función que lo necesita. Si lo rechazas, puedes seguir jugando sin esa función. Puedes retirar los permisos en cualquier momento en <strong>Ajustes &gt; Aplicaciones &gt; Last Airport: Survival &gt; Permisos</strong> de tu teléfono.</p>
+<table>
+<thead>
+<tr>
+<th>Permiso</th>
+<th>Cuándo se pide</th>
+<th>Para qué se usa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet y estado de red</td>
+<td>Siempre (sin ventana de permiso)</td>
+<td>Conectar con el servidor, guardar tu progreso, chat y compras</td>
+</tr>
+<tr>
+<td>Fotos y multimedia (galería)</td>
+<td>Al elegir una foto de perfil o adjuntar una foto o vídeo a una solicitud de soporte</td>
+<td>Obtener <strong>solo la foto o el vídeo que tú elijas</strong>. En Android 13 y posteriores se usa el selector de fotos del sistema, así que el juego no puede ver toda tu galería. En versiones anteriores se pide permiso de lectura de almacenamiento/multimedia, pero igualmente solo se lee el archivo elegido.</td>
+</tr>
+<tr>
+<td>Cámara</td>
+<td>Solo si haces tu foto de perfil con la opción «Hacer foto»</td>
+<td>Obtener la única foto que haces en ese momento. La cámara nunca funciona en segundo plano.</td>
+</tr>
+<tr>
+<td>Notificaciones</td>
+<td>En el primer ajuste de notificaciones (Android 13 y posteriores)</td>
+<td>Fin de construcciones/investigaciones, alertas de ataque, avisos de eventos y chat. Puedes elegir cuáles recibir en los ajustes del juego.</td>
+</tr>
+<tr>
+<td>Facturación de Google Play</td>
+<td>Al hacer una compra</td>
+<td>Pago y verificación de compras a través de Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>El juego <strong>no accede a tu ubicación, contactos, micrófono, registro de llamadas, SMS ni a otras aplicaciones.</strong> Nunca examina, enumera ni sube por su cuenta fotos de tu galería.</p>
+<p><strong>Cómo se trata tu foto de perfil</strong></p>
+<ul>
+<li><strong>Qué se recoge:</strong> Solo la imagen que eliges como foto de perfil. Se recorta y reduce en tu dispositivo, y antes de subirla se elimina la información oculta de la foto, como ubicación, modelo de dispositivo y fecha (metadatos EXIF).</li>
+<li><strong>Dónde se guarda:</strong> En nuestros servidores, vinculada a tu cuenta.</li>
+<li><strong>Quién la ve:</strong> Tu foto de perfil sustituye a tu avatar y <strong>es visible para otros jugadores</strong> en tu perfil, el chat, las listas de alianza, las clasificaciones y el mapa. No subas una foto que no quieras que vean otros.</li>
+<li><strong>Moderación:</strong> Las fotos pueden revisarse de forma automática y/o manual por nuestro equipo. Los jugadores pueden denunciar fotos inapropiadas. Las fotos que incumplan los Términos del servicio (p. ej., desnudos, violencia, odio, la cara o los datos personales de otra persona) se eliminan sin aviso y tu cuenta puede ser sancionada.</li>
+<li><strong>Cuánto tiempo se guarda:</strong> Hasta que la cambies o la elimines. Una foto antigua sustituida o eliminada se borra de nuestros servidores en un plazo de 30 días. Una foto denunciada puede conservarse hasta que termine la revisión.</li>
+<li><strong>Eliminación:</strong> Puedes quitar tu foto de perfil cuando quieras y volver a uno de los avatares predeterminados. Al borrar tu cuenta, tu foto también se borra.</li>
+<li><strong>Ningún otro uso:</strong> No usamos tu foto para reconocimiento facial, publicidad ni entrenamiento de IA, y no la vendemos.</li>
+</ul>
+<p><strong>Las fotos y vídeos adjuntos a solicitudes de soporte</strong> solo los ve nuestro equipo de soporte para resolver tu solicitud, nunca se muestran a otros jugadores y se guardan hasta 1 año después de cerrar la solicitud.</p>
+<h2>3. Cómo usamos tus datos</h2>
+<table>
+<thead>
+<tr>
+<th>Finalidad</th>
+<th>Base jurídica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crear tu cuenta, guardar tu progreso y trasladarlo entre dispositivos</td>
+<td>Ejecución de un contrato</td>
+</tr>
+<tr>
+<td>Verificar y entregar compras y gestionar reembolsos</td>
+<td>Ejecución de un contrato, obligación legal</td>
+</tr>
+<tr>
+<td>Hacer funcionar el chat, las alianzas, las clasificaciones y otras funciones multijugador</td>
+<td>Ejecución de un contrato</td>
+</tr>
+<tr>
+<td>Prevenir trampas, fraude, robo de cuentas y abusos; moderar el chat</td>
+<td>Interés legítimo</td>
+</tr>
+<tr>
+<td>Corregir errores, equilibrar y mejorar el juego</td>
+<td>Interés legítimo</td>
+</tr>
+<tr>
+<td>Guardar la foto de perfil que elijas y mostrarla a otros jugadores</td>
+<td>Ejecución de un contrato (la subes por decisión propia)</td>
+</tr>
+<tr>
+<td>Revisar fotos de perfil en busca de contenido inapropiado</td>
+<td>Interés legítimo</td>
+</tr>
+<tr>
+<td>Responder a tus solicitudes de soporte</td>
+<td>Ejecución de un contrato, interés legítimo</td>
+</tr>
+<tr>
+<td>Enviar un aviso de seguridad al iniciar sesión desde un dispositivo nuevo</td>
+<td>Interés legítimo</td>
+</tr>
+<tr>
+<td>Enviar notificaciones</td>
+<td>Permiso del dispositivo (consentimiento); puedes desactivarlo cuando quieras</td>
+</tr>
+<tr>
+<td>Cumplir requerimientos legales y llevar la contabilidad</td>
+<td>Obligación legal</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Qué pueden ver otros jugadores</h2>
+<p>Tu nombre de jugador, avatar o foto de perfil, nivel VIP, ID de jugador, alianza, poder, clasificaciones, tu aeropuerto en el mapa y los mensajes que publiques en chats públicos son visibles para otros jugadores. Los mensajes denunciados y los registros relacionados pueden verlos, para su revisión, nuestro equipo y <strong>moderadores voluntarios que son jugadores</strong>. Si te transfieres de servidor o los servidores se fusionan, tus datos de juego pasan al nuevo servidor y los jugadores de allí pueden verlos. No compartas datos personales (teléfono, dirección, correo, etc.) en el chat.</p>
+<h2>5. Con quién compartimos datos</h2>
+<p><strong>No vendemos</strong> tus datos personales. Solo los compartimos en la medida necesaria con:</p>
+<ul>
+<li><strong>Google:</strong> para verificar compras de Google Play y para el inicio de sesión con Google.</li>
+<li><strong>Proveedores de alojamiento e infraestructura:</strong> los servicios donde funcionan nuestros servidores y base de datos.</li>
+<li><strong>Proveedor de servicios de pago:</strong> para procesar los pagos de la tienda web.</li>
+<li><strong>Servicio de moderación de imágenes:</strong> si se usa, solo la foto de perfil que subas, para revisar si es inapropiada.</li>
+<li><strong>Servicio de traducción:</strong> solo el texto del mensaje, cuando usas la traducción del chat.</li>
+<li><strong>Autoridades:</strong> cuando la ley lo exija o sea necesario para proteger nuestros derechos y a nuestros jugadores.</li>
+</ul>
+<p>Nuestros proveedores solo tratan los datos siguiendo nuestras instrucciones y conforme a esta política.</p>
+<h2>6. Transferencias internacionales</h2>
+<p>Nuestros servidores y proveedores pueden estar fuera de Turquía o de tu país. En ese caso, tus datos se transfieren con las garantías exigidas por la KVKK y el RGPD (como las cláusulas contractuales tipo).</p>
+<h2>7. Conservación</h2>
+<ul>
+<li>Los datos de cuenta y de juego se conservan mientras exista tu cuenta.</li>
+<li>Tras solicitar la eliminación de la cuenta hay un periodo de espera de 30 días en el que puedes cancelar la solicitud. Después, tus datos se eliminan o anonimizan en un plazo de 30 días.</li>
+<li>Los registros de compras y facturación se conservan el tiempo que exija la ley.</li>
+<li>Los mensajes del chat del servidor y de alianza se guardan 30 días, y los privados 90 días. Los mensajes denunciados no se borran hasta que termine la revisión.</li>
+<li>Foto de perfil: hasta que la cambies o la elimines; una foto antigua se borra en un plazo de 30 días.</li>
+<li>Las solicitudes de soporte y sus adjuntos se guardan hasta 1 año después de cerrarse.</li>
+<li>Los registros de denuncias y sanciones se guardan hasta 1 año para evitar abusos repetidos.</li>
+<li>Los registros técnicos y de seguridad se guardan hasta 90 días.</li>
+</ul>
+<h2>8. Seguridad</h2>
+<p>Las conexiones con nuestro servidor están cifradas (HTTPS), las claves secretas se guardan como hash, cada nuevo inicio de sesión cierra la sesión del dispositivo anterior y el acceso a los datos está restringido. Ningún sistema es totalmente seguro, pero tomamos medidas técnicas y organizativas razonables para proteger tus datos.</p>
+<h2>9. Menores</h2>
+<p>El Servicio no está dirigido a menores de 13 años y no recopilamos a sabiendas datos de menores de 13 años. Si tu país fija una edad mayor para los servicios digitales (en España, 14 años para el consentimiento), se aplica esa edad. Si crees que un menor de 13 años nos ha dado datos, escríbenos y los eliminaremos.</p>
+<h2>10. Tus derechos</h2>
+<p>Según el artículo 11 de la Ley turca n.º 6698 (KVKK) y, si estás en la UE/EEE, el RGPD, tienes derecho a: saber si tratamos tus datos, acceder a ellos y obtener una copia, solicitar su rectificación o supresión, solicitar la limitación del tratamiento u oponerte, solicitar la portabilidad, retirar tu consentimiento y reclamar ante la autoridad de protección de datos competente.</p>
+<p>Para ejercerlos, escribe a <strong>tuncerstudio@gmail.com</strong> indicando tu ID de jugador. Responderemos en un plazo de 30 días tras verificar tu identidad.</p>
+<h2>11. Eliminar tu cuenta</h2>
+<p>Puedes solicitar la eliminación de tu cuenta en el juego en <strong>Ajustes &gt; Centro de usuario &gt; Eliminar cuenta</strong> o, sin instalar el juego, enviando un correo a <strong>tuncerstudio@gmail.com</strong> con el asunto «Solicitud de eliminación de cuenta» y tu ID de jugador. Cuando nuestro equipo de soporte verifique y apruebe la solicitud, comenzará un periodo de espera de 30 días. Al eliminar la cuenta, tu progreso, el contenido comprado y las monedas del juego se pierden de forma permanente y no pueden recuperarse. Los registros de compras pueden conservarse durante el plazo legal y los de sanciones durante los plazos indicados arriba para evitar abusos repetidos.</p>
+<h2>12. Cambios en esta política</h2>
+<p>Podemos actualizar esta política de vez en cuando. Anunciaremos los cambios importantes en el juego. La versión vigente se publica siempre en esta página, con la fecha de entrada en vigor actualizada arriba.</p>
+<h2>13. Contacto</h2>
+<p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#es">Términos del servicio →</a></p>
+</article>
+<article id="fr" lang="fr" hidden>
+<h1>Last Airport: Survival — Politique de confidentialité</h1>
+<p><strong>Date d'entrée en vigueur :</strong> 21 décembre 2026</p>
+<p>La présente Politique de confidentialité explique comment TuncerStudio (« nous ») collecte, utilise, partage et protège vos données personnelles lorsque vous utilisez le jeu mobile <strong>Last Airport: Survival</strong> (paquet Android <code>com.erenfrt.lastairport</code>), ses serveurs et sa boutique en ligne (le « Service »). En utilisant le Service, vous reconnaissez avoir lu cette politique. Pour les règles d'utilisation du Service, consultez les <a href="sartlar.html">Conditions d'utilisation</a>.</p>
+<p>Responsable du traitement : <strong>TuncerStudio</strong> — Contact : <strong>tuncerstudio@gmail.com</strong></p>
+<h2>1. Données que nous collectons</h2>
+<p><strong>Données de compte</strong></p>
+<ul>
+<li>L'identifiant joueur à 10 chiffres et les identifiants de personnage générés par le jeu.</li>
+<li>La clé secrète de votre compte invité, stockée sur votre appareil. Notre serveur ne conserve qu'une empreinte (hash) irréversible de cette clé.</li>
+<li>Si vous associez votre compte à Google, l'identifiant de compte que Google nous transmet. Nous ne voyons jamais votre mot de passe Google.</li>
+<li>Le nom de joueur, l'avatar, le nom et le tag d'alliance que vous choisissez.</li>
+</ul>
+<p><strong>Données de jeu</strong></p>
+<ul>
+<li>Votre progression : bâtiments, ressources, héros, troupes, recherches, inventaire, niveau VIP, résultats d'événements et de classements.</li>
+<li>Les journaux de vos actions dans le jeu (vérifiées sur le serveur pour détecter la triche et les bugs).</li>
+<li>Les codes cadeaux utilisés, votre participation aux événements, les journaux de transferts et de fusions de serveurs.</li>
+<li>Vos paramètres de jeu : langue, notifications, confidentialité du chat, rappel de dépenses.</li>
+</ul>
+<p><strong>Communications</strong></p>
+<ul>
+<li>Messages du chat mondial, d'alliance, de groupe et privés, courrier du jeu et annonces d'alliance.</li>
+<li>Votre liste d'amis, demandes d'ami, groupes et liste de blocage.</li>
+<li>Les signalements que vous envoyez ou qui vous concernent, les décisions de modération et les recours.</li>
+<li>Vos paramètres de traduction du chat et le texte des messages envoyés pour traduction.</li>
+</ul>
+<p><strong>Données d'achat</strong></p>
+<ul>
+<li>Votre historique d'achats, l'état des abonnements et cartes à durée limitée, les remboursements et rétrofacturations.</li>
+<li>Pour les achats Google Play : numéro de commande, jeton d'achat, produit, date et montant. Vos données de carte ou bancaires ne nous parviennent jamais ; Google traite le paiement.</li>
+<li>Dans la boutique en ligne : votre identifiant joueur, le code unique à 6 chiffres envoyé dans votre courrier du jeu pour la connexion, le produit et le montant. Les paiements sont traités par un prestataire de paiement ; nous ne conservons pas vos données de carte.</li>
+</ul>
+<p><strong>Données techniques</strong></p>
+<ul>
+<li>Adresse IP, modèle d'appareil, système d'exploitation et version, version du jeu, langue et région, heures de connexion, jetons de session et journaux d'erreurs.</li>
+</ul>
+<p><strong>Échanges avec le support</strong></p>
+<ul>
+<li>Vos demandes de support dans le jeu, le numéro de ticket, les photos et vidéos jointes et les informations de compte, de serveur et d'appareil ajoutées automatiquement.</li>
+<li>Votre adresse e-mail et le contenu de vos messages lorsque vous nous écrivez par e-mail.</li>
+</ul>
+<p><strong>Photo de profil</strong></p>
+<ul>
+<li>Votre photo de profil, si vous choisissez d'en importer une (détails à la section 2).</li>
+</ul>
+<p>Le jeu <strong>n'affiche actuellement aucune publicité</strong> et <strong>ne contient aucun SDK publicitaire ou d'analyse tiers</strong>. La section 2 explique quelles autorisations de l'appareil sont demandées et pourquoi.</p>
+<h2>2. Autorisations de l'appareil, photos et photo de profil</h2>
+<p>Le jeu demande une autorisation uniquement lorsque vous voulez utiliser la fonction qui en a besoin. Si vous refusez, vous pouvez continuer à jouer sans cette fonction. Vous pouvez retirer les autorisations à tout moment dans <strong>Paramètres &gt; Applications &gt; Last Airport: Survival &gt; Autorisations</strong> de votre téléphone.</p>
+<table>
+<thead>
+<tr>
+<th>Autorisation</th>
+<th>Quand elle est demandée</th>
+<th>À quoi elle sert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet et état du réseau</td>
+<td>Toujours (aucune fenêtre d'autorisation)</td>
+<td>Connexion au serveur, sauvegarde de la progression, chat et achats</td>
+</tr>
+<tr>
+<td>Photos et médias (galerie)</td>
+<td>Lorsque vous choisissez une photo de profil ou joignez une photo ou vidéo à une demande de support</td>
+<td>Obtenir <strong>uniquement la photo ou la vidéo que vous sélectionnez</strong>. Sous Android 13 et plus, le sélecteur de photos du système est utilisé : le jeu ne voit pas toute votre galerie. Sur les versions plus anciennes, une autorisation de lecture du stockage/des médias est demandée, mais seul le fichier choisi est lu.</td>
+</tr>
+<tr>
+<td>Appareil photo</td>
+<td>Uniquement si vous prenez votre photo de profil avec l'option « Prendre une photo »</td>
+<td>Obtenir la seule photo prise à ce moment-là. L'appareil photo ne fonctionne jamais en arrière-plan.</td>
+</tr>
+<tr>
+<td>Notifications</td>
+<td>Au premier réglage des notifications (Android 13 et plus)</td>
+<td>Fin de construction/recherche, alertes d'attaque, notifications d'événements et de chat. Vous choisissez lesquelles recevoir dans les paramètres du jeu.</td>
+</tr>
+<tr>
+<td>Facturation Google Play</td>
+<td>Lors d'un achat</td>
+<td>Paiement et vérification des achats via Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>Le jeu <strong>n'accède pas à votre position, vos contacts, votre micro, votre journal d'appels, vos SMS ni à d'autres applications.</strong> Il ne parcourt, ne liste ni n'importe jamais de lui-même les photos de votre galerie.</p>
+<p><strong>Traitement de votre photo de profil</strong></p>
+<ul>
+<li><strong>Ce qui est collecté :</strong> uniquement l'image que vous choisissez comme photo de profil. Elle est recadrée et réduite sur votre appareil, et les informations cachées de la photo, comme la position, le modèle d'appareil et la date (métadonnées EXIF), sont supprimées avant l'envoi.</li>
+<li><strong>Où elle est stockée :</strong> sur nos serveurs, liée à votre compte.</li>
+<li><strong>Qui la voit :</strong> votre photo de profil remplace votre avatar et <strong>est visible par les autres joueurs</strong> sur votre profil, dans le chat, les listes d'alliance, les classements et sur la carte. N'importez pas une photo que vous ne voulez pas montrer.</li>
+<li><strong>Modération :</strong> les photos peuvent être examinées automatiquement et/ou manuellement par notre équipe. Les joueurs peuvent signaler les photos inappropriées. Les photos contraires aux Conditions d'utilisation (p. ex. nudité, violence, haine, visage ou données personnelles d'autrui) sont supprimées sans préavis et votre compte peut être sanctionné.</li>
+<li><strong>Durée de conservation :</strong> jusqu'à ce que vous la changiez ou la supprimiez. Une ancienne photo remplacée ou supprimée est effacée de nos serveurs sous 30 jours. Une photo signalée peut être conservée jusqu'à la fin de l'examen.</li>
+<li><strong>Suppression :</strong> vous pouvez retirer votre photo de profil à tout moment et revenir à un avatar prédéfini. La suppression de votre compte entraîne celle de votre photo.</li>
+<li><strong>Aucun autre usage :</strong> nous n'utilisons pas votre photo pour la reconnaissance faciale, la publicité ou l'entraînement d'IA, et nous ne la vendons pas.</li>
+</ul>
+<p><strong>Les photos et vidéos jointes aux demandes de support</strong> ne sont vues que par notre équipe de support pour traiter votre demande, ne sont jamais montrées aux autres joueurs et sont conservées jusqu'à 1 an après la clôture du ticket.</p>
+<h2>3. Utilisation de vos données</h2>
+<table>
+<thead>
+<tr>
+<th>Finalité</th>
+<th>Base légale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Créer votre compte, sauvegarder votre progression et la transférer entre appareils</td>
+<td>Exécution du contrat</td>
+</tr>
+<tr>
+<td>Vérifier et livrer les achats, gérer les remboursements</td>
+<td>Exécution du contrat, obligation légale</td>
+</tr>
+<tr>
+<td>Faire fonctionner le chat, les alliances, les classements et les fonctions multijoueur</td>
+<td>Exécution du contrat</td>
+</tr>
+<tr>
+<td>Prévenir la triche, la fraude, le piratage de comptes et les abus ; modérer le chat</td>
+<td>Intérêt légitime</td>
+</tr>
+<tr>
+<td>Corriger les bugs, équilibrer et améliorer le jeu</td>
+<td>Intérêt légitime</td>
+</tr>
+<tr>
+<td>Conserver la photo de profil choisie et la montrer aux autres joueurs</td>
+<td>Exécution du contrat (vous l'importez de votre propre choix)</td>
+</tr>
+<tr>
+<td>Contrôler les photos de profil pour détecter les contenus inappropriés</td>
+<td>Intérêt légitime</td>
+</tr>
+<tr>
+<td>Répondre à vos demandes de support</td>
+<td>Exécution du contrat, intérêt légitime</td>
+</tr>
+<tr>
+<td>Envoyer une alerte de sécurité lors d'une connexion depuis un nouvel appareil</td>
+<td>Intérêt légitime</td>
+</tr>
+<tr>
+<td>Envoyer des notifications</td>
+<td>Autorisation de l'appareil (consentement) ; désactivable à tout moment</td>
+</tr>
+<tr>
+<td>Répondre aux demandes légales et tenir la comptabilité</td>
+<td>Obligation légale</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Ce que les autres joueurs peuvent voir</h2>
+<p>Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe et par des <strong>modérateurs bénévoles qui sont des joueurs</strong>. En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.</p>
+<h2>5. Avec qui nous partageons vos données</h2>
+<p>Nous <strong>ne vendons pas</strong> vos données personnelles. Nous les partageons uniquement dans la mesure nécessaire avec :</p>
+<ul>
+<li><strong>Google :</strong> pour vérifier les achats Google Play et pour la connexion Google.</li>
+<li><strong>Hébergeurs et prestataires d'infrastructure :</strong> les services qui font tourner nos serveurs et notre base de données.</li>
+<li><strong>Prestataire de paiement :</strong> pour traiter les paiements de la boutique en ligne.</li>
+<li><strong>Service de modération d'images :</strong> s'il est utilisé, uniquement la photo de profil importée, pour vérifier qu'elle n'est pas inappropriée.</li>
+<li><strong>Service de traduction :</strong> uniquement le texte du message, lorsque vous utilisez la traduction du chat.</li>
+<li><strong>Autorités :</strong> lorsque la loi l'exige ou pour protéger nos droits et nos joueurs.</li>
+</ul>
+<p>Nos prestataires ne traitent les données que sur nos instructions et conformément à cette politique.</p>
+<h2>6. Transferts internationaux</h2>
+<p>Nos serveurs et prestataires peuvent se trouver hors de Turquie ou de votre pays. Dans ce cas, vos données sont transférées avec les garanties exigées par la KVKK et le RGPD (comme les clauses contractuelles types).</p>
+<h2>7. Durées de conservation</h2>
+<ul>
+<li>Les données de compte et de jeu sont conservées tant que votre compte existe.</li>
+<li>Après une demande de suppression de compte, un délai d'attente de 30 jours s'applique, pendant lequel vous pouvez annuler la demande. Ensuite, vos données sont supprimées ou anonymisées sous 30 jours.</li>
+<li>Les justificatifs d'achat et de facturation sont conservés pendant la durée légale.</li>
+<li>Les messages du chat de serveur et d'alliance sont conservés 30 jours, les messages privés 90 jours. Les messages signalés ne sont pas supprimés avant la fin de l'examen.</li>
+<li>Photo de profil : jusqu'à ce que vous la changiez ou la supprimiez ; une ancienne photo est effacée sous 30 jours.</li>
+<li>Les demandes de support et pièces jointes sont conservées jusqu'à 1 an après la clôture du ticket.</li>
+<li>Les journaux de signalements et de sanctions sont conservés jusqu'à 1 an pour éviter la récidive.</li>
+<li>Les journaux techniques et de sécurité sont conservés jusqu'à 90 jours.</li>
+</ul>
+<h2>8. Sécurité</h2>
+<p>Les connexions à notre serveur sont chiffrées (HTTPS), les clés secrètes sont stockées sous forme de hash, chaque nouvelle connexion ferme la session de l'appareil précédent et l'accès aux données est restreint. Aucun système n'est parfaitement sûr, mais nous prenons des mesures techniques et organisationnelles raisonnables pour protéger vos données.</p>
+<h2>9. Enfants</h2>
+<p>Le Service ne s'adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment de données d'enfants de moins de 13 ans. Si votre pays fixe un âge plus élevé pour les services numériques (en France, 15 ans pour le consentement), cet âge s'applique. Si vous pensez qu'un enfant de moins de 13 ans nous a fourni des données, contactez-nous et nous les supprimerons.</p>
+<h2>10. Vos droits</h2>
+<p>En vertu de l'article 11 de la loi turque n° 6698 (KVKK) et, si vous êtes dans l'UE/EEE, du RGPD, vous avez le droit de : savoir si vos données sont traitées, y accéder et en obtenir une copie, demander leur rectification ou leur effacement, demander la limitation du traitement ou vous y opposer, demander la portabilité, retirer votre consentement et introduire une réclamation auprès de l'autorité de protection des données compétente (en France, la CNIL).</p>
+<p>Pour toute demande, écrivez à <strong>tuncerstudio@gmail.com</strong> en indiquant votre identifiant joueur. Nous répondrons dans un délai de 30 jours après vérification de votre identité.</p>
+<h2>11. Supprimer votre compte</h2>
+<p>Vous pouvez demander la suppression de votre compte dans le jeu via <strong>Paramètres &gt; Centre utilisateur &gt; Supprimer le compte</strong>, ou sans installer le jeu, en envoyant un e-mail à <strong>tuncerstudio@gmail.com</strong> avec l'objet « Demande de suppression de compte » et votre identifiant joueur. Une fois la demande vérifiée et approuvée par notre support, un délai d'attente de 30 jours commence. Après la suppression, votre progression, vos contenus achetés et vos monnaies du jeu sont définitivement perdus et ne peuvent pas être restaurés. Les justificatifs d'achat peuvent être conservés pendant la durée légale et les journaux de sanctions pendant les durées ci-dessus pour éviter la récidive.</p>
+<h2>12. Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique de temps à autre. Les changements importants seront annoncés dans le jeu. La version en vigueur est toujours publiée sur cette page, avec la date d'entrée en vigueur mise à jour en haut.</p>
+<h2>13. Contact</h2>
+<p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#fr">Conditions d'utilisation →</a></p>
+</article>
+<article id="pt" lang="pt" hidden>
+<h1>Last Airport: Survival — Política de Privacidade</h1>
+<p><strong>Data de vigência:</strong> 21 de dezembro de 2026</p>
+<p>Esta Política de Privacidade explica como a TuncerStudio ("nós") coleta, usa, compartilha e protege seus dados pessoais quando você usa o jogo para celular <strong>Last Airport: Survival</strong> (pacote Android <code>com.erenfrt.lastairport</code>), seus servidores e sua loja on-line (o "Serviço"). Ao usar o Serviço, você confirma que leu esta política. Para as regras de uso do Serviço, consulte os <a href="sartlar.html">Termos de Serviço</a>.</p>
+<p>Controlador dos dados: <strong>TuncerStudio</strong> — Contato: <strong>tuncerstudio@gmail.com</strong></p>
+<h2>1. Dados que coletamos</h2>
+<p><strong>Dados da conta</strong></p>
+<ul>
+<li>O ID de jogador de 10 dígitos e os IDs de personagem gerados pelo jogo.</li>
+<li>A chave secreta da sua conta de convidado, armazenada no seu aparelho. Nosso servidor guarda apenas um hash irreversível dessa chave.</li>
+<li>Se você vincular sua conta ao Google, o identificador de conta que o Google nos fornece. Nunca vemos sua senha do Google.</li>
+<li>O nome de jogador, avatar, nome e tag de aliança que você escolher.</li>
+</ul>
+<p><strong>Dados de jogo</strong></p>
+<ul>
+<li>Seu progresso: construções, recursos, heróis, tropas, pesquisas, inventário, nível VIP, resultados de eventos e rankings.</li>
+<li>Registros das ações que você realiza no jogo (validadas no servidor para detectar trapaças e bugs).</li>
+<li>Códigos de presente resgatados, sua participação em eventos e registros de transferências e fusões de servidores.</li>
+<li>Suas configurações de jogo: idioma, notificações, privacidade do chat, lembrete de gastos.</li>
+</ul>
+<p><strong>Comunicações</strong></p>
+<ul>
+<li>Mensagens do chat mundial, da aliança, de grupo e privadas, correio do jogo e anúncios da aliança.</li>
+<li>Sua lista de amigos, pedidos de amizade, grupos e lista de bloqueados.</li>
+<li>Denúncias que você envia ou que são feitas sobre você, decisões de moderação e recursos.</li>
+<li>Suas configurações de tradução do chat e os textos de mensagens enviados para tradução.</li>
+</ul>
+<p><strong>Dados de compra</strong></p>
+<ul>
+<li>Seu histórico de compras, status de assinaturas e cartões temporários, registros de reembolsos e estornos.</li>
+<li>Em compras pelo Google Play: número do pedido, token de compra, produto, data e valor. Seus dados de cartão ou bancários nunca chegam até nós; o Google processa o pagamento.</li>
+<li>Na loja on-line: seu ID de jogador, o código único de 6 dígitos enviado ao seu correio do jogo para o login, e o produto e o valor. Os pagamentos são processados por um provedor de pagamentos; não armazenamos dados de cartão.</li>
+</ul>
+<p><strong>Dados técnicos</strong></p>
+<ul>
+<li>Endereço IP, modelo do aparelho, sistema operacional e versão, versão do jogo, idioma e região, horários de login, tokens de sessão e registros de erros.</li>
+</ul>
+<p><strong>Contato com o suporte</strong></p>
+<ul>
+<li>Seus pedidos de suporte no jogo, o número do pedido, as fotos e vídeos que você anexar e as informações de conta, servidor e aparelho adicionadas automaticamente.</li>
+<li>Seu e-mail e o conteúdo das suas mensagens quando você nos escreve por e-mail.</li>
+</ul>
+<p><strong>Foto de perfil</strong></p>
+<ul>
+<li>Sua foto de perfil, se você decidir enviar uma (detalhes na seção 2).</li>
+</ul>
+<p>No momento, o jogo <strong>não exibe anúncios</strong> e <strong>não contém SDKs de publicidade ou análise de terceiros</strong>. A seção 2 explica quais permissões do aparelho são solicitadas e por quê.</p>
+<h2>2. Permissões do aparelho, fotos e foto de perfil</h2>
+<p>O jogo só pede uma permissão quando você quer usar o recurso que precisa dela. Se você recusar, pode continuar jogando sem esse recurso. Você pode revogar as permissões a qualquer momento em <strong>Configurações &gt; Apps &gt; Last Airport: Survival &gt; Permissões</strong> no seu celular.</p>
+<table>
+<thead>
+<tr>
+<th>Permissão</th>
+<th>Quando é solicitada</th>
+<th>Para que é usada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet e estado da rede</td>
+<td>Sempre (sem janela de permissão)</td>
+<td>Conectar ao servidor, salvar seu progresso, chat e compras</td>
+</tr>
+<tr>
+<td>Fotos e mídia (galeria)</td>
+<td>Ao escolher uma foto de perfil ou anexar foto ou vídeo a um pedido de suporte</td>
+<td>Obter <strong>apenas a foto ou o vídeo que você selecionar</strong>. No Android 13 ou superior é usado o seletor de fotos do sistema, então o jogo não vê toda a sua galeria. Em versões mais antigas é solicitada a permissão de leitura de armazenamento/mídia, mas ainda assim só o arquivo escolhido é lido.</td>
+</tr>
+<tr>
+<td>Câmera</td>
+<td>Somente se você tirar a foto de perfil pela opção "Tirar foto"</td>
+<td>Obter a única foto tirada naquele momento. A câmera nunca funciona em segundo plano.</td>
+</tr>
+<tr>
+<td>Notificações</td>
+<td>Na primeira configuração de notificações (Android 13 ou superior)</td>
+<td>Conclusão de construções/pesquisas, alertas de ataque, avisos de eventos e chat. Você escolhe quais receber nas configurações do jogo.</td>
+</tr>
+<tr>
+<td>Faturamento do Google Play</td>
+<td>Ao fazer uma compra</td>
+<td>Pagamento e verificação de compras pelo Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>O jogo <strong>não acessa sua localização, contatos, microfone, registro de chamadas, SMS nem outros apps.</strong> Ele nunca vasculha, lista ou envia por conta própria fotos da sua galeria.</p>
+<p><strong>Como sua foto de perfil é tratada</strong></p>
+<ul>
+<li><strong>O que é coletado:</strong> apenas a imagem que você escolhe como foto de perfil. Ela é recortada e reduzida no seu aparelho, e as informações ocultas da foto, como localização, modelo do aparelho e data (metadados EXIF), são removidas antes do envio.</li>
+<li><strong>Onde é armazenada:</strong> em nossos servidores, vinculada à sua conta.</li>
+<li><strong>Quem vê:</strong> sua foto de perfil substitui seu avatar e <strong>fica visível para outros jogadores</strong> no seu perfil, no chat, nas listas da aliança, nos rankings e no mapa. Não envie uma foto que você não queira que outros vejam.</li>
+<li><strong>Moderação:</strong> as fotos podem ser revisadas de forma automática e/ou manual pela nossa equipe. Jogadores podem denunciar fotos impróprias. Fotos que violem os Termos de Serviço (ex.: nudez, violência, ódio, rosto ou dados pessoais de outra pessoa) são removidas sem aviso e sua conta pode ser punida.</li>
+<li><strong>Por quanto tempo é guardada:</strong> até você trocá-la ou removê-la. Uma foto antiga trocada ou removida é apagada dos nossos servidores em até 30 dias. Uma foto denunciada pode ser mantida até o fim da análise.</li>
+<li><strong>Exclusão:</strong> você pode remover sua foto de perfil a qualquer momento e voltar para um dos avatares padrão. Quando sua conta é excluída, sua foto também é.</li>
+<li><strong>Nenhum outro uso:</strong> não usamos sua foto para reconhecimento facial, publicidade ou treinamento de IA, e não a vendemos.</li>
+</ul>
+<p><strong>Fotos e vídeos anexados a pedidos de suporte</strong> são vistos apenas pela nossa equipe de suporte para resolver seu pedido, nunca são mostrados a outros jogadores e são guardados por até 1 ano após o encerramento do pedido.</p>
+<h2>3. Como usamos seus dados</h2>
+<table>
+<thead>
+<tr>
+<th>Finalidade</th>
+<th>Base legal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Criar sua conta, salvar seu progresso e transferi-lo entre aparelhos</td>
+<td>Execução de contrato</td>
+</tr>
+<tr>
+<td>Verificar e entregar compras e tratar reembolsos</td>
+<td>Execução de contrato, obrigação legal</td>
+</tr>
+<tr>
+<td>Operar o chat, as alianças, os rankings e outros recursos multijogador</td>
+<td>Execução de contrato</td>
+</tr>
+<tr>
+<td>Prevenir trapaças, fraudes, invasão de contas e abusos; moderar o chat</td>
+<td>Legítimo interesse</td>
+</tr>
+<tr>
+<td>Corrigir bugs, balancear e melhorar o jogo</td>
+<td>Legítimo interesse</td>
+</tr>
+<tr>
+<td>Guardar a foto de perfil escolhida e mostrá-la a outros jogadores</td>
+<td>Execução de contrato (você a envia por escolha própria)</td>
+</tr>
+<tr>
+<td>Verificar fotos de perfil quanto a conteúdo impróprio</td>
+<td>Legítimo interesse</td>
+</tr>
+<tr>
+<td>Responder aos seus pedidos de suporte</td>
+<td>Execução de contrato, legítimo interesse</td>
+</tr>
+<tr>
+<td>Enviar um aviso de segurança ao entrar por um aparelho novo</td>
+<td>Legítimo interesse</td>
+</tr>
+<tr>
+<td>Enviar notificações</td>
+<td>Permissão do aparelho (consentimento); pode ser desativada a qualquer momento</td>
+</tr>
+<tr>
+<td>Cumprir exigências legais e manter registros contábeis</td>
+<td>Obrigação legal</td>
+</tr>
+</tbody>
+</table>
+<h2>4. O que outros jogadores podem ver</h2>
+<p>Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe e por <strong>moderadores voluntários que são jogadores</strong>. Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.</p>
+<h2>5. Com quem compartilhamos dados</h2>
+<p><strong>Não vendemos</strong> seus dados pessoais. Compartilhamos apenas na medida necessária com:</p>
+<ul>
+<li><strong>Google:</strong> para verificar compras do Google Play e para o login com Google.</li>
+<li><strong>Provedores de hospedagem e infraestrutura:</strong> os serviços onde rodam nossos servidores e banco de dados.</li>
+<li><strong>Provedor de pagamentos:</strong> para processar pagamentos da loja on-line.</li>
+<li><strong>Serviço de moderação de imagens:</strong> se utilizado, apenas a foto de perfil enviada, para verificar se é imprópria.</li>
+<li><strong>Serviço de tradução:</strong> apenas o texto da mensagem, quando você usa a tradução do chat.</li>
+<li><strong>Autoridades:</strong> quando exigido por lei ou necessário para proteger nossos direitos e nossos jogadores.</li>
+</ul>
+<p>Nossos provedores tratam os dados apenas conforme nossas instruções e de acordo com esta política.</p>
+<h2>6. Transferências internacionais</h2>
+<p>Nossos servidores e provedores podem estar fora da Turquia ou do seu país. Nesse caso, seus dados são transferidos com as garantias exigidas pela KVKK, pelo GDPR e pela LGPD (como cláusulas contratuais padrão).</p>
+<h2>7. Retenção</h2>
+<ul>
+<li>Dados da conta e de jogo são mantidos enquanto sua conta existir.</li>
+<li>Após um pedido de exclusão de conta há um período de espera de 30 dias, durante o qual você pode cancelar o pedido. Depois disso, seus dados são excluídos ou anonimizados em até 30 dias.</li>
+<li>Registros de compra e faturamento são mantidos pelo prazo exigido por lei.</li>
+<li>Mensagens do chat do servidor e da aliança são mantidas por 30 dias, e mensagens privadas por 90 dias. Mensagens denunciadas não são apagadas até o fim da análise.</li>
+<li>Foto de perfil: até você trocá-la ou removê-la; uma foto antiga é apagada em até 30 dias.</li>
+<li>Pedidos de suporte e anexos são mantidos por até 1 ano após o encerramento.</li>
+<li>Registros de denúncias e punições são mantidos por até 1 ano para evitar abusos repetidos.</li>
+<li>Registros técnicos e de segurança são mantidos por até 90 dias.</li>
+</ul>
+<h2>8. Segurança</h2>
+<p>As conexões com nosso servidor são criptografadas (HTTPS), as chaves secretas são armazenadas como hash, cada novo login encerra a sessão do aparelho anterior e o acesso aos dados é restrito. Nenhum sistema é totalmente seguro, mas adotamos medidas técnicas e organizacionais razoáveis para proteger seus dados.</p>
+<h2>9. Crianças</h2>
+<p>O Serviço não se destina a menores de 13 anos e não coletamos intencionalmente dados de menores de 13 anos. Se o seu país fixar uma idade maior para serviços digitais, essa idade se aplica. Se você acredita que um menor de 13 anos nos forneceu dados, entre em contato e os excluiremos.</p>
+<h2>10. Seus direitos</h2>
+<p>De acordo com o artigo 11 da Lei turca nº 6698 (KVKK), com o GDPR se você estiver na UE/EEE e com a LGPD se você estiver no Brasil, você tem direito a: saber se seus dados são tratados, acessá-los e obter uma cópia, pedir correção ou exclusão, pedir a limitação do tratamento ou se opor a ele, pedir a portabilidade, revogar o consentimento e reclamar à autoridade de proteção de dados competente (no Brasil, a ANPD).</p>
+<p>Para fazer um pedido, escreva para <strong>tuncerstudio@gmail.com</strong> informando seu ID de jogador. Responderemos em até 30 dias após verificar sua identidade.</p>
+<h2>11. Excluir sua conta</h2>
+<p>Você pode pedir a exclusão da conta no jogo em <strong>Configurações &gt; Central do Usuário &gt; Excluir Conta</strong> ou, sem instalar o jogo, enviando um e-mail para <strong>tuncerstudio@gmail.com</strong> com o assunto "Pedido de exclusão de conta" e seu ID de jogador. Depois que nossa equipe de suporte verificar e aprovar o pedido, começa um período de espera de 30 dias. Quando a conta é excluída, seu progresso, o conteúdo comprado e as moedas do jogo são perdidos permanentemente e não podem ser recuperados. Registros de compra podem ser mantidos pelo prazo legal, e registros de punições pelos prazos acima para evitar abusos repetidos.</p>
+<h2>12. Alterações nesta política</h2>
+<p>Podemos atualizar esta política de tempos em tempos. Anunciaremos alterações importantes no jogo. A versão atual é sempre publicada nesta página, com a data de vigência atualizada no topo.</p>
+<h2>13. Contato</h2>
+<p>TuncerStudio — <strong>tuncerstudio@gmail.com</strong></p>
+<p class="other"><a href="sartlar.html#pt">Termos de Serviço →</a></p>
 </article>
 </main>
 <footer>© TuncerStudio Games</footer>
 <script>
+var LANGS = ['tr', 'en', 'de', 'es', 'fr', 'pt'];
 function setLang(l) {
-  document.getElementById('tr').hidden = l !== 'tr';
-  document.getElementById('en').hidden = l !== 'en';
-  document.getElementById('b-tr').classList.toggle('on', l === 'tr');
-  document.getElementById('b-en').classList.toggle('on', l === 'en');
+  LANGS.forEach(function (x) {
+    document.getElementById(x).hidden = x !== l;
+    document.getElementById('b-' + x).classList.toggle('on', x === l);
+  });
   document.documentElement.lang = l;
   if (location.hash !== '#' + l) history.replaceState(null, '', '#' + l);
+  window.scrollTo(0, 0);
 }
+document.querySelectorAll('table').forEach(function (t) {
+  var hs = Array.prototype.map.call(t.querySelectorAll('thead th'), function (th) { return th.textContent; });
+  t.querySelectorAll('tbody tr').forEach(function (tr) {
+    Array.prototype.forEach.call(tr.children, function (td, i) { if (hs[i]) td.setAttribute('data-label', hs[i]); });
+  });
+});
 var h = location.hash.slice(1);
-var start = (h === 'en' || h === 'tr') ? h : ((navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
-setLang(start);
+var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+setLang(LANGS.indexOf(h) >= 0 ? h : (LANGS.indexOf(nav) >= 0 ? nav : 'en'));
 </script>
 </body>
 </html>
