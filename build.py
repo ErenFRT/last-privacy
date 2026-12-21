@@ -1,6 +1,10 @@
 import markdown, sys, pathlib
 # usage: build.py <dir> <kind: gizlilik|sartlar> <out>
 d = pathlib.Path(sys.argv[1]); kind = sys.argv[2]; out = pathlib.Path(sys.argv[3])
+# optional 4th arg "pages": link to the GitHub Pages sites instead of sibling files
+PAGES = len(sys.argv) > 4 and sys.argv[4] == "pages"
+URL = {"gizlilik.html": "https://erenfrt.github.io/last-privacy/", "sartlar.html": "https://erenfrt.github.io/last-hizmet/"}
+def link(f): return URL[f] if PAGES else f
 LANGS = ["tr","en","de","es","fr","pt"]
 TITLE = {"gizlilik":"Gizlilik Politikası / Privacy Policy","sartlar":"Hizmet Şartları / Terms of Service"}[kind]
 OTHER = {"gizlilik":("sartlar.html",{"tr":"Hizmet Şartları","en":"Terms of Service","de":"Nutzungsbedingungen","es":"Términos del servicio","fr":"Conditions d'utilisation","pt":"Termos de Serviço"}),
@@ -8,7 +12,8 @@ OTHER = {"gizlilik":("sartlar.html",{"tr":"Hizmet Şartları","en":"Terms of Ser
 arts = []
 for l in LANGS:
     h = markdown.markdown((d/f"{l}.md").read_text(), extensions=["tables"])
-    arts.append(f'<article id="{l}" lang="{l}" hidden>\n{h}\n<p class="other"><a href="{OTHER[0]}#{l}">{OTHER[1][l]} →</a></p>\n</article>')
+    for f in URL: h = h.replace(f'href="{f}"', f'href="{link(f)}#{l}"')
+    arts.append(f'<article id="{l}" lang="{l}" hidden>\n{h}\n<p class="other"><a href="{link(OTHER[0])}#{l}">{OTHER[1][l]} →</a></p>\n</article>')
 btns = " ".join(f'<button id="b-{l}" onclick="setLang(\'{l}\')">{l.upper()}</button>' for l in LANGS)
 html = f"""<!DOCTYPE html>
 <html lang="tr">
