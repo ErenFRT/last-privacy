@@ -2,7 +2,7 @@
 
 Metinler 6 dilde: `tr.md`, `en.md`, `de.md`, `es.md`, `fr.md`, `pt.md` (Brezilya Portekizcesi).
 
-`index.html` siteye yüklenecek tek sayfadır (6 dil geçişli; `#tr`, `#en`, `#de`, `#es`, `#fr`, `#pt` ile doğrudan açılır). Sitede **gizlilik.html** adıyla, hizmet şartları sayfası (**sartlar.html**, last-hizmet reposu) ile aynı klasöre koyun; sayfalar birbirine bu adlarla bağlantı verir.
+`index.html` GitHub Pages sayfasıdır (6 dil geçişli; `#tr`, `#en`, `#de`, `#es`, `#fr`, `#pt` ile doğrudan açılır). Kendi sitenize yüklenecek kopya `pages` olmadan üretilir ve **gizlilik.html** adıyla diğer sayfayla aynı klasöre konur.
 
 GitHub Pages: https://erenfrt.github.io/last-privacy/ ve https://erenfrt.github.io/last-hizmet/ birbirine link verir (`pages` seçeneği). Kendi siteniz için `pages` olmadan üretin, o zaman dosya adlarıyla link verir.
 
