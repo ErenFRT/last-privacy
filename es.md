@@ -1,6 +1,6 @@
 # Last Airport: Survival — Política de privacidad
 
-**Fecha de entrada en vigor:** 21 de diciembre de 2026
+**Fecha de entrada en vigor:** 23 de diciembre de 2026
 
 Esta Política de privacidad explica cómo TuncerStudio («nosotros») recopila, usa, comparte y protege tus datos personales cuando usas el juego móvil **Last Airport: Survival** (paquete de Android `com.erenfrt.lastairport`), sus servidores y su tienda web (el «Servicio»). Al usar el Servicio confirmas que has leído esta política. Para las normas de uso del Servicio, consulta los [Términos del servicio](sartlar.html).
 
@@ -38,6 +38,9 @@ Responsable del tratamiento: **TuncerStudio** — Contacto: **tuncerstudio@gmail
 **Datos técnicos**
 
 - Dirección IP, modelo de dispositivo, sistema operativo y versión, versión del juego, idioma y región, horas de inicio de sesión, tokens de sesión y registros de errores.
+- El token de notificaciones de tu dispositivo (Firebase Cloud Messaging), para poder enviarte notificaciones. El token se guarda en nuestro servidor junto con tu personaje.
+- Si el juego se cierra por un fallo, un informe de fallo: modelo de dispositivo, versión de Android, versión del juego, traza del error, hora del fallo e ID de instalación de Firebase (Firebase Crashlytics).
+- **Solo si activas «Medición de anuncios» en Ajustes:** primer inicio, fin del tutorial, nivel de la Torre de Control, compras (producto e importe), el ID de publicidad de tu dispositivo, ID de instalación de Firebase y una ubicación aproximada obtenida de tu dirección IP (país/ciudad) (Firebase Analytics).
 
 **Correspondencia con soporte**
 
@@ -48,7 +51,7 @@ Responsable del tratamiento: **TuncerStudio** — Contacto: **tuncerstudio@gmail
 
 - Tu foto de perfil, si decides subir una (detalles en la sección 2).
 
-Actualmente el juego **no muestra anuncios** y **no contiene SDK de publicidad ni de analítica de terceros**. En la sección 2 se explica qué permisos del dispositivo se piden y por qué.
+**Dentro del juego no se muestran anuncios.** El juego usa los servicios **Firebase** de Google para notificaciones, informes de fallos y, solo con tu permiso, medición de anuncios (detalles en la sección 3). En la sección 2 se explica qué permisos del dispositivo se piden y por qué.
 
 ## 2. Permisos del dispositivo, fotos y foto de perfil
 
@@ -59,9 +62,10 @@ El juego solo pide un permiso cuando quieres usar la función que lo necesita. S
 | Internet y estado de red | Siempre (sin ventana de permiso) | Conectar con el servidor, guardar tu progreso, chat y compras |
 | Fotos y multimedia (galería) | Al elegir una foto de perfil o adjuntar una foto o vídeo a una solicitud de soporte | Obtener **solo la foto o el vídeo que tú elijas**. En Android 13 y posteriores se usa el selector de fotos del sistema, así que el juego no puede ver toda tu galería. En versiones anteriores se pide permiso de lectura de almacenamiento/multimedia, pero igualmente solo se lee el archivo elegido. |
 | Cámara | Solo si haces tu foto de perfil con la opción «Hacer foto» | Obtener la única foto que haces en ese momento. La cámara nunca funciona en segundo plano. |
-| Notificaciones | En el primer ajuste de notificaciones (Android 13 y posteriores) | Fin de construcciones/investigaciones, alertas de ataque, avisos de eventos y chat. Puedes elegir cuáles recibir en los ajustes del juego. |
+| Notificaciones | Al abrir el juego por primera vez (Android 13 y posteriores) | Avisarte si atacan tu aeropuerto con el juego cerrado; fin de construcciones/investigaciones, avisos de eventos y chat. Puedes elegir cuáles recibir en los ajustes del juego y desactivar el permiso en los ajustes del teléfono. |
+| ID de publicidad (AD_ID) | Sin ventana de permiso propia | Solo se lee si activas «Medición de anuncios» en Ajustes, para medir cuántos jugadores atraen los anuncios externos del juego. Con la medición desactivada no se lee ni se envía. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Google del teléfono. |
 | Facturación de Google Play | Al hacer una compra | Pago y verificación de compras a través de Google Play |
-
+ Si activas la medición de anuncios, Google obtiene de tu dirección IP solo una ubicación aproximada a nivel de país y ciudad; nunca se recoge tu ubicación GPS.
 El juego **no accede a tu ubicación, contactos, micrófono, registro de llamadas, SMS ni a otras aplicaciones.** Nunca examina, enumera ni sube por su cuenta fotos de tu galería.
 
 **Cómo se trata tu foto de perfil**
@@ -76,7 +80,34 @@ El juego **no accede a tu ubicación, contactos, micrófono, registro de llamada
 
 **Las fotos y vídeos adjuntos a solicitudes de soporte** solo los ve nuestro equipo de soporte para resolver tu solicitud, nunca se muestran a otros jugadores y se guardan hasta 1 año después de cerrar la solicitud.
 
-## 3. Cómo usamos tus datos
+## 3. Servicios de Firebase (Google)
+
+Dentro del juego no hay anuncios. Anunciamos el juego en otras aplicaciones y sitios web. El juego usa tres servicios Firebase de Google. En ellos, Google actúa como proveedor que trata datos por cuenta nuestra.
+
+**Firebase Cloud Messaging (notificaciones)**
+
+- **Cuándo funciona:** Si has permitido las notificaciones.
+- **Datos:** El token de notificaciones de tu dispositivo, guardado en nuestro servidor con tu personaje.
+- **Para qué:** Avisarte si atacan tu aeropuerto con el juego cerrado (como máximo 1 notificación por minuto). Las notificaciones de hora conocida (p. ej., edificio terminado) se programan directamente en tu teléfono.
+- **Cómo desactivarlo:** Ajustes de notificaciones del juego o permiso de notificaciones del teléfono.
+
+**Firebase Crashlytics (informes de fallos)**
+
+- **Cuándo funciona:** Siempre; solo se envía un informe si el juego se cierra por un fallo o hay un error grave.
+- **Datos:** Modelo de dispositivo, versión de Android, versión del juego, traza del error, hora del fallo e ID de instalación de Firebase. No se envían tu nombre de jugador, mensajes ni datos de pago.
+- **Para qué:** Encontrar y corregir los errores que cierran el juego (interés legítimo).
+
+**Firebase Analytics (medición de anuncios)**
+
+- **Cuándo funciona:** **Desactivado por defecto.** Solo funciona si activas **Ajustes > Medición de anuncios**.
+- **Datos:** Primer inicio, fin del tutorial, nivel de la Torre de Control, compras (producto e importe), ID de publicidad, ID de instalación de Firebase, ubicación aproximada por IP (país/ciudad), versión del dispositivo y del juego.
+- **Para qué:** Medir cuáles de nuestros anuncios externos traen jugadores al juego. No se usa para anuncios personalizados (el consentimiento de personalización está siempre desactivado). No se envían el chat ni los mensajes del juego.
+- **Base y retirada:** Consentimiento. En cuanto desactivas el interruptor, no se envían datos nuevos.
+
+Cómo trata Google los datos: [Política de privacidad de Google](https://policies.google.com/privacy) e [información de privacidad de Firebase](https://firebase.google.com/support/privacy).
+
+
+## 4. Cómo usamos tus datos
 
 | Finalidad | Base jurídica |
 | --- | --- |
@@ -89,19 +120,22 @@ El juego **no accede a tu ubicación, contactos, micrófono, registro de llamada
 | Revisar fotos de perfil en busca de contenido inapropiado | Interés legítimo |
 | Responder a tus solicitudes de soporte | Ejecución de un contrato, interés legítimo |
 | Enviar un aviso de seguridad al iniciar sesión desde un dispositivo nuevo | Interés legítimo |
+| Encontrar errores con informes de fallos (Crashlytics) | Interés legítimo |
+| Enviar avisos de ataque con el juego cerrado (Cloud Messaging) | Ejecución de un contrato; permiso de notificaciones (consentimiento) |
+| Medir el efecto de los anuncios externos del juego (Analytics) | Consentimiento (Ajustes > Medición de anuncios); puedes retirarlo cuando quieras |
 | Enviar notificaciones | Permiso del dispositivo (consentimiento); puedes desactivarlo cuando quieras |
 | Cumplir requerimientos legales y llevar la contabilidad | Obligación legal |
 
-## 4. Qué pueden ver otros jugadores
+## 5. Qué pueden ver otros jugadores
 
 Tu nombre de jugador, avatar o foto de perfil, nivel VIP, ID de jugador, alianza, poder, clasificaciones, tu aeropuerto en el mapa y los mensajes que publiques en chats públicos son visibles para otros jugadores. Los mensajes denunciados y los registros relacionados pueden verlos, para su revisión, nuestro equipo y **moderadores voluntarios que son jugadores**. Si te transfieres de servidor o los servidores se fusionan, tus datos de juego pasan al nuevo servidor y los jugadores de allí pueden verlos. No compartas datos personales (teléfono, dirección, correo, etc.) en el chat.
 
-## 5. Con quién compartimos datos
+## 6. Con quién compartimos datos
 
 **No vendemos** tus datos personales. Solo los compartimos en la medida necesaria con:
 
-- **Google:** para verificar compras de Google Play y para el inicio de sesión con Google.
-- **Proveedores de alojamiento e infraestructura:** los servicios donde funcionan nuestros servidores y base de datos.
+- **Google (Firebase y Google Play):** para verificar compras de Google Play, el inicio de sesión con Google, las notificaciones, los informes de fallos y, solo con tu permiso, la medición de anuncios.
+- **Google Cloud:** nuestros servidores y base de datos funcionan en el centro de datos de Google Cloud en Fráncfort (Alemania).
 - **Proveedor de servicios de pago:** para procesar los pagos de la tienda web.
 - **Servicio de moderación de imágenes:** si se usa, solo la foto de perfil que subas, para revisar si es inapropiada.
 - **Servicio de traducción:** solo el texto del mensaje, cuando usas la traducción del chat.
@@ -109,11 +143,11 @@ Tu nombre de jugador, avatar o foto de perfil, nivel VIP, ID de jugador, alianza
 
 Nuestros proveedores solo tratan los datos siguiendo nuestras instrucciones y conforme a esta política.
 
-## 6. Transferencias internacionales
+## 7. Transferencias internacionales
 
-Nuestros servidores y proveedores pueden estar fuera de Turquía o de tu país. En ese caso, tus datos se transfieren con las garantías exigidas por la KVKK y el RGPD (como las cláusulas contractuales tipo).
+Nuestros servidores de juego están en la Unión Europea (Alemania). Para los jugadores en Turquía esto supone una transferencia al extranjero, que se realiza con las garantías del artículo 9 de la KVKK (contratos tipo). Firebase y otros proveedores también pueden tratar datos en otros países, incluido EE. UU.; estas transferencias se basan en garantías exigidas por la KVKK y el RGPD, como las cláusulas contractuales tipo y el Marco de Privacidad de Datos UE-EE. UU.
 
-## 7. Conservación
+## 8. Conservación
 
 - Los datos de cuenta y de juego se conservan mientras exista tu cuenta.
 - Tras solicitar la eliminación de la cuenta hay un periodo de espera de 30 días en el que puedes cancelar la solicitud. Después, tus datos se eliminan o anonimizan en un plazo de 30 días.
@@ -123,29 +157,34 @@ Nuestros servidores y proveedores pueden estar fuera de Turquía o de tu país. 
 - Las solicitudes de soporte y sus adjuntos se guardan hasta 1 año después de cerrarse.
 - Los registros de denuncias y sanciones se guardan hasta 1 año para evitar abusos repetidos.
 - Los registros técnicos y de seguridad se guardan hasta 90 días.
+- Token de notificaciones: hasta que cierres sesión, desinstales el juego o se elimine tu cuenta; los tokens no válidos se borran.
+- Informes de fallos: Google los guarda 90 días.
+- Datos de medición de anuncios: se guardan 2 meses en Google Analytics.
 
-## 8. Seguridad
+## 9. Seguridad
 
 Las conexiones con nuestro servidor están cifradas (HTTPS), las claves secretas se guardan como hash, cada nuevo inicio de sesión cierra la sesión del dispositivo anterior y el acceso a los datos está restringido. Ningún sistema es totalmente seguro, pero tomamos medidas técnicas y organizativas razonables para proteger tus datos.
 
-## 9. Menores
+## 10. Menores
 
 El Servicio no está dirigido a menores de 13 años y no recopilamos a sabiendas datos de menores de 13 años. Si tu país fija una edad mayor para los servicios digitales (en España, 14 años para el consentimiento), se aplica esa edad. Si crees que un menor de 13 años nos ha dado datos, escríbenos y los eliminaremos.
 
-## 10. Tus derechos
+## 11. Tus derechos
 
 Según el artículo 11 de la Ley turca n.º 6698 (KVKK) y, si estás en la UE/EEE, el RGPD, tienes derecho a: saber si tratamos tus datos, acceder a ellos y obtener una copia, solicitar su rectificación o supresión, solicitar la limitación del tratamiento u oponerte, solicitar la portabilidad, retirar tu consentimiento y reclamar ante la autoridad de protección de datos competente.
 
+Puedes retirar tu consentimiento a la medición de anuncios en cualquier momento desactivando **Ajustes > Medición de anuncios** en el juego.
+
 Para ejercerlos, escribe a **tuncerstudio@gmail.com** indicando tu ID de jugador. Responderemos en un plazo de 30 días tras verificar tu identidad.
 
-## 11. Eliminar tu cuenta
+## 12. Eliminar tu cuenta
 
 Puedes solicitar la eliminación de tu cuenta en el juego en **Ajustes > Centro de usuario > Eliminar cuenta** o, sin instalar el juego, enviando un correo a **tuncerstudio@gmail.com** con el asunto «Solicitud de eliminación de cuenta» y tu ID de jugador. Cuando nuestro equipo de soporte verifique y apruebe la solicitud, comenzará un periodo de espera de 30 días. Al eliminar la cuenta, tu progreso, el contenido comprado y las monedas del juego se pierden de forma permanente y no pueden recuperarse. Los registros de compras pueden conservarse durante el plazo legal y los de sanciones durante los plazos indicados arriba para evitar abusos repetidos.
 
-## 12. Cambios en esta política
+## 13. Cambios en esta política
 
 Podemos actualizar esta política de vez en cuando. Anunciaremos los cambios importantes en el juego. La versión vigente se publica siempre en esta página, con la fecha de entrada en vigor actualizada arriba.
 
-## 13. Contacto
+## 14. Contacto
 
 TuncerStudio — **tuncerstudio@gmail.com**

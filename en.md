@@ -1,6 +1,6 @@
 # Last Airport: Survival — Privacy Policy
 
-**Effective date:** December 21, 2026
+**Effective date:** December 23, 2026
 
 This Privacy Policy explains how TuncerStudio ("we", "us") collects, uses, shares and protects your personal data when you use the **Last Airport: Survival** mobile game (Android package `com.erenfrt.lastairport`), its game servers and its web store (the "Service"). By using the Service you acknowledge that you have read this policy. For the rules of using the Service, see the [Terms of Service](sartlar.html).
 
@@ -38,6 +38,9 @@ Data controller: **TuncerStudio** — Contact: **tuncerstudio@gmail.com**
 **Technical data**
 
 - IP address, device model, operating system and version, game version, language and region settings, login times, session tokens and error logs.
+- Your device's notification token (Firebase Cloud Messaging), so we can send notifications. The token is stored on our server with your character.
+- If the game crashes, a crash report: device model, Android version, game version, the stack trace of the error, crash time and Firebase installation ID (Firebase Crashlytics).
+- **Only if you turn on "Ad measurement" in Settings:** first launch, tutorial completion, Control Tower level, purchases (product and amount), your device's advertising ID, Firebase installation ID and an approximate location derived from your IP address (country/city level) (Firebase Analytics).
 
 **Support correspondence**
 
@@ -48,7 +51,7 @@ Data controller: **TuncerStudio** — Contact: **tuncerstudio@gmail.com**
 
 - Your profile picture, if you choose to upload one (details in section 2).
 
-The game currently **shows no ads** and **contains no third-party advertising or analytics SDKs**. Which device permissions are requested and why is explained in section 2.
+**No ads are shown inside the game.** The game uses Google's **Firebase** services for notifications, crash reports and, only with your permission, ad measurement (details in section 3). Which device permissions are requested and why is explained in section 2.
 
 ## 2. Device permissions, photos and profile picture
 
@@ -59,9 +62,10 @@ The game asks for a permission only when you want to use the feature that needs 
 | Internet and network state | Always (no permission prompt) | Connecting to the game server, saving your progress, chat and purchases |
 | Photos and media (gallery) | When you choose a profile picture or attach a photo or video to a support ticket | Getting **only the photo or video you select**. On Android 13 and later the system photo picker is used, so the game cannot see your whole gallery. On older Android versions a storage/media read permission is requested, but still only the file you select is read. |
 | Camera | Only if you take a profile picture with the "Take photo" option | Getting the single photo you take at that moment. The camera never runs in the background. |
-| Notifications | At the first notification setting (Android 13 and later) | Building/research completion, attack alerts, event and chat notifications. You can choose which notifications you get in the game settings. |
+| Notifications | When the game first opens (Android 13 and later) | Telling you when your airport is attacked while the game is closed; building/research completion, event and chat notifications. You can choose which notifications you get in the game settings and turn the permission off in your phone settings. |
+| Advertising ID (AD_ID) | No separate permission prompt | Read only if you turn on "Ad measurement" in Settings, to measure how many players the game's external ads bring in. When measurement is off it is not read or sent. You can reset or delete your advertising ID in your phone's Google settings. |
 | Google Play billing | When you make a purchase | Payment and purchase verification through Google Play |
-
+ If you turn on ad measurement, Google derives only an approximate country- and city-level location from your IP address; your GPS location is never collected.
 The game **does not access your location, contacts, microphone, call logs, SMS or other apps.** It never scans, lists or uploads photos from your gallery on its own.
 
 **How your profile picture is handled**
@@ -76,7 +80,34 @@ The game **does not access your location, contacts, microphone, call logs, SMS o
 
 **Photos and videos attached to support tickets** are seen only by our support team to resolve your ticket, are never shown to other players, and are kept for up to 1 year after the ticket is closed.
 
-## 3. How we use your data
+## 3. Firebase (Google) services
+
+There are no ads inside the game. We advertise the game in other apps and websites. The game uses three of Google's Firebase services. For these services Google is a service provider processing data on our behalf.
+
+**Firebase Cloud Messaging (notifications)**
+
+- **When it runs:** If you have allowed notifications.
+- **Data:** Your device's notification token, stored on our server with your character.
+- **Why:** To tell you when your airport is attacked while the game is closed (at most 1 notification per minute). Notifications with a known time (e.g. a building finished) are scheduled directly on your phone.
+- **Turning it off:** In-game notification settings or your phone's notification permission.
+
+**Firebase Crashlytics (crash reports)**
+
+- **When it runs:** Always; a report is sent only when the game crashes or hits a serious error.
+- **Data:** Device model, Android version, game version, stack trace, crash time and Firebase installation ID. Your player name, messages and payment details are not sent.
+- **Why:** To find and fix errors that crash the game (legitimate interest).
+
+**Firebase Analytics (ad measurement)**
+
+- **When it runs:** **Off by default.** It runs only if you turn on **Settings > Ad measurement**.
+- **Data:** First launch, tutorial completion, Control Tower level, purchases (product and amount), advertising ID, Firebase installation ID, approximate location from your IP address (country/city), device and game version.
+- **Why:** To measure which of our external ads bring players to the game. It is not used for personalised ads (ad personalisation consent is always off). Chat and in-game messages are not sent.
+- **Basis and withdrawal:** Consent. As soon as you turn the switch off, no new data is sent.
+
+How Google processes data: [Google Privacy Policy](https://policies.google.com/privacy) and [Firebase privacy information](https://firebase.google.com/support/privacy).
+
+
+## 4. How we use your data
 
 | Purpose | Legal basis |
 | --- | --- |
@@ -89,19 +120,22 @@ The game **does not access your location, contacts, microphone, call logs, SMS o
 | Checking profile pictures for inappropriate content | Legitimate interest |
 | Answering your support requests | Performance of a contract, legitimate interest |
 | Sending a security notice when you log in from a new device | Legitimate interest |
+| Finding errors through crash reports (Crashlytics) | Legitimate interest |
+| Sending attack notifications while the game is closed (Cloud Messaging) | Performance of a contract; notification permission (consent) |
+| Measuring the effect of the game's external ads (Analytics) | Consent (Settings > Ad measurement); you can withdraw it at any time |
 | Sending notifications | Your device permission (consent); you can turn it off at any time |
 | Complying with legal requests and keeping accounting records | Legal obligation |
 
-## 4. What other players can see
+## 5. What other players can see
 
 Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team and by **volunteer player moderators**. When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.
 
-## 5. Who we share data with
+## 6. Who we share data with
 
 We **do not sell** your personal data. We share it only where needed, with:
 
-- **Google:** to verify Google Play purchases and for Google sign-in.
-- **Hosting and infrastructure providers:** the services that run our game servers and database.
+- **Google (Firebase and Google Play):** to verify Google Play purchases, for Google sign-in, notifications, crash reports and, only with your permission, ad measurement.
+- **Google Cloud:** our game servers and database run in Google Cloud's Frankfurt (Germany) data centre.
 - **Payment service provider:** to process web store payments.
 - **Image moderation service:** if used, only the profile picture you upload, to check it for inappropriate content.
 - **Translation service:** only the text of a message, when you use the chat translation feature.
@@ -109,11 +143,11 @@ We **do not sell** your personal data. We share it only where needed, with:
 
 Our service providers process data only on our instructions and in line with this policy.
 
-## 6. International transfers
+## 7. International transfers
 
-Our servers and service providers may be located outside Türkiye or your country. In that case your data is transferred with the safeguards required by KVKK and the GDPR (such as standard contractual clauses).
+Our game servers are located in the European Union (Germany). For players in Türkiye this means data is transferred abroad; the transfer follows the safeguards of Article 9 of KVKK (standard contracts). Firebase and other service providers may also process data in other countries, including the United States; these transfers rely on safeguards required by KVKK and the GDPR, such as standard contractual clauses and the EU-U.S. Data Privacy Framework.
 
-## 7. Retention
+## 8. Retention
 
 - Account and game data are kept for as long as your account exists.
 - After an account deletion request there is a 30-day waiting period during which you can cancel the request. After that, your account and game data are deleted or anonymised within 30 days.
@@ -123,29 +157,34 @@ Our servers and service providers may be located outside Türkiye or your countr
 - Support tickets and their attachments are kept for up to 1 year after the ticket is closed.
 - Report and sanction records are kept for up to 1 year to prevent repeated abuse.
 - Technical and security logs are kept for up to 90 days.
+- Notification token: until you log out, uninstall the game or your account is deleted; invalid tokens are deleted.
+- Crash reports: kept by Google for 90 days.
+- Ad measurement data: kept in Google Analytics for 2 months.
 
-## 8. Security
+## 9. Security
 
 Connections to our server are encrypted (HTTPS), secret keys are stored hashed, the previous device's session is ended at every new login, and access to data is restricted. No system is perfectly secure, but we take reasonable technical and organisational measures to protect your data.
 
-## 9. Children
+## 10. Children
 
 The Service is not directed to children under 13, and we do not knowingly collect personal data from children under 13. If your country sets a higher age for digital services, that age applies. If you believe a child under 13 has given us data, contact us and we will delete it.
 
-## 10. Your rights
+## 11. Your rights
 
 Under Article 11 of Turkish Law No. 6698 (KVKK) and, if you are in the EU/EEA, the GDPR, you have the right to: learn whether your data is processed, access and get a copy of your data, request correction or deletion, request restriction of or object to processing, request data portability, withdraw consent, and complain to the relevant data protection authority (in Türkiye, the Personal Data Protection Authority).
 
+You can withdraw your consent to ad measurement at any time by turning off **Settings > Ad measurement** in the game.
+
 To make a request, email **tuncerstudio@gmail.com** with your player ID. We will respond within 30 days after verifying your identity.
 
-## 11. Deleting your account
+## 12. Deleting your account
 
 You can request account deletion in the game under **Settings > User Center > Delete Account**, or without installing the game by emailing **tuncerstudio@gmail.com** with the subject "Account deletion request" and your player ID. After our support team verifies and approves the request, a 30-day waiting period begins. When your account is deleted, your progress, purchased content and in-game currencies are permanently lost and cannot be restored. Purchase records may be kept for the legally required period, and sanction records for the periods above to prevent repeated abuse.
 
-## 12. Changes to this policy
+## 13. Changes to this policy
 
 We may update this policy from time to time. We will announce significant changes in the game. The current version is always published on this page, with the effective date at the top updated.
 
-## 13. Contact
+## 14. Contact
 
 TuncerStudio — **tuncerstudio@gmail.com**
