@@ -67,8 +67,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>İletişim içerikleri</strong></p>
 <ul>
 <li>Dünya, ittifak, grup ve özel sohbet mesajları, oyun içi posta, ittifak duyuruları.</li>
-<li>Arkadaş listeniz, arkadaşlık istekleri, grup üyelikleri ve engelleme listeniz.</li>
+<li>Arkadaş listeniz, arkadaşlarınıza verdiğiniz takma adlar, arkadaşlık istekleri, grup üyelikleri, engelleme listeniz ve özel mesaj ayarlarınız (sabitleme, sessize alma, yabancılardan mesaj alma).</li>
 <li>Gönderdiğiniz veya hakkınızda yapılan şikâyetler, moderasyon kararları ve itirazlar.</li>
+<li>Kendi mesajınızı gönderdikten sonraki 2 dakika içinde geri çekerseniz metni silinir. Bir moderatörün sildiği mesaj, gerekçesiyle birlikte şikâyet kaydına kopyalanır ve inceleme için saklanır.</li>
+<li>Size moderatör veya yönetici rolü verilirse yaptığınız her yönetim işlemi (kim, ne, ne zaman) işlem kaydında tutulur.</li>
 <li>Sohbet çeviri ayarlarınız ve çeviri için gönderilen mesaj metinleri.</li>
 </ul>
 <p><strong>Satın alma verileri</strong></p>
@@ -243,7 +245,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. Diğer oyuncuların görebildikleri</h2>
-<p>Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, inceleme amacıyla ekibimiz (ileride yetkilendirebileceğimiz gönüllü oyuncu moderatörler dahil) görebilir. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.</p>
+<p>Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, inceleme amacıyla ekibimiz ve <strong>gönüllü oyuncu moderatörler</strong> görebilir. Moderatörler yalnızca sohbet şikâyetlerini ve şikâyet edilen mesajları görür; hesap, satın alma, destek ve kişisel bilgilerinize erişemez. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.</p>
 <h2>6. Verileri kimlerle paylaşırız</h2>
 <p>Kişisel verilerinizi <strong>satmayız</strong>. Yalnızca aşağıdaki durumlarda, gerektiği kadar paylaşırız:</p>
 <ul>
@@ -266,6 +268,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Profil fotoğrafı siz değiştirene veya kaldırana kadar; eski fotoğraf en geç 30 gün içinde silinir.</li>
 <li>Destek talepleri, talep kapandıktan sonra en fazla 1 yıl saklanır.</li>
 <li>Şikâyet ve yaptırım kayıtları, kötüye kullanımın tekrarını önlemek için en fazla 1 yıl saklanır.</li>
+<li>Arkadaş listesi ve takma adlar: siz kaldırana veya hesabınız silinene kadar.</li>
+<li>Yönetim işlem kaydı: 1 yıl.</li>
 <li>Teknik ve güvenlik kayıtları en fazla 90 gün saklanır.</li>
 <li>Bildirim belirteci: oturumu kapatana, oyunu silene veya hesabınız silinene kadar; geçersiz belirteçler silinir.</li>
 <li>Çökme raporları: Google tarafından 90 gün saklanır.</li>
@@ -310,8 +314,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>Communications</strong></p>
 <ul>
 <li>World, alliance, group and private chat messages, in-game mail and alliance announcements.</li>
-<li>Your friend list, friend requests, group memberships and block list.</li>
+<li>Your friend list, the nicknames you give friends, friend requests, group memberships, block list and private message settings (pinning, muting, receiving messages from strangers).</li>
 <li>Reports you send or that are made about you, moderation decisions and appeals.</li>
+<li>If you withdraw your own message within 2 minutes of sending it, its text is deleted. A message deleted by a moderator is copied, with the reason, into the report record and kept for review.</li>
+<li>If you are given a moderator or administrator role, every moderation action you take (who, what, when) is kept in an action log.</li>
 <li>Your chat translation settings and the message texts sent for translation.</li>
 </ul>
 <p><strong>Purchase data</strong></p>
@@ -486,7 +492,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. What other players can see</h2>
-<p>Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team (including volunteer player moderators we may authorise in the future). When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.</p>
+<p>Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team and by <strong>volunteer player moderators</strong>. Moderators see only chat reports and reported messages; they cannot access your account, purchase, support or personal information. When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.</p>
 <h2>6. Who we share data with</h2>
 <p>We <strong>do not sell</strong> your personal data. We share it only where needed, with:</p>
 <ul>
@@ -509,6 +515,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Profile picture: until you change or remove it; an old photo is deleted within 30 days.</li>
 <li>Support tickets are kept for up to 1 year after the ticket is closed.</li>
 <li>Report and sanction records are kept for up to 1 year to prevent repeated abuse.</li>
+<li>Friend list and nicknames: until you remove them or your account is deleted.</li>
+<li>Moderation action log: 1 year.</li>
 <li>Technical and security logs are kept for up to 90 days.</li>
 <li>Notification token: until you log out, uninstall the game or your account is deleted; invalid tokens are deleted.</li>
 <li>Crash reports: kept by Google for 90 days.</li>
@@ -553,8 +561,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>Kommunikation</strong></p>
 <ul>
 <li>Welt-, Allianz-, Gruppen- und Privatchat-Nachrichten, Spielpost und Allianzankündigungen.</li>
-<li>Ihre Freundesliste, Freundschaftsanfragen, Gruppenmitgliedschaften und Blockierliste.</li>
+<li>Ihre Freundesliste, Spitznamen, die Sie Freunden geben, Freundschaftsanfragen, Gruppenmitgliedschaften, Blockierliste und Einstellungen für Privatnachrichten (Anheften, Stummschalten, Nachrichten von Fremden).</li>
 <li>Meldungen, die Sie senden oder die über Sie eingehen, Moderationsentscheidungen und Einsprüche.</li>
+<li>Ziehen Sie eine eigene Nachricht innerhalb von 2 Minuten nach dem Senden zurück, wird ihr Text gelöscht. Eine von einem Moderator gelöschte Nachricht wird mit Begründung in den Meldungsdatensatz kopiert und zur Prüfung aufbewahrt.</li>
+<li>Erhalten Sie eine Moderator- oder Administratorrolle, wird jede Ihrer Moderationsaktionen (wer, was, wann) in einem Aktionsprotokoll gespeichert.</li>
 <li>Ihre Chat-Übersetzungseinstellungen und die zur Übersetzung gesendeten Nachrichtentexte.</li>
 </ul>
 <p><strong>Kaufdaten</strong></p>
@@ -729,7 +739,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. Was andere Spieler sehen können</h2>
-<p>Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team (einschließlich ehrenamtlicher Spieler-Moderatoren, die wir künftig ernennen können) eingesehen werden. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).</p>
+<p>Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team und von <strong>ehrenamtlichen Spieler-Moderatoren</strong> eingesehen werden. Moderatoren sehen nur Chat-Meldungen und gemeldete Nachrichten; auf Ihre Konto-, Kauf-, Support- und persönlichen Daten haben sie keinen Zugriff. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).</p>
 <h2>6. An wen wir Daten weitergeben</h2>
 <p>Wir <strong>verkaufen</strong> Ihre personenbezogenen Daten <strong>nicht</strong>. Wir geben sie nur im erforderlichen Umfang weiter an:</p>
 <ul>
@@ -752,6 +762,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Profilbild: bis Sie es ändern oder entfernen; ein altes Foto wird innerhalb von 30 Tagen gelöscht.</li>
 <li>Support-Anfragen werden bis zu 1 Jahr nach Abschluss des Tickets gespeichert.</li>
 <li>Meldungs- und Sanktionsdaten werden bis zu 1 Jahr gespeichert, um wiederholten Missbrauch zu verhindern.</li>
+<li>Freundesliste und Spitznamen: bis Sie sie entfernen oder Ihr Konto gelöscht wird.</li>
+<li>Moderations-Aktionsprotokoll: 1 Jahr.</li>
 <li>Technische und Sicherheitsprotokolle werden bis zu 90 Tage gespeichert.</li>
 <li>Benachrichtigungstoken: bis Sie sich abmelden, das Spiel deinstallieren oder Ihr Konto gelöscht wird; ungültige Tokens werden gelöscht.</li>
 <li>Absturzberichte: von Google 90 Tage gespeichert.</li>
@@ -796,8 +808,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>Comunicaciones</strong></p>
 <ul>
 <li>Mensajes del chat mundial, de alianza, de grupo y privados, correo del juego y anuncios de alianza.</li>
-<li>Tu lista de amigos, solicitudes de amistad, grupos y lista de bloqueados.</li>
+<li>Tu lista de amigos, los apodos que pones a tus amigos, solicitudes de amistad, grupos, lista de bloqueados y ajustes de mensajes privados (fijar, silenciar, recibir mensajes de desconocidos).</li>
 <li>Denuncias que envías o que se hacen sobre ti, decisiones de moderación y apelaciones.</li>
+<li>Si retiras un mensaje tuyo en los 2 minutos siguientes a enviarlo, su texto se borra. Un mensaje borrado por un moderador se copia, con el motivo, en el registro de la denuncia y se guarda para su revisión.</li>
+<li>Si se te asigna un rol de moderador o administrador, cada acción de moderación que hagas (quién, qué, cuándo) se guarda en un registro de acciones.</li>
 <li>Tus ajustes de traducción del chat y los textos de mensajes enviados para traducir.</li>
 </ul>
 <p><strong>Datos de compra</strong></p>
@@ -972,7 +986,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. Qué pueden ver otros jugadores</h2>
-<p>Tu nombre de jugador, avatar o foto de perfil, nivel VIP, ID de jugador, alianza, poder, clasificaciones, tu aeropuerto en el mapa y los mensajes que publiques en chats públicos son visibles para otros jugadores. Los mensajes denunciados y los registros relacionados pueden verlos, para su revisión, nuestro equipo (incluidos los moderadores voluntarios que son jugadores que podamos autorizar en el futuro). Si te transfieres de servidor o los servidores se fusionan, tus datos de juego pasan al nuevo servidor y los jugadores de allí pueden verlos. No compartas datos personales (teléfono, dirección, correo, etc.) en el chat.</p>
+<p>Tu nombre de jugador, avatar o foto de perfil, nivel VIP, ID de jugador, alianza, poder, clasificaciones, tu aeropuerto en el mapa y los mensajes que publiques en chats públicos son visibles para otros jugadores. Los mensajes denunciados y los registros relacionados pueden verlos, para su revisión, nuestro equipo y <strong>moderadores voluntarios que son jugadores</strong>. Los moderadores solo ven las denuncias del chat y los mensajes denunciados; no pueden acceder a tu cuenta, compras, soporte ni datos personales. Si te transfieres de servidor o los servidores se fusionan, tus datos de juego pasan al nuevo servidor y los jugadores de allí pueden verlos. No compartas datos personales (teléfono, dirección, correo, etc.) en el chat.</p>
 <h2>6. Con quién compartimos datos</h2>
 <p><strong>No vendemos</strong> tus datos personales. Solo los compartimos en la medida necesaria con:</p>
 <ul>
@@ -995,6 +1009,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Foto de perfil: hasta que la cambies o la elimines; una foto antigua se borra en un plazo de 30 días.</li>
 <li>Las solicitudes de soporte se guardan hasta 1 año después de cerrarse.</li>
 <li>Los registros de denuncias y sanciones se guardan hasta 1 año para evitar abusos repetidos.</li>
+<li>Lista de amigos y apodos: hasta que los quites o se elimine tu cuenta.</li>
+<li>Registro de acciones de moderación: 1 año.</li>
 <li>Los registros técnicos y de seguridad se guardan hasta 90 días.</li>
 <li>Token de notificaciones: hasta que cierres sesión, desinstales el juego o se elimine tu cuenta; los tokens no válidos se borran.</li>
 <li>Informes de fallos: Google los guarda 90 días.</li>
@@ -1039,8 +1055,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>Communications</strong></p>
 <ul>
 <li>Messages du chat mondial, d'alliance, de groupe et privés, courrier du jeu et annonces d'alliance.</li>
-<li>Votre liste d'amis, demandes d'ami, groupes et liste de blocage.</li>
+<li>Votre liste d'amis, les surnoms que vous donnez à vos amis, les demandes d'ami, les groupes, la liste de blocage et vos réglages de messages privés (épingler, mettre en sourdine, recevoir des messages d'inconnus).</li>
 <li>Les signalements que vous envoyez ou qui vous concernent, les décisions de modération et les recours.</li>
+<li>Si vous retirez votre propre message dans les 2 minutes suivant son envoi, son texte est supprimé. Un message supprimé par un modérateur est copié, avec le motif, dans le dossier de signalement et conservé pour examen.</li>
+<li>Si un rôle de modérateur ou d'administrateur vous est attribué, chacune de vos actions de modération (qui, quoi, quand) est conservée dans un journal des actions.</li>
 <li>Vos paramètres de traduction du chat et le texte des messages envoyés pour traduction.</li>
 </ul>
 <p><strong>Données d'achat</strong></p>
@@ -1215,7 +1233,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. Ce que les autres joueurs peuvent voir</h2>
-<p>Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe (y compris les modérateurs bénévoles qui sont des joueurs que nous pourrons désigner à l'avenir). En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.</p>
+<p>Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe et par des <strong>modérateurs bénévoles qui sont des joueurs</strong>. Les modérateurs ne voient que les signalements du chat et les messages signalés ; ils n'ont pas accès à vos informations de compte, d'achat, de support ni à vos données personnelles. En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.</p>
 <h2>6. Avec qui nous partageons vos données</h2>
 <p>Nous <strong>ne vendons pas</strong> vos données personnelles. Nous les partageons uniquement dans la mesure nécessaire avec :</p>
 <ul>
@@ -1238,6 +1256,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Photo de profil : jusqu'à ce que vous la changiez ou la supprimiez ; une ancienne photo est effacée sous 30 jours.</li>
 <li>Les demandes de support sont conservées jusqu'à 1 an après la clôture du ticket.</li>
 <li>Les journaux de signalements et de sanctions sont conservés jusqu'à 1 an pour éviter la récidive.</li>
+<li>Liste d'amis et surnoms : jusqu'à ce que vous les supprimiez ou que votre compte soit supprimé.</li>
+<li>Journal des actions de modération : 1 an.</li>
 <li>Les journaux techniques et de sécurité sont conservés jusqu'à 90 jours.</li>
 <li>Jeton de notification : jusqu'à votre déconnexion, la désinstallation du jeu ou la suppression de votre compte ; les jetons invalides sont supprimés.</li>
 <li>Rapports de plantage : conservés 90 jours par Google.</li>
@@ -1282,8 +1302,10 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <p><strong>Comunicações</strong></p>
 <ul>
 <li>Mensagens do chat mundial, da aliança, de grupo e privadas, correio do jogo e anúncios da aliança.</li>
-<li>Sua lista de amigos, pedidos de amizade, grupos e lista de bloqueados.</li>
+<li>Sua lista de amigos, os apelidos que você dá aos amigos, pedidos de amizade, grupos, lista de bloqueados e configurações de mensagens privadas (fixar, silenciar, receber mensagens de desconhecidos).</li>
 <li>Denúncias que você envia ou que são feitas sobre você, decisões de moderação e recursos.</li>
+<li>Se você retirar uma mensagem sua em até 2 minutos após enviá-la, o texto é apagado. Uma mensagem apagada por um moderador é copiada, com o motivo, para o registro da denúncia e guardada para análise.</li>
+<li>Se você receber um papel de moderador ou administrador, cada ação de moderação que fizer (quem, o quê, quando) fica guardada em um registro de ações.</li>
 <li>Suas configurações de tradução do chat e os textos de mensagens enviados para tradução.</li>
 </ul>
 <p><strong>Dados de compra</strong></p>
@@ -1458,7 +1480,7 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 </tbody>
 </table>
 <h2>5. O que outros jogadores podem ver</h2>
-<p>Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe (incluindo moderadores voluntários que são jogadores que poderemos autorizar no futuro). Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.</p>
+<p>Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe e por <strong>moderadores voluntários que são jogadores</strong>. Os moderadores veem apenas as denúncias do chat e as mensagens denunciadas; não têm acesso aos seus dados de conta, compras, suporte ou dados pessoais. Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.</p>
 <h2>6. Com quem compartilhamos dados</h2>
 <p><strong>Não vendemos</strong> seus dados pessoais. Compartilhamos apenas na medida necessária com:</p>
 <ul>
@@ -1481,6 +1503,8 @@ footer { text-align:center; color:var(--muted); font-size:.9rem; padding:0 20px 
 <li>Foto de perfil: até você trocá-la ou removê-la; uma foto antiga é apagada em até 30 dias.</li>
 <li>Pedidos de suporte são mantidos por até 1 ano após o encerramento.</li>
 <li>Registros de denúncias e punições são mantidos por até 1 ano para evitar abusos repetidos.</li>
+<li>Lista de amigos e apelidos: até você removê-los ou sua conta ser excluída.</li>
+<li>Registro de ações de moderação: 1 ano.</li>
 <li>Registros técnicos e de segurança são mantidos por até 90 dias.</li>
 <li>Token de notificação: até você sair da conta, desinstalar o jogo ou ter a conta excluída; tokens inválidos são apagados.</li>
 <li>Relatórios de falhas: guardados pelo Google por 90 dias.</li>

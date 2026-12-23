@@ -25,8 +25,10 @@ Data controller: **TuncerStudio** — Contact: **tuncerstudio@gmail.com**
 **Communications**
 
 - World, alliance, group and private chat messages, in-game mail and alliance announcements.
-- Your friend list, friend requests, group memberships and block list.
+- Your friend list, the nicknames you give friends, friend requests, group memberships, block list and private message settings (pinning, muting, receiving messages from strangers).
 - Reports you send or that are made about you, moderation decisions and appeals.
+- If you withdraw your own message within 2 minutes of sending it, its text is deleted. A message deleted by a moderator is copied, with the reason, into the report record and kept for review.
+- If you are given a moderator or administrator role, every moderation action you take (who, what, when) is kept in an action log.
 - Your chat translation settings and the message texts sent for translation.
 
 **Purchase data**
@@ -125,7 +127,7 @@ How Google processes data: [Google Privacy Policy](https://policies.google.com/p
 
 ## 5. What other players can see
 
-Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team (including volunteer player moderators we may authorise in the future). When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.
+Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team and by **volunteer player moderators**. Moderators see only chat reports and reported messages; they cannot access your account, purchase, support or personal information. When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.
 
 ## 6. Who we share data with
 
@@ -153,6 +155,8 @@ Our game servers are located in the European Union (Germany). For players in Tü
 - Profile picture: until you change or remove it; an old photo is deleted within 30 days.
 - Support tickets are kept for up to 1 year after the ticket is closed.
 - Report and sanction records are kept for up to 1 year to prevent repeated abuse.
+- Friend list and nicknames: until you remove them or your account is deleted.
+- Moderation action log: 1 year.
 - Technical and security logs are kept for up to 90 days.
 - Notification token: until you log out, uninstall the game or your account is deleted; invalid tokens are deleted.
 - Crash reports: kept by Google for 90 days.

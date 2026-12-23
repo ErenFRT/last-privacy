@@ -25,8 +25,10 @@ Veri sorumlusu: **TuncerStudio** — İletişim: **tuncerstudio@gmail.com**
 **İletişim içerikleri**
 
 - Dünya, ittifak, grup ve özel sohbet mesajları, oyun içi posta, ittifak duyuruları.
-- Arkadaş listeniz, arkadaşlık istekleri, grup üyelikleri ve engelleme listeniz.
+- Arkadaş listeniz, arkadaşlarınıza verdiğiniz takma adlar, arkadaşlık istekleri, grup üyelikleri, engelleme listeniz ve özel mesaj ayarlarınız (sabitleme, sessize alma, yabancılardan mesaj alma).
 - Gönderdiğiniz veya hakkınızda yapılan şikâyetler, moderasyon kararları ve itirazlar.
+- Kendi mesajınızı gönderdikten sonraki 2 dakika içinde geri çekerseniz metni silinir. Bir moderatörün sildiği mesaj, gerekçesiyle birlikte şikâyet kaydına kopyalanır ve inceleme için saklanır.
+- Size moderatör veya yönetici rolü verilirse yaptığınız her yönetim işlemi (kim, ne, ne zaman) işlem kaydında tutulur.
 - Sohbet çeviri ayarlarınız ve çeviri için gönderilen mesaj metinleri.
 
 **Satın alma verileri**
@@ -125,7 +127,7 @@ Google'ın verileri nasıl işlediği: [Google Gizlilik Politikası](https://pol
 
 ## 5. Diğer oyuncuların görebildikleri
 
-Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, inceleme amacıyla ekibimiz (ileride yetkilendirebileceğimiz gönüllü oyuncu moderatörler dahil) görebilir. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.
+Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, inceleme amacıyla ekibimiz ve **gönüllü oyuncu moderatörler** görebilir. Moderatörler yalnızca sohbet şikâyetlerini ve şikâyet edilen mesajları görür; hesap, satın alma, destek ve kişisel bilgilerinize erişemez. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.
 
 ## 6. Verileri kimlerle paylaşırız
 
@@ -153,6 +155,8 @@ Oyun sunucularımız Avrupa Birliği'nde (Almanya) bulunur. Türkiye'deki oyuncu
 - Profil fotoğrafı siz değiştirene veya kaldırana kadar; eski fotoğraf en geç 30 gün içinde silinir.
 - Destek talepleri, talep kapandıktan sonra en fazla 1 yıl saklanır.
 - Şikâyet ve yaptırım kayıtları, kötüye kullanımın tekrarını önlemek için en fazla 1 yıl saklanır.
+- Arkadaş listesi ve takma adlar: siz kaldırana veya hesabınız silinene kadar.
+- Yönetim işlem kaydı: 1 yıl.
 - Teknik ve güvenlik kayıtları en fazla 90 gün saklanır.
 - Bildirim belirteci: oturumu kapatana, oyunu silene veya hesabınız silinene kadar; geçersiz belirteçler silinir.
 - Çökme raporları: Google tarafından 90 gün saklanır.

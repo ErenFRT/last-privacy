@@ -25,8 +25,10 @@ Verantwortlicher: **TuncerStudio** — Kontakt: **tuncerstudio@gmail.com**
 **Kommunikation**
 
 - Welt-, Allianz-, Gruppen- und Privatchat-Nachrichten, Spielpost und Allianzankündigungen.
-- Ihre Freundesliste, Freundschaftsanfragen, Gruppenmitgliedschaften und Blockierliste.
+- Ihre Freundesliste, Spitznamen, die Sie Freunden geben, Freundschaftsanfragen, Gruppenmitgliedschaften, Blockierliste und Einstellungen für Privatnachrichten (Anheften, Stummschalten, Nachrichten von Fremden).
 - Meldungen, die Sie senden oder die über Sie eingehen, Moderationsentscheidungen und Einsprüche.
+- Ziehen Sie eine eigene Nachricht innerhalb von 2 Minuten nach dem Senden zurück, wird ihr Text gelöscht. Eine von einem Moderator gelöschte Nachricht wird mit Begründung in den Meldungsdatensatz kopiert und zur Prüfung aufbewahrt.
+- Erhalten Sie eine Moderator- oder Administratorrolle, wird jede Ihrer Moderationsaktionen (wer, was, wann) in einem Aktionsprotokoll gespeichert.
 - Ihre Chat-Übersetzungseinstellungen und die zur Übersetzung gesendeten Nachrichtentexte.
 
 **Kaufdaten**
@@ -125,7 +127,7 @@ Wie Google Daten verarbeitet: [Google-Datenschutzerklärung](https://policies.go
 
 ## 5. Was andere Spieler sehen können
 
-Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team (einschließlich ehrenamtlicher Spieler-Moderatoren, die wir künftig ernennen können) eingesehen werden. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).
+Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team und von **ehrenamtlichen Spieler-Moderatoren** eingesehen werden. Moderatoren sehen nur Chat-Meldungen und gemeldete Nachrichten; auf Ihre Konto-, Kauf-, Support- und persönlichen Daten haben sie keinen Zugriff. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).
 
 ## 6. An wen wir Daten weitergeben
 
@@ -153,6 +155,8 @@ Unsere Spielserver befinden sich in der Europäischen Union (Deutschland). Für 
 - Profilbild: bis Sie es ändern oder entfernen; ein altes Foto wird innerhalb von 30 Tagen gelöscht.
 - Support-Anfragen werden bis zu 1 Jahr nach Abschluss des Tickets gespeichert.
 - Meldungs- und Sanktionsdaten werden bis zu 1 Jahr gespeichert, um wiederholten Missbrauch zu verhindern.
+- Freundesliste und Spitznamen: bis Sie sie entfernen oder Ihr Konto gelöscht wird.
+- Moderations-Aktionsprotokoll: 1 Jahr.
 - Technische und Sicherheitsprotokolle werden bis zu 90 Tage gespeichert.
 - Benachrichtigungstoken: bis Sie sich abmelden, das Spiel deinstallieren oder Ihr Konto gelöscht wird; ungültige Tokens werden gelöscht.
 - Absturzberichte: von Google 90 Tage gespeichert.

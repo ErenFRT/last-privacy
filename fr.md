@@ -25,8 +25,10 @@ Responsable du traitement : **TuncerStudio** — Contact : **tuncerstudio@gmail.
 **Communications**
 
 - Messages du chat mondial, d'alliance, de groupe et privés, courrier du jeu et annonces d'alliance.
-- Votre liste d'amis, demandes d'ami, groupes et liste de blocage.
+- Votre liste d'amis, les surnoms que vous donnez à vos amis, les demandes d'ami, les groupes, la liste de blocage et vos réglages de messages privés (épingler, mettre en sourdine, recevoir des messages d'inconnus).
 - Les signalements que vous envoyez ou qui vous concernent, les décisions de modération et les recours.
+- Si vous retirez votre propre message dans les 2 minutes suivant son envoi, son texte est supprimé. Un message supprimé par un modérateur est copié, avec le motif, dans le dossier de signalement et conservé pour examen.
+- Si un rôle de modérateur ou d'administrateur vous est attribué, chacune de vos actions de modération (qui, quoi, quand) est conservée dans un journal des actions.
 - Vos paramètres de traduction du chat et le texte des messages envoyés pour traduction.
 
 **Données d'achat**
@@ -125,7 +127,7 @@ Comment Google traite les données : [Règles de confidentialité de Google](htt
 
 ## 5. Ce que les autres joueurs peuvent voir
 
-Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe (y compris les modérateurs bénévoles qui sont des joueurs que nous pourrons désigner à l'avenir). En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.
+Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe et par des **modérateurs bénévoles qui sont des joueurs**. Les modérateurs ne voient que les signalements du chat et les messages signalés ; ils n'ont pas accès à vos informations de compte, d'achat, de support ni à vos données personnelles. En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.
 
 ## 6. Avec qui nous partageons vos données
 
@@ -153,6 +155,8 @@ Nos serveurs de jeu se trouvent dans l'Union européenne (Allemagne). Pour les j
 - Photo de profil : jusqu'à ce que vous la changiez ou la supprimiez ; une ancienne photo est effacée sous 30 jours.
 - Les demandes de support sont conservées jusqu'à 1 an après la clôture du ticket.
 - Les journaux de signalements et de sanctions sont conservés jusqu'à 1 an pour éviter la récidive.
+- Liste d'amis et surnoms : jusqu'à ce que vous les supprimiez ou que votre compte soit supprimé.
+- Journal des actions de modération : 1 an.
 - Les journaux techniques et de sécurité sont conservés jusqu'à 90 jours.
 - Jeton de notification : jusqu'à votre déconnexion, la désinstallation du jeu ou la suppression de votre compte ; les jetons invalides sont supprimés.
 - Rapports de plantage : conservés 90 jours par Google.

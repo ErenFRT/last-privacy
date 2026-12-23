@@ -25,8 +25,10 @@ Controlador dos dados: **TuncerStudio** — Contato: **tuncerstudio@gmail.com**
 **Comunicações**
 
 - Mensagens do chat mundial, da aliança, de grupo e privadas, correio do jogo e anúncios da aliança.
-- Sua lista de amigos, pedidos de amizade, grupos e lista de bloqueados.
+- Sua lista de amigos, os apelidos que você dá aos amigos, pedidos de amizade, grupos, lista de bloqueados e configurações de mensagens privadas (fixar, silenciar, receber mensagens de desconhecidos).
 - Denúncias que você envia ou que são feitas sobre você, decisões de moderação e recursos.
+- Se você retirar uma mensagem sua em até 2 minutos após enviá-la, o texto é apagado. Uma mensagem apagada por um moderador é copiada, com o motivo, para o registro da denúncia e guardada para análise.
+- Se você receber um papel de moderador ou administrador, cada ação de moderação que fizer (quem, o quê, quando) fica guardada em um registro de ações.
 - Suas configurações de tradução do chat e os textos de mensagens enviados para tradução.
 
 **Dados de compra**
@@ -125,7 +127,7 @@ Como o Google trata os dados: [Política de Privacidade do Google](https://polic
 
 ## 5. O que outros jogadores podem ver
 
-Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe (incluindo moderadores voluntários que são jogadores que poderemos autorizar no futuro). Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.
+Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe e por **moderadores voluntários que são jogadores**. Os moderadores veem apenas as denúncias do chat e as mensagens denunciadas; não têm acesso aos seus dados de conta, compras, suporte ou dados pessoais. Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.
 
 ## 6. Com quem compartilhamos dados
 
@@ -153,6 +155,8 @@ Nossos servidores de jogo ficam na União Europeia (Alemanha). Para jogadores na
 - Foto de perfil: até você trocá-la ou removê-la; uma foto antiga é apagada em até 30 dias.
 - Pedidos de suporte são mantidos por até 1 ano após o encerramento.
 - Registros de denúncias e punições são mantidos por até 1 ano para evitar abusos repetidos.
+- Lista de amigos e apelidos: até você removê-los ou sua conta ser excluída.
+- Registro de ações de moderação: 1 ano.
 - Registros técnicos e de segurança são mantidos por até 90 dias.
 - Token de notificação: até você sair da conta, desinstalar o jogo ou ter a conta excluída; tokens inválidos são apagados.
 - Relatórios de falhas: guardados pelo Google por 90 dias.
