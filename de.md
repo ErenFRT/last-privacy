@@ -61,7 +61,6 @@ Das Spiel fragt eine Berechtigung nur dann an, wenn Sie die Funktion nutzen möc
 | --- | --- | --- |
 | Internet und Netzwerkstatus | Immer (keine Abfrage) | Verbindung zum Spielserver, Speichern des Fortschritts, Chat und Käufe |
 | Fotos und Medien (Galerie) | Wenn Sie ein Profilbild auswählen | Nur das **von Ihnen ausgewählte** Foto erhalten. Ab Android 13 wird die Fotoauswahl des Systems verwendet; das Spiel sieht Ihre Galerie nicht vollständig. Bei älteren Android-Versionen wird eine Speicher-/Medien-Leseberechtigung angefragt, gelesen wird aber nur die ausgewählte Datei. |
-| Kamera | Nur wenn Sie ein Profilbild mit „Foto aufnehmen“ erstellen | Das eine Foto erhalten, das Sie in dem Moment aufnehmen. Die Kamera läuft nie im Hintergrund. |
 | Benachrichtigungen | Beim ersten Start des Spiels (ab Android 13) | Sie benachrichtigen, wenn Ihr Flughafen angegriffen wird, während das Spiel geschlossen ist; Abschluss von Bau/Forschung, Event- und Chat-Benachrichtigungen. Welche Sie erhalten, wählen Sie in den Spieleinstellungen; die Berechtigung können Sie in den Telefoneinstellungen abschalten. |
 | Werbe-ID (AD_ID) | Keine eigene Abfrage | Wird nur gelesen, wenn Sie in den Einstellungen „Werbemessung“ einschalten, um zu messen, wie viele Spieler die externe Werbung für das Spiel bringt. Ist die Messung aus, wird sie weder gelesen noch gesendet. Sie können Ihre Werbe-ID in den Google-Einstellungen Ihres Telefons zurücksetzen oder löschen. |
 | Google-Play-Abrechnung | Beim Kauf | Zahlung und Kaufprüfung über Google Play |
@@ -72,7 +71,7 @@ Das Spiel **greift nicht auf Ihren Standort, Ihre Kontakte, Ihr Mikrofon, Anrufp
 
 - **Was erhoben wird:** Nur das eine Bild, das Sie als Profilbild auswählen. Es wird auf Ihrem Gerät zugeschnitten und verkleinert; versteckte Angaben im Foto wie Standort, Gerätemodell und Aufnahmedatum (EXIF-Metadaten) werden vor dem Hochladen entfernt.
 - **Wo es gespeichert wird:** Auf unseren Servern, verknüpft mit Ihrem Konto.
-- **Wer es sieht:** Ihr Profilbild ersetzt Ihren Avatar und **ist für andere Spieler sichtbar** – im Profil, im Chat, in Allianzlisten, Ranglisten und auf der Karte. Laden Sie kein Foto hoch, das andere nicht sehen sollen.
+- **Wer es sieht:** Ihr Foto ist nur für Sie sichtbar, bis unser Team es geprüft und freigegeben hat. Danach ersetzt es Ihren Avatar und **ist für andere Spieler sichtbar** – im Profil, im Chat, in Allianzlisten, Ranglisten und auf der Karte. Laden Sie kein Foto hoch, das andere nicht sehen sollen.
 - **Moderation:** Fotos können automatisch und/oder manuell von unserem Team geprüft werden. Spieler können unangemessene Fotos melden. Fotos, die gegen die Nutzungsbedingungen verstoßen (z. B. Nacktheit, Gewalt, Hass, fremde Gesichter oder persönliche Daten), werden ohne Ankündigung entfernt, und Ihr Konto kann sanktioniert werden.
 - **Speicherdauer:** Ihr Foto wird gespeichert, bis Sie es ändern oder entfernen. Ein ersetztes oder entferntes Foto wird innerhalb von 30 Tagen von unseren Servern gelöscht. Ein gemeldetes Foto kann bis zum Abschluss der Prüfung aufbewahrt werden.
 - **Löschung:** Sie können Ihr Profilbild jederzeit entfernen und zu einem der vorgegebenen Avatare zurückkehren. Bei Löschung Ihres Kontos wird auch Ihr Foto gelöscht.
@@ -126,7 +125,7 @@ Wie Google Daten verarbeitet: [Google-Datenschutzerklärung](https://policies.go
 
 ## 5. Was andere Spieler sehen können
 
-Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team und von **ehrenamtlichen Spieler-Moderatoren** eingesehen werden. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).
+Ihr Spielername, Avatar oder Profilbild, Ihre VIP-Stufe, Spieler-ID, Allianz, Machtwert, Ranglisten, Ihr Flughafen auf der Karte und Nachrichten in öffentlichen Chats sind für andere Spieler sichtbar. Gemeldete Nachrichten und zugehörige Aufzeichnungen können zur Prüfung von unserem Team (einschließlich ehrenamtlicher Spieler-Moderatoren, die wir künftig ernennen können) eingesehen werden. Bei einem Servertransfer oder einer Serverzusammenlegung werden Ihre Spieldaten auf den neuen Server übertragen und sind dort für Spieler sichtbar. Bitte teilen Sie im Chat keine persönlichen Daten (Telefon, Adresse, E-Mail usw.).
 
 ## 6. An wen wir Daten weitergeben
 
@@ -177,7 +176,7 @@ Senden Sie Ihre Anfrage mit Ihrer Spieler-ID an **tuncerstudio@gmail.com**. Wir 
 
 ## 12. Konto löschen
 
-Sie können die Kontolöschung im Spiel unter **Einstellungen > Nutzerzentrum > Konto löschen** beantragen oder, ohne das Spiel zu installieren, eine E-Mail mit dem Betreff „Antrag auf Kontolöschung“ und Ihrer Spieler-ID an **tuncerstudio@gmail.com** senden. Nachdem unser Support-Team den Antrag geprüft und bestätigt hat, beginnt eine Wartezeit von 30 Tagen. Nach der Löschung sind Ihr Fortschritt, gekaufte Inhalte und Spielwährungen dauerhaft verloren und können nicht wiederhergestellt werden. Kaufunterlagen können für die gesetzliche Dauer und Sanktionsdaten für die oben genannten Fristen aufbewahrt werden, um wiederholten Missbrauch zu verhindern.
+Sie können die Kontolöschung im Spiel unter **Profil > Konto > Konto löschen** beantragen oder, ohne das Spiel zu installieren, eine E-Mail mit dem Betreff „Antrag auf Kontolöschung“ und Ihrer Spieler-ID an **tuncerstudio@gmail.com** senden. Ihr Konto wird 30 Tage nach Prüfung und Bestätigung des Antrags durch unser Support-Team gelöscht; bis dahin können Sie den Antrag zurückziehen. Nach der Löschung sind Ihr Fortschritt, gekaufte Inhalte und Spielwährungen dauerhaft verloren und können nicht wiederhergestellt werden. Kaufunterlagen können für die gesetzliche Dauer und Sanktionsdaten für die oben genannten Fristen aufbewahrt werden, um wiederholten Missbrauch zu verhindern.
 
 ## 13. Änderungen dieser Erklärung
 

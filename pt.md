@@ -61,7 +61,6 @@ O jogo só pede uma permissão quando você quer usar o recurso que precisa dela
 | --- | --- | --- |
 | Internet e estado da rede | Sempre (sem janela de permissão) | Conectar ao servidor, salvar seu progresso, chat e compras |
 | Fotos e mídia (galeria) | Ao escolher uma foto de perfil | Obter **apenas a foto que você selecionar**. No Android 13 ou superior é usado o seletor de fotos do sistema, então o jogo não vê toda a sua galeria. Em versões mais antigas é solicitada a permissão de leitura de armazenamento/mídia, mas ainda assim só o arquivo escolhido é lido. |
-| Câmera | Somente se você tirar a foto de perfil pela opção "Tirar foto" | Obter a única foto tirada naquele momento. A câmera nunca funciona em segundo plano. |
 | Notificações | Na primeira abertura do jogo (Android 13 ou superior) | Avisar quando seu aeroporto for atacado com o jogo fechado; conclusão de construções/pesquisas, avisos de eventos e chat. Você escolhe quais receber nas configurações do jogo e pode desligar a permissão nas configurações do celular. |
 | ID de publicidade (AD_ID) | Sem janela de permissão própria | Só é lido se você ativar "Medição de anúncios" nas Configurações, para medir quantos jogadores os anúncios externos do jogo trazem. Com a medição desligada, não é lido nem enviado. Você pode redefinir ou excluir seu ID de publicidade nas configurações do Google do celular. |
 | Faturamento do Google Play | Ao fazer uma compra | Pagamento e verificação de compras pelo Google Play |
@@ -72,7 +71,7 @@ O jogo **não acessa sua localização, contatos, microfone, registro de chamada
 
 - **O que é coletado:** apenas a imagem que você escolhe como foto de perfil. Ela é recortada e reduzida no seu aparelho, e as informações ocultas da foto, como localização, modelo do aparelho e data (metadados EXIF), são removidas antes do envio.
 - **Onde é armazenada:** em nossos servidores, vinculada à sua conta.
-- **Quem vê:** sua foto de perfil substitui seu avatar e **fica visível para outros jogadores** no seu perfil, no chat, nas listas da aliança, nos rankings e no mapa. Não envie uma foto que você não queira que outros vejam.
+- **Quem vê:** sua foto fica visível só para você até nossa equipe revisá-la e aprová-la. Depois, ela substitui seu avatar e **fica visível para outros jogadores** no seu perfil, no chat, nas listas da aliança, nos rankings e no mapa. Não envie uma foto que você não queira que outros vejam.
 - **Moderação:** as fotos podem ser revisadas de forma automática e/ou manual pela nossa equipe. Jogadores podem denunciar fotos impróprias. Fotos que violem os Termos de Serviço (ex.: nudez, violência, ódio, rosto ou dados pessoais de outra pessoa) são removidas sem aviso e sua conta pode ser punida.
 - **Por quanto tempo é guardada:** até você trocá-la ou removê-la. Uma foto antiga trocada ou removida é apagada dos nossos servidores em até 30 dias. Uma foto denunciada pode ser mantida até o fim da análise.
 - **Exclusão:** você pode remover sua foto de perfil a qualquer momento e voltar para um dos avatares padrão. Quando sua conta é excluída, sua foto também é.
@@ -126,7 +125,7 @@ Como o Google trata os dados: [Política de Privacidade do Google](https://polic
 
 ## 5. O que outros jogadores podem ver
 
-Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe e por **moderadores voluntários que são jogadores**. Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.
+Seu nome de jogador, avatar ou foto de perfil, nível VIP, ID de jogador, aliança, poder, rankings, seu aeroporto no mapa e mensagens publicadas em chats públicos ficam visíveis para outros jogadores. Mensagens denunciadas e registros relacionados podem ser vistos, para análise, pela nossa equipe (incluindo moderadores voluntários que são jogadores que poderemos autorizar no futuro). Ao transferir de servidor ou quando servidores são fundidos, seus dados de jogo vão para o novo servidor e ficam visíveis para os jogadores de lá. Não compartilhe dados pessoais (telefone, endereço, e-mail etc.) no chat.
 
 ## 6. Com quem compartilhamos dados
 
@@ -177,7 +176,7 @@ Para fazer um pedido, escreva para **tuncerstudio@gmail.com** informando seu ID 
 
 ## 12. Excluir sua conta
 
-Você pode pedir a exclusão da conta no jogo em **Configurações > Central do Usuário > Excluir Conta** ou, sem instalar o jogo, enviando um e-mail para **tuncerstudio@gmail.com** com o assunto "Pedido de exclusão de conta" e seu ID de jogador. Depois que nossa equipe de suporte verificar e aprovar o pedido, começa um período de espera de 30 dias. Quando a conta é excluída, seu progresso, o conteúdo comprado e as moedas do jogo são perdidos permanentemente e não podem ser recuperados. Registros de compra podem ser mantidos pelo prazo legal, e registros de punições pelos prazos acima para evitar abusos repetidos.
+Você pode pedir a exclusão da conta no jogo em **Perfil > Conta > Excluir conta** ou, sem instalar o jogo, enviando um e-mail para **tuncerstudio@gmail.com** com o assunto "Pedido de exclusão de conta" e seu ID de jogador. Sua conta é excluída 30 dias depois que nossa equipe de suporte verificar e aprovar o pedido; até lá, você pode cancelar o pedido. Quando a conta é excluída, seu progresso, o conteúdo comprado e as moedas do jogo são perdidos permanentemente e não podem ser recuperados. Registros de compra podem ser mantidos pelo prazo legal, e registros de punições pelos prazos acima para evitar abusos repetidos.
 
 ## 13. Alterações nesta política
 

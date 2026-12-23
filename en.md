@@ -61,7 +61,6 @@ The game asks for a permission only when you want to use the feature that needs 
 | --- | --- | --- |
 | Internet and network state | Always (no permission prompt) | Connecting to the game server, saving your progress, chat and purchases |
 | Photos and media (gallery) | When you choose a profile picture | Getting **only the photo you select**. On Android 13 and later the system photo picker is used, so the game cannot see your whole gallery. On older Android versions a storage/media read permission is requested, but still only the file you select is read. |
-| Camera | Only if you take a profile picture with the "Take photo" option | Getting the single photo you take at that moment. The camera never runs in the background. |
 | Notifications | When the game first opens (Android 13 and later) | Telling you when your airport is attacked while the game is closed; building/research completion, event and chat notifications. You can choose which notifications you get in the game settings and turn the permission off in your phone settings. |
 | Advertising ID (AD_ID) | No separate permission prompt | Read only if you turn on "Ad measurement" in Settings, to measure how many players the game's external ads bring in. When measurement is off it is not read or sent. You can reset or delete your advertising ID in your phone's Google settings. |
 | Google Play billing | When you make a purchase | Payment and purchase verification through Google Play |
@@ -72,7 +71,7 @@ The game **does not access your location, contacts, microphone, call logs, SMS o
 
 - **What is collected:** Only the single image you choose as your profile picture. The image is cropped and resized on your device, and hidden information inside the photo such as location, device model and capture date (EXIF metadata) is removed before upload.
 - **Where it is stored:** On our servers, linked to your account.
-- **Who can see it:** Your profile picture replaces your avatar and **is visible to other players** on your profile, in chat, in alliance lists, in rankings and on the map. Do not upload a photo you do not want others to see.
+- **Who can see it:** Your photo is visible only to you until our team reviews and approves it. After approval it replaces your avatar and **is visible to other players** on your profile, in chat, in alliance lists, in rankings and on the map. Do not upload a photo you do not want others to see.
 - **Moderation:** Photos may be reviewed automatically and/or manually by our team. Players can report inappropriate photos. Photos that break the Terms of Service (e.g. nudity, violence, hate, someone else's face or personal information) are removed without notice and your account may be sanctioned.
 - **How long it is kept:** Your photo is kept until you change or remove it. An old photo you replaced or removed is deleted from our servers within 30 days. A reported photo may be kept until the review is finished.
 - **Deletion:** You can remove your profile picture at any time and go back to one of the built-in avatars. When your account is deleted, your photo is deleted too.
@@ -126,7 +125,7 @@ How Google processes data: [Google Privacy Policy](https://policies.google.com/p
 
 ## 5. What other players can see
 
-Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team and by **volunteer player moderators**. When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.
+Your player name, avatar or profile picture, VIP level, player ID, alliance, power score, rankings, your airport on the map and messages you post in public chats are visible to other players. Reported messages and related records can be seen for review by our team (including volunteer player moderators we may authorise in the future). When you transfer servers or servers are merged, your game data moves to the new server and is visible to players there. Please do not share personal information (phone, address, email, etc.) in chat.
 
 ## 6. Who we share data with
 
@@ -177,7 +176,7 @@ To make a request, email **tuncerstudio@gmail.com** with your player ID. We will
 
 ## 12. Deleting your account
 
-You can request account deletion in the game under **Settings > User Center > Delete Account**, or without installing the game by emailing **tuncerstudio@gmail.com** with the subject "Account deletion request" and your player ID. After our support team verifies and approves the request, a 30-day waiting period begins. When your account is deleted, your progress, purchased content and in-game currencies are permanently lost and cannot be restored. Purchase records may be kept for the legally required period, and sanction records for the periods above to prevent repeated abuse.
+You can request account deletion in the game under **Profile > Account > Delete account**, or without installing the game by emailing **tuncerstudio@gmail.com** with the subject "Account deletion request" and your player ID. Your account is deleted 30 days after our support team verifies and approves the request; until then you can cancel it. When your account is deleted, your progress, purchased content and in-game currencies are permanently lost and cannot be restored. Purchase records may be kept for the legally required period, and sanction records for the periods above to prevent repeated abuse.
 
 ## 13. Changes to this policy
 

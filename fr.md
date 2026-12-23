@@ -61,7 +61,6 @@ Le jeu demande une autorisation uniquement lorsque vous voulez utiliser la fonct
 | --- | --- | --- |
 | Internet et état du réseau | Toujours (aucune fenêtre d'autorisation) | Connexion au serveur, sauvegarde de la progression, chat et achats |
 | Photos et médias (galerie) | Lorsque vous choisissez une photo de profil | Obtenir **uniquement la photo que vous sélectionnez**. Sous Android 13 et plus, le sélecteur de photos du système est utilisé : le jeu ne voit pas toute votre galerie. Sur les versions plus anciennes, une autorisation de lecture du stockage/des médias est demandée, mais seul le fichier choisi est lu. |
-| Appareil photo | Uniquement si vous prenez votre photo de profil avec l'option « Prendre une photo » | Obtenir la seule photo prise à ce moment-là. L'appareil photo ne fonctionne jamais en arrière-plan. |
 | Notifications | À la première ouverture du jeu (Android 13 et plus) | Vous prévenir lorsque votre aéroport est attaqué alors que le jeu est fermé ; fin de construction/recherche, notifications d'événements et de chat. Vous choisissez lesquelles recevoir dans les paramètres du jeu et pouvez couper l'autorisation dans les paramètres du téléphone. |
 | Identifiant publicitaire (AD_ID) | Pas de fenêtre d'autorisation dédiée | Lu uniquement si vous activez « Mesure publicitaire » dans les Paramètres, pour mesurer combien de joueurs les publicités externes du jeu attirent. Quand la mesure est désactivée, il n'est ni lu ni envoyé. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Google du téléphone. |
 | Facturation Google Play | Lors d'un achat | Paiement et vérification des achats via Google Play |
@@ -72,7 +71,7 @@ Le jeu **n'accède pas à votre position, vos contacts, votre micro, votre journ
 
 - **Ce qui est collecté :** uniquement l'image que vous choisissez comme photo de profil. Elle est recadrée et réduite sur votre appareil, et les informations cachées de la photo, comme la position, le modèle d'appareil et la date (métadonnées EXIF), sont supprimées avant l'envoi.
 - **Où elle est stockée :** sur nos serveurs, liée à votre compte.
-- **Qui la voit :** votre photo de profil remplace votre avatar et **est visible par les autres joueurs** sur votre profil, dans le chat, les listes d'alliance, les classements et sur la carte. N'importez pas une photo que vous ne voulez pas montrer.
+- **Qui la voit :** votre photo n'est visible que par vous jusqu'à ce que notre équipe l'examine et l'approuve. Ensuite, elle remplace votre avatar et **est visible par les autres joueurs** sur votre profil, dans le chat, les listes d'alliance, les classements et sur la carte. N'importez pas une photo que vous ne voulez pas montrer.
 - **Modération :** les photos peuvent être examinées automatiquement et/ou manuellement par notre équipe. Les joueurs peuvent signaler les photos inappropriées. Les photos contraires aux Conditions d'utilisation (p. ex. nudité, violence, haine, visage ou données personnelles d'autrui) sont supprimées sans préavis et votre compte peut être sanctionné.
 - **Durée de conservation :** jusqu'à ce que vous la changiez ou la supprimiez. Une ancienne photo remplacée ou supprimée est effacée de nos serveurs sous 30 jours. Une photo signalée peut être conservée jusqu'à la fin de l'examen.
 - **Suppression :** vous pouvez retirer votre photo de profil à tout moment et revenir à un avatar prédéfini. La suppression de votre compte entraîne celle de votre photo.
@@ -126,7 +125,7 @@ Comment Google traite les données : [Règles de confidentialité de Google](htt
 
 ## 5. Ce que les autres joueurs peuvent voir
 
-Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe et par des **modérateurs bénévoles qui sont des joueurs**. En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.
+Votre nom de joueur, avatar ou photo de profil, niveau VIP, identifiant joueur, alliance, puissance, classements, votre aéroport sur la carte et vos messages dans les chats publics sont visibles par les autres joueurs. Les messages signalés et les journaux associés peuvent être consultés, pour examen, par notre équipe (y compris les modérateurs bénévoles qui sont des joueurs que nous pourrons désigner à l'avenir). En cas de transfert ou de fusion de serveurs, vos données de jeu passent sur le nouveau serveur et y sont visibles. Ne partagez pas d'informations personnelles (téléphone, adresse, e-mail, etc.) dans le chat.
 
 ## 6. Avec qui nous partageons vos données
 
@@ -177,7 +176,7 @@ Pour toute demande, écrivez à **tuncerstudio@gmail.com** en indiquant votre id
 
 ## 12. Supprimer votre compte
 
-Vous pouvez demander la suppression de votre compte dans le jeu via **Paramètres > Centre utilisateur > Supprimer le compte**, ou sans installer le jeu, en envoyant un e-mail à **tuncerstudio@gmail.com** avec l'objet « Demande de suppression de compte » et votre identifiant joueur. Une fois la demande vérifiée et approuvée par notre support, un délai d'attente de 30 jours commence. Après la suppression, votre progression, vos contenus achetés et vos monnaies du jeu sont définitivement perdus et ne peuvent pas être restaurés. Les justificatifs d'achat peuvent être conservés pendant la durée légale et les journaux de sanctions pendant les durées ci-dessus pour éviter la récidive.
+Vous pouvez demander la suppression de votre compte dans le jeu via **Profil > Compte > Supprimer le compte**, ou sans installer le jeu, en envoyant un e-mail à **tuncerstudio@gmail.com** avec l'objet « Demande de suppression de compte » et votre identifiant joueur. Votre compte est supprimé 30 jours après la vérification et l'approbation de la demande par notre support ; d'ici là, vous pouvez l'annuler. Après la suppression, votre progression, vos contenus achetés et vos monnaies du jeu sont définitivement perdus et ne peuvent pas être restaurés. Les justificatifs d'achat peuvent être conservés pendant la durée légale et les journaux de sanctions pendant les durées ci-dessus pour éviter la récidive.
 
 ## 13. Modifications de cette politique
 

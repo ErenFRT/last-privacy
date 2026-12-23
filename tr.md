@@ -61,7 +61,6 @@ Oyun yalnızca bir özelliği kullanmak istediğinizde ilgili izni ister. İzni 
 | --- | --- | --- |
 | İnternet ve ağ durumu | Her zaman (izin penceresi çıkmaz) | Oyun sunucusuna bağlanmak, ilerlemenizi kaydetmek, sohbet ve satın almalar |
 | Fotoğraflar ve medya (galeri) | Profil fotoğrafı seçerken | Yalnızca **sizin seçtiğiniz** fotoğrafı almak. Android 13 ve üzerinde sistemin fotoğraf seçicisi kullanılır; oyun galerinizin tamamını göremez. Eski Android sürümlerinde depolama/medya okuma izni istenir, ancak yine yalnızca seçtiğiniz dosya okunur. |
-| Kamera | Yalnızca profil fotoğrafını "Fotoğraf çek" seçeneğiyle çekmek isterseniz | O an çektiğiniz tek fotoğrafı almak. Kamera arka planda hiçbir zaman çalıştırılmaz. |
 | Bildirimler | Oyun ilk açıldığında (Android 13 ve üzeri) | Oyun kapalıyken havalimanınıza saldırı geldiğini haber vermek; bina/araştırma tamamlanması, etkinlik ve sohbet bildirimleri. Hangi bildirimleri alacağınızı oyun içi ayarlardan seçebilir, izni telefon ayarlarından kapatabilirsiniz. |
 | Reklam kimliği (AD_ID) | Ayrı bir izin penceresi çıkmaz | Yalnızca Ayarlar'da "Reklam ölçümü"nü açarsanız, oyunun dışarıda verdiği reklamların kaç oyuncu getirdiğini ölçmek için okunur. Ölçüm kapalıyken okunmaz ve gönderilmez. Reklam kimliğinizi telefonunuzun Google ayarlarından sıfırlayabilir veya silebilirsiniz. |
 | Google Play faturalandırma | Satın alma yaparken | Google Play üzerinden ödeme ve satın alma doğrulaması |
@@ -72,7 +71,7 @@ Oyun **konumunuza, rehberinize, mikrofonunuza, arama kayıtlarınıza, SMS'lerin
 
 - **Ne alınır:** Yalnızca profil fotoğrafı olarak seçtiğiniz tek görsel. Görsel cihazınızda kırpılır ve küçültülür; yüklenmeden önce fotoğrafın içindeki konum, cihaz modeli, çekim tarihi gibi gizli bilgiler (EXIF meta verileri) silinir.
 - **Nerede saklanır:** Sunucularımızda, hesabınıza bağlı olarak saklanır.
-- **Kimler görür:** Profil fotoğrafınız avatarınızın yerine kullanılır; profilinizde, sohbette, ittifak listelerinde, sıralamalarda ve haritada **diğer oyuncular tarafından görülebilir.** Görmesini istemediğiniz bir fotoğrafı yüklemeyin.
+- **Kimler görür:** Fotoğrafınız ekibimiz inceleyip onaylayana kadar yalnızca size görünür. Onaydan sonra avatarınızın yerine kullanılır; profilinizde, sohbette, ittifak listelerinde, sıralamalarda ve haritada **diğer oyuncular tarafından görülebilir.** Görmesini istemediğiniz bir fotoğrafı yüklemeyin.
 - **Denetim:** Fotoğraflar otomatik ve/veya ekibimiz tarafından manuel olarak incelenebilir. Oyuncular uygunsuz fotoğrafları şikâyet edebilir. Hizmet Şartları'na aykırı (ör. çıplaklık, şiddet, nefret, başkasına ait yüz veya kişisel bilgi) fotoğraflar bildirimsiz kaldırılır ve hesabınıza yaptırım uygulanabilir.
 - **Ne kadar saklanır:** Fotoğrafınız siz değiştirene veya kaldırana kadar saklanır. Değiştirdiğiniz veya kaldırdığınız eski fotoğraf en geç 30 gün içinde sunuculardan silinir. Şikâyet edilen bir fotoğraf inceleme sonuçlanana kadar saklanabilir.
 - **Silme:** Profil fotoğrafınızı istediğiniz an kaldırıp hazır avatarlardan birine dönebilirsiniz. Hesabınız silindiğinde fotoğrafınız da silinir.
@@ -126,7 +125,7 @@ Google'ın verileri nasıl işlediği: [Google Gizlilik Politikası](https://pol
 
 ## 5. Diğer oyuncuların görebildikleri
 
-Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, ekibimizin yanında **gönüllü oyuncu moderatörler** de inceleme amacıyla görebilir. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.
+Oyuncu adınız, avatarınız veya profil fotoğrafınız, VIP seviyeniz, oyuncu kimliğiniz, ittifakınız, güç puanınız, sıralamalarınız, harita üzerindeki havalimanınız ve herkese açık sohbetlere yazdığınız mesajlar diğer oyuncular tarafından görülebilir. Şikâyet edilen mesajlarınızı ve ilgili kayıtları, inceleme amacıyla ekibimiz (ileride yetkilendirebileceğimiz gönüllü oyuncu moderatörler dahil) görebilir. Sunucu transferinde veya birleştirmede oyun verileriniz yeni sunucuya taşınır ve oradaki oyuncular tarafından görülebilir. Sohbete kişisel bilgilerinizi (telefon, adres, e-posta vb.) yazmamanızı öneririz.
 
 ## 6. Verileri kimlerle paylaşırız
 
@@ -177,7 +176,7 @@ Talepleriniz için **tuncerstudio@gmail.com** adresine oyuncu kimliğinizle birl
 
 ## 12. Hesabınızı silme
 
-Hesap silme talebini oyun içinde **Ayarlar > Kullanıcı Merkezi > Hesap Silme** bölümünden veya oyunu yüklemeden, **tuncerstudio@gmail.com** adresine "Hesap silme talebi" konulu ve oyuncu kimliğinizi içeren bir e-posta göndererek iletebilirsiniz. Talep, destek ekibimizce doğrulanıp onaylandıktan sonra 30 günlük bekleme süresi başlar. Hesap silindiğinde ilerlemeniz, satın aldığınız içerikler ve oyun içi para birimleri kalıcı olarak kaybolur ve geri getirilemez. Satın alma kayıtları yasal saklama süresi boyunca, yaptırım kayıtları ise kötüye kullanımın tekrarını önlemek için yukarıdaki sürelerle sınırlı olarak saklanabilir.
+Hesap silme talebini oyun içinde **Profil > Hesap > Hesabı sil** bölümünden veya oyunu yüklemeden, **tuncerstudio@gmail.com** adresine "Hesap silme talebi" konulu ve oyuncu kimliğinizi içeren bir e-posta göndererek iletebilirsiniz. Talep destek ekibimizce doğrulanıp onaylandıktan 30 gün sonra hesabınız silinir; bu süre dolana kadar talebi iptal edebilirsiniz. Hesap silindiğinde ilerlemeniz, satın aldığınız içerikler ve oyun içi para birimleri kalıcı olarak kaybolur ve geri getirilemez. Satın alma kayıtları yasal saklama süresi boyunca, yaptırım kayıtları ise kötüye kullanımın tekrarını önlemek için yukarıdaki sürelerle sınırlı olarak saklanabilir.
 
 ## 13. Bu politikadaki değişiklikler
 
