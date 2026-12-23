@@ -44,7 +44,7 @@ Responsable del tratamiento: **TuncerStudio** — Contacto: **tuncerstudio@gmail
 
 **Correspondencia con soporte**
 
-- Tus solicitudes de soporte en el juego, el número de solicitud, las fotos y vídeos que adjuntes y la información de cuenta, servidor y dispositivo añadida automáticamente.
+- Tus solicitudes de soporte en el juego (mensaje escrito), el número de solicitud y la información de cuenta, servidor y dispositivo añadida automáticamente. Por ahora el formulario de soporte no admite fotos ni vídeos adjuntos.
 - Tu dirección de correo y el contenido de tus mensajes cuando nos escribes por correo.
 
 **Foto de perfil**
@@ -60,7 +60,7 @@ El juego solo pide un permiso cuando quieres usar la función que lo necesita. S
 | Permiso | Cuándo se pide | Para qué se usa |
 | --- | --- | --- |
 | Internet y estado de red | Siempre (sin ventana de permiso) | Conectar con el servidor, guardar tu progreso, chat y compras |
-| Fotos y multimedia (galería) | Al elegir una foto de perfil o adjuntar una foto o vídeo a una solicitud de soporte | Obtener **solo la foto o el vídeo que tú elijas**. En Android 13 y posteriores se usa el selector de fotos del sistema, así que el juego no puede ver toda tu galería. En versiones anteriores se pide permiso de lectura de almacenamiento/multimedia, pero igualmente solo se lee el archivo elegido. |
+| Fotos y multimedia (galería) | Al elegir una foto de perfil | Obtener **solo la foto que tú elijas**. En Android 13 y posteriores se usa el selector de fotos del sistema, así que el juego no puede ver toda tu galería. En versiones anteriores se pide permiso de lectura de almacenamiento/multimedia, pero igualmente solo se lee el archivo elegido. |
 | Cámara | Solo si haces tu foto de perfil con la opción «Hacer foto» | Obtener la única foto que haces en ese momento. La cámara nunca funciona en segundo plano. |
 | Notificaciones | Al abrir el juego por primera vez (Android 13 y posteriores) | Avisarte si atacan tu aeropuerto con el juego cerrado; fin de construcciones/investigaciones, avisos de eventos y chat. Puedes elegir cuáles recibir en los ajustes del juego y desactivar el permiso en los ajustes del teléfono. |
 | ID de publicidad (AD_ID) | Sin ventana de permiso propia | Solo se lee si activas «Medición de anuncios» en Ajustes, para medir cuántos jugadores atraen los anuncios externos del juego. Con la medición desactivada no se lee ni se envía. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Google del teléfono. |
@@ -77,8 +77,6 @@ El juego **no accede a tu ubicación, contactos, micrófono, registro de llamada
 - **Cuánto tiempo se guarda:** Hasta que la cambies o la elimines. Una foto antigua sustituida o eliminada se borra de nuestros servidores en un plazo de 30 días. Una foto denunciada puede conservarse hasta que termine la revisión.
 - **Eliminación:** Puedes quitar tu foto de perfil cuando quieras y volver a uno de los avatares predeterminados. Al borrar tu cuenta, tu foto también se borra.
 - **Ningún otro uso:** No usamos tu foto para reconocimiento facial, publicidad ni entrenamiento de IA, y no la vendemos.
-
-**Las fotos y vídeos adjuntos a solicitudes de soporte** solo los ve nuestro equipo de soporte para resolver tu solicitud, nunca se muestran a otros jugadores y se guardan hasta 1 año después de cerrar la solicitud.
 
 ## 3. Servicios de Firebase (Google)
 
@@ -154,7 +152,7 @@ Nuestros servidores de juego están en la Unión Europea (Alemania). Para los ju
 - Los registros de compras y facturación se conservan el tiempo que exija la ley.
 - Los mensajes del chat del servidor y de alianza se guardan 30 días, y los privados 90 días. Los mensajes denunciados no se borran hasta que termine la revisión.
 - Foto de perfil: hasta que la cambies o la elimines; una foto antigua se borra en un plazo de 30 días.
-- Las solicitudes de soporte y sus adjuntos se guardan hasta 1 año después de cerrarse.
+- Las solicitudes de soporte se guardan hasta 1 año después de cerrarse.
 - Los registros de denuncias y sanciones se guardan hasta 1 año para evitar abusos repetidos.
 - Los registros técnicos y de seguridad se guardan hasta 90 días.
 - Token de notificaciones: hasta que cierres sesión, desinstales el juego o se elimine tu cuenta; los tokens no válidos se borran.

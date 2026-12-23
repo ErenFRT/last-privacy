@@ -44,7 +44,7 @@ Controlador dos dados: **TuncerStudio** — Contato: **tuncerstudio@gmail.com**
 
 **Contato com o suporte**
 
-- Seus pedidos de suporte no jogo, o número do pedido, as fotos e vídeos que você anexar e as informações de conta, servidor e aparelho adicionadas automaticamente.
+- Seus pedidos de suporte no jogo (mensagem escrita), o número do pedido e as informações de conta, servidor e aparelho adicionadas automaticamente. No momento, o formulário de suporte não aceita fotos ou vídeos anexados.
 - Seu e-mail e o conteúdo das suas mensagens quando você nos escreve por e-mail.
 
 **Foto de perfil**
@@ -60,7 +60,7 @@ O jogo só pede uma permissão quando você quer usar o recurso que precisa dela
 | Permissão | Quando é solicitada | Para que é usada |
 | --- | --- | --- |
 | Internet e estado da rede | Sempre (sem janela de permissão) | Conectar ao servidor, salvar seu progresso, chat e compras |
-| Fotos e mídia (galeria) | Ao escolher uma foto de perfil ou anexar foto ou vídeo a um pedido de suporte | Obter **apenas a foto ou o vídeo que você selecionar**. No Android 13 ou superior é usado o seletor de fotos do sistema, então o jogo não vê toda a sua galeria. Em versões mais antigas é solicitada a permissão de leitura de armazenamento/mídia, mas ainda assim só o arquivo escolhido é lido. |
+| Fotos e mídia (galeria) | Ao escolher uma foto de perfil | Obter **apenas a foto que você selecionar**. No Android 13 ou superior é usado o seletor de fotos do sistema, então o jogo não vê toda a sua galeria. Em versões mais antigas é solicitada a permissão de leitura de armazenamento/mídia, mas ainda assim só o arquivo escolhido é lido. |
 | Câmera | Somente se você tirar a foto de perfil pela opção "Tirar foto" | Obter a única foto tirada naquele momento. A câmera nunca funciona em segundo plano. |
 | Notificações | Na primeira abertura do jogo (Android 13 ou superior) | Avisar quando seu aeroporto for atacado com o jogo fechado; conclusão de construções/pesquisas, avisos de eventos e chat. Você escolhe quais receber nas configurações do jogo e pode desligar a permissão nas configurações do celular. |
 | ID de publicidade (AD_ID) | Sem janela de permissão própria | Só é lido se você ativar "Medição de anúncios" nas Configurações, para medir quantos jogadores os anúncios externos do jogo trazem. Com a medição desligada, não é lido nem enviado. Você pode redefinir ou excluir seu ID de publicidade nas configurações do Google do celular. |
@@ -77,8 +77,6 @@ O jogo **não acessa sua localização, contatos, microfone, registro de chamada
 - **Por quanto tempo é guardada:** até você trocá-la ou removê-la. Uma foto antiga trocada ou removida é apagada dos nossos servidores em até 30 dias. Uma foto denunciada pode ser mantida até o fim da análise.
 - **Exclusão:** você pode remover sua foto de perfil a qualquer momento e voltar para um dos avatares padrão. Quando sua conta é excluída, sua foto também é.
 - **Nenhum outro uso:** não usamos sua foto para reconhecimento facial, publicidade ou treinamento de IA, e não a vendemos.
-
-**Fotos e vídeos anexados a pedidos de suporte** são vistos apenas pela nossa equipe de suporte para resolver seu pedido, nunca são mostrados a outros jogadores e são guardados por até 1 ano após o encerramento do pedido.
 
 ## 3. Serviços Firebase (Google)
 
@@ -154,7 +152,7 @@ Nossos servidores de jogo ficam na União Europeia (Alemanha). Para jogadores na
 - Registros de compra e faturamento são mantidos pelo prazo exigido por lei.
 - Mensagens do chat do servidor e da aliança são mantidas por 30 dias, e mensagens privadas por 90 dias. Mensagens denunciadas não são apagadas até o fim da análise.
 - Foto de perfil: até você trocá-la ou removê-la; uma foto antiga é apagada em até 30 dias.
-- Pedidos de suporte e anexos são mantidos por até 1 ano após o encerramento.
+- Pedidos de suporte são mantidos por até 1 ano após o encerramento.
 - Registros de denúncias e punições são mantidos por até 1 ano para evitar abusos repetidos.
 - Registros técnicos e de segurança são mantidos por até 90 dias.
 - Token de notificação: até você sair da conta, desinstalar o jogo ou ter a conta excluída; tokens inválidos são apagados.

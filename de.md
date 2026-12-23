@@ -44,7 +44,7 @@ Verantwortlicher: **TuncerStudio** — Kontakt: **tuncerstudio@gmail.com**
 
 **Support-Korrespondenz**
 
-- Ihre Support-Anfragen im Spiel, die Ticketnummer, angehängte Fotos und Videos sowie automatisch hinzugefügte Konto-, Server- und Geräteinformationen.
+- Ihre Support-Anfragen im Spiel (Textnachricht), die Ticketnummer sowie automatisch hinzugefügte Konto-, Server- und Geräteinformationen. Das Support-Formular nimmt derzeit keine Foto- oder Videoanhänge an.
 - Ihre E-Mail-Adresse und der Inhalt Ihrer Nachrichten, wenn Sie uns per E-Mail schreiben.
 
 **Profilbild**
@@ -60,7 +60,7 @@ Das Spiel fragt eine Berechtigung nur dann an, wenn Sie die Funktion nutzen möc
 | Berechtigung | Wann sie angefragt wird | Wofür sie verwendet wird |
 | --- | --- | --- |
 | Internet und Netzwerkstatus | Immer (keine Abfrage) | Verbindung zum Spielserver, Speichern des Fortschritts, Chat und Käufe |
-| Fotos und Medien (Galerie) | Wenn Sie ein Profilbild auswählen oder einer Support-Anfrage ein Foto oder Video anhängen | Nur das **von Ihnen ausgewählte** Foto oder Video erhalten. Ab Android 13 wird die Fotoauswahl des Systems verwendet; das Spiel sieht Ihre Galerie nicht vollständig. Bei älteren Android-Versionen wird eine Speicher-/Medien-Leseberechtigung angefragt, gelesen wird aber nur die ausgewählte Datei. |
+| Fotos und Medien (Galerie) | Wenn Sie ein Profilbild auswählen | Nur das **von Ihnen ausgewählte** Foto erhalten. Ab Android 13 wird die Fotoauswahl des Systems verwendet; das Spiel sieht Ihre Galerie nicht vollständig. Bei älteren Android-Versionen wird eine Speicher-/Medien-Leseberechtigung angefragt, gelesen wird aber nur die ausgewählte Datei. |
 | Kamera | Nur wenn Sie ein Profilbild mit „Foto aufnehmen“ erstellen | Das eine Foto erhalten, das Sie in dem Moment aufnehmen. Die Kamera läuft nie im Hintergrund. |
 | Benachrichtigungen | Beim ersten Start des Spiels (ab Android 13) | Sie benachrichtigen, wenn Ihr Flughafen angegriffen wird, während das Spiel geschlossen ist; Abschluss von Bau/Forschung, Event- und Chat-Benachrichtigungen. Welche Sie erhalten, wählen Sie in den Spieleinstellungen; die Berechtigung können Sie in den Telefoneinstellungen abschalten. |
 | Werbe-ID (AD_ID) | Keine eigene Abfrage | Wird nur gelesen, wenn Sie in den Einstellungen „Werbemessung“ einschalten, um zu messen, wie viele Spieler die externe Werbung für das Spiel bringt. Ist die Messung aus, wird sie weder gelesen noch gesendet. Sie können Ihre Werbe-ID in den Google-Einstellungen Ihres Telefons zurücksetzen oder löschen. |
@@ -77,8 +77,6 @@ Das Spiel **greift nicht auf Ihren Standort, Ihre Kontakte, Ihr Mikrofon, Anrufp
 - **Speicherdauer:** Ihr Foto wird gespeichert, bis Sie es ändern oder entfernen. Ein ersetztes oder entferntes Foto wird innerhalb von 30 Tagen von unseren Servern gelöscht. Ein gemeldetes Foto kann bis zum Abschluss der Prüfung aufbewahrt werden.
 - **Löschung:** Sie können Ihr Profilbild jederzeit entfernen und zu einem der vorgegebenen Avatare zurückkehren. Bei Löschung Ihres Kontos wird auch Ihr Foto gelöscht.
 - **Keine andere Nutzung:** Wir verwenden Ihr Foto nicht für Gesichtserkennung, Werbung oder KI-Training und verkaufen es nicht.
-
-**Fotos und Videos in Support-Anfragen** sieht nur unser Support-Team zur Lösung Ihrer Anfrage; sie werden anderen Spielern nie gezeigt und bis zu 1 Jahr nach Abschluss des Tickets gespeichert.
 
 ## 3. Firebase-Dienste (Google)
 
@@ -154,7 +152,7 @@ Unsere Spielserver befinden sich in der Europäischen Union (Deutschland). Für 
 - Kauf- und Rechnungsunterlagen werden für die gesetzlich vorgeschriebene Dauer aufbewahrt.
 - Server- und Allianzchat-Nachrichten werden 30 Tage, Privatnachrichten 90 Tage gespeichert. Gemeldete Nachrichten werden bis zum Abschluss der Prüfung nicht gelöscht.
 - Profilbild: bis Sie es ändern oder entfernen; ein altes Foto wird innerhalb von 30 Tagen gelöscht.
-- Support-Anfragen und Anhänge werden bis zu 1 Jahr nach Abschluss des Tickets gespeichert.
+- Support-Anfragen werden bis zu 1 Jahr nach Abschluss des Tickets gespeichert.
 - Meldungs- und Sanktionsdaten werden bis zu 1 Jahr gespeichert, um wiederholten Missbrauch zu verhindern.
 - Technische und Sicherheitsprotokolle werden bis zu 90 Tage gespeichert.
 - Benachrichtigungstoken: bis Sie sich abmelden, das Spiel deinstallieren oder Ihr Konto gelöscht wird; ungültige Tokens werden gelöscht.

@@ -44,7 +44,7 @@ Data controller: **TuncerStudio** — Contact: **tuncerstudio@gmail.com**
 
 **Support correspondence**
 
-- Your in-game support tickets, ticket number, the photos and videos you attach, and the account, server and device information added to the ticket automatically.
+- Your in-game support tickets (written message), ticket number, and the account, server and device information added to the ticket automatically. The support form currently does not accept photo or video attachments.
 - Your email address and the content of your messages when you email us.
 
 **Profile picture**
@@ -60,7 +60,7 @@ The game asks for a permission only when you want to use the feature that needs 
 | Permission | When it is requested | What it is used for |
 | --- | --- | --- |
 | Internet and network state | Always (no permission prompt) | Connecting to the game server, saving your progress, chat and purchases |
-| Photos and media (gallery) | When you choose a profile picture or attach a photo or video to a support ticket | Getting **only the photo or video you select**. On Android 13 and later the system photo picker is used, so the game cannot see your whole gallery. On older Android versions a storage/media read permission is requested, but still only the file you select is read. |
+| Photos and media (gallery) | When you choose a profile picture | Getting **only the photo you select**. On Android 13 and later the system photo picker is used, so the game cannot see your whole gallery. On older Android versions a storage/media read permission is requested, but still only the file you select is read. |
 | Camera | Only if you take a profile picture with the "Take photo" option | Getting the single photo you take at that moment. The camera never runs in the background. |
 | Notifications | When the game first opens (Android 13 and later) | Telling you when your airport is attacked while the game is closed; building/research completion, event and chat notifications. You can choose which notifications you get in the game settings and turn the permission off in your phone settings. |
 | Advertising ID (AD_ID) | No separate permission prompt | Read only if you turn on "Ad measurement" in Settings, to measure how many players the game's external ads bring in. When measurement is off it is not read or sent. You can reset or delete your advertising ID in your phone's Google settings. |
@@ -77,8 +77,6 @@ The game **does not access your location, contacts, microphone, call logs, SMS o
 - **How long it is kept:** Your photo is kept until you change or remove it. An old photo you replaced or removed is deleted from our servers within 30 days. A reported photo may be kept until the review is finished.
 - **Deletion:** You can remove your profile picture at any time and go back to one of the built-in avatars. When your account is deleted, your photo is deleted too.
 - **No other use:** We do not use your photo for face recognition, advertising or AI training, and we do not sell it.
-
-**Photos and videos attached to support tickets** are seen only by our support team to resolve your ticket, are never shown to other players, and are kept for up to 1 year after the ticket is closed.
 
 ## 3. Firebase (Google) services
 
@@ -154,7 +152,7 @@ Our game servers are located in the European Union (Germany). For players in Tü
 - Purchase and billing records are kept for the period required by law.
 - Server and alliance chat messages are kept for 30 days, private messages for 90 days. Reported messages are not deleted until the review is finished.
 - Profile picture: until you change or remove it; an old photo is deleted within 30 days.
-- Support tickets and their attachments are kept for up to 1 year after the ticket is closed.
+- Support tickets are kept for up to 1 year after the ticket is closed.
 - Report and sanction records are kept for up to 1 year to prevent repeated abuse.
 - Technical and security logs are kept for up to 90 days.
 - Notification token: until you log out, uninstall the game or your account is deleted; invalid tokens are deleted.

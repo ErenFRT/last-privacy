@@ -44,7 +44,7 @@ Veri sorumlusu: **TuncerStudio** — İletişim: **tuncerstudio@gmail.com**
 
 **Destek yazışmaları**
 
-- Oyun içi destek talepleriniz, talep numarası, eklediğiniz fotoğraf ve videolar ile talebe otomatik eklenen hesap, sunucu ve cihaz bilgileri.
+- Oyun içi destek talepleriniz (yazılı mesaj), talep numarası ve talebe otomatik eklenen hesap, sunucu ve cihaz bilgileri. Destek formu şu anda fotoğraf veya video eki kabul etmez.
 - Bize e-posta ile yazdığınızda e-posta adresiniz ve yazışmanın içeriği.
 
 **Profil fotoğrafı**
@@ -60,7 +60,7 @@ Oyun yalnızca bir özelliği kullanmak istediğinizde ilgili izni ister. İzni 
 | İzin | Ne zaman istenir | Ne için kullanılır |
 | --- | --- | --- |
 | İnternet ve ağ durumu | Her zaman (izin penceresi çıkmaz) | Oyun sunucusuna bağlanmak, ilerlemenizi kaydetmek, sohbet ve satın almalar |
-| Fotoğraflar ve medya (galeri) | Profil fotoğrafı seçerken veya destek talebine fotoğraf ya da video eklerken | Yalnızca **sizin seçtiğiniz** fotoğrafı veya videoyu almak. Android 13 ve üzerinde sistemin fotoğraf seçicisi kullanılır; oyun galerinizin tamamını göremez. Eski Android sürümlerinde depolama/medya okuma izni istenir, ancak yine yalnızca seçtiğiniz dosya okunur. |
+| Fotoğraflar ve medya (galeri) | Profil fotoğrafı seçerken | Yalnızca **sizin seçtiğiniz** fotoğrafı almak. Android 13 ve üzerinde sistemin fotoğraf seçicisi kullanılır; oyun galerinizin tamamını göremez. Eski Android sürümlerinde depolama/medya okuma izni istenir, ancak yine yalnızca seçtiğiniz dosya okunur. |
 | Kamera | Yalnızca profil fotoğrafını "Fotoğraf çek" seçeneğiyle çekmek isterseniz | O an çektiğiniz tek fotoğrafı almak. Kamera arka planda hiçbir zaman çalıştırılmaz. |
 | Bildirimler | Oyun ilk açıldığında (Android 13 ve üzeri) | Oyun kapalıyken havalimanınıza saldırı geldiğini haber vermek; bina/araştırma tamamlanması, etkinlik ve sohbet bildirimleri. Hangi bildirimleri alacağınızı oyun içi ayarlardan seçebilir, izni telefon ayarlarından kapatabilirsiniz. |
 | Reklam kimliği (AD_ID) | Ayrı bir izin penceresi çıkmaz | Yalnızca Ayarlar'da "Reklam ölçümü"nü açarsanız, oyunun dışarıda verdiği reklamların kaç oyuncu getirdiğini ölçmek için okunur. Ölçüm kapalıyken okunmaz ve gönderilmez. Reklam kimliğinizi telefonunuzun Google ayarlarından sıfırlayabilir veya silebilirsiniz. |
@@ -77,8 +77,6 @@ Oyun **konumunuza, rehberinize, mikrofonunuza, arama kayıtlarınıza, SMS'lerin
 - **Ne kadar saklanır:** Fotoğrafınız siz değiştirene veya kaldırana kadar saklanır. Değiştirdiğiniz veya kaldırdığınız eski fotoğraf en geç 30 gün içinde sunuculardan silinir. Şikâyet edilen bir fotoğraf inceleme sonuçlanana kadar saklanabilir.
 - **Silme:** Profil fotoğrafınızı istediğiniz an kaldırıp hazır avatarlardan birine dönebilirsiniz. Hesabınız silindiğinde fotoğrafınız da silinir.
 - **Başka amaçla kullanılmaz:** Fotoğrafınızı yüz tanıma, reklam veya yapay zekâ eğitimi için kullanmayız ve satmayız.
-
-**Destek taleplerine eklenen fotoğraf ve videolar** yalnızca talebinizi çözmek için destek ekibimiz tarafından görülür, diğer oyunculara gösterilmez ve talep kapandıktan sonra en fazla 1 yıl saklanır.
 
 ## 3. Firebase (Google) hizmetleri
 
@@ -154,7 +152,7 @@ Oyun sunucularımız Avrupa Birliği'nde (Almanya) bulunur. Türkiye'deki oyuncu
 - Satın alma ve fatura kayıtları ilgili mevzuatın öngördüğü süre boyunca saklanır.
 - Sunucu ve ittifak sohbeti mesajları 30 gün, özel mesajlar 90 gün saklanır. Şikâyet edilen mesajlar inceleme sonuçlanana kadar silinmez.
 - Profil fotoğrafı siz değiştirene veya kaldırana kadar; eski fotoğraf en geç 30 gün içinde silinir.
-- Destek talepleri ve ekleri, talep kapandıktan sonra en fazla 1 yıl saklanır.
+- Destek talepleri, talep kapandıktan sonra en fazla 1 yıl saklanır.
 - Şikâyet ve yaptırım kayıtları, kötüye kullanımın tekrarını önlemek için en fazla 1 yıl saklanır.
 - Teknik ve güvenlik kayıtları en fazla 90 gün saklanır.
 - Bildirim belirteci: oturumu kapatana, oyunu silene veya hesabınız silinene kadar; geçersiz belirteçler silinir.

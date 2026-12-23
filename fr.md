@@ -44,7 +44,7 @@ Responsable du traitement : **TuncerStudio** — Contact : **tuncerstudio@gmail.
 
 **Échanges avec le support**
 
-- Vos demandes de support dans le jeu, le numéro de ticket, les photos et vidéos jointes et les informations de compte, de serveur et d'appareil ajoutées automatiquement.
+- Vos demandes de support dans le jeu (message écrit), le numéro de ticket et les informations de compte, de serveur et d'appareil ajoutées automatiquement. Le formulaire de support n'accepte pour l'instant ni photo ni vidéo en pièce jointe.
 - Votre adresse e-mail et le contenu de vos messages lorsque vous nous écrivez par e-mail.
 
 **Photo de profil**
@@ -60,7 +60,7 @@ Le jeu demande une autorisation uniquement lorsque vous voulez utiliser la fonct
 | Autorisation | Quand elle est demandée | À quoi elle sert |
 | --- | --- | --- |
 | Internet et état du réseau | Toujours (aucune fenêtre d'autorisation) | Connexion au serveur, sauvegarde de la progression, chat et achats |
-| Photos et médias (galerie) | Lorsque vous choisissez une photo de profil ou joignez une photo ou vidéo à une demande de support | Obtenir **uniquement la photo ou la vidéo que vous sélectionnez**. Sous Android 13 et plus, le sélecteur de photos du système est utilisé : le jeu ne voit pas toute votre galerie. Sur les versions plus anciennes, une autorisation de lecture du stockage/des médias est demandée, mais seul le fichier choisi est lu. |
+| Photos et médias (galerie) | Lorsque vous choisissez une photo de profil | Obtenir **uniquement la photo que vous sélectionnez**. Sous Android 13 et plus, le sélecteur de photos du système est utilisé : le jeu ne voit pas toute votre galerie. Sur les versions plus anciennes, une autorisation de lecture du stockage/des médias est demandée, mais seul le fichier choisi est lu. |
 | Appareil photo | Uniquement si vous prenez votre photo de profil avec l'option « Prendre une photo » | Obtenir la seule photo prise à ce moment-là. L'appareil photo ne fonctionne jamais en arrière-plan. |
 | Notifications | À la première ouverture du jeu (Android 13 et plus) | Vous prévenir lorsque votre aéroport est attaqué alors que le jeu est fermé ; fin de construction/recherche, notifications d'événements et de chat. Vous choisissez lesquelles recevoir dans les paramètres du jeu et pouvez couper l'autorisation dans les paramètres du téléphone. |
 | Identifiant publicitaire (AD_ID) | Pas de fenêtre d'autorisation dédiée | Lu uniquement si vous activez « Mesure publicitaire » dans les Paramètres, pour mesurer combien de joueurs les publicités externes du jeu attirent. Quand la mesure est désactivée, il n'est ni lu ni envoyé. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Google du téléphone. |
@@ -77,8 +77,6 @@ Le jeu **n'accède pas à votre position, vos contacts, votre micro, votre journ
 - **Durée de conservation :** jusqu'à ce que vous la changiez ou la supprimiez. Une ancienne photo remplacée ou supprimée est effacée de nos serveurs sous 30 jours. Une photo signalée peut être conservée jusqu'à la fin de l'examen.
 - **Suppression :** vous pouvez retirer votre photo de profil à tout moment et revenir à un avatar prédéfini. La suppression de votre compte entraîne celle de votre photo.
 - **Aucun autre usage :** nous n'utilisons pas votre photo pour la reconnaissance faciale, la publicité ou l'entraînement d'IA, et nous ne la vendons pas.
-
-**Les photos et vidéos jointes aux demandes de support** ne sont vues que par notre équipe de support pour traiter votre demande, ne sont jamais montrées aux autres joueurs et sont conservées jusqu'à 1 an après la clôture du ticket.
 
 ## 3. Services Firebase (Google)
 
@@ -154,7 +152,7 @@ Nos serveurs de jeu se trouvent dans l'Union européenne (Allemagne). Pour les j
 - Les justificatifs d'achat et de facturation sont conservés pendant la durée légale.
 - Les messages du chat de serveur et d'alliance sont conservés 30 jours, les messages privés 90 jours. Les messages signalés ne sont pas supprimés avant la fin de l'examen.
 - Photo de profil : jusqu'à ce que vous la changiez ou la supprimiez ; une ancienne photo est effacée sous 30 jours.
-- Les demandes de support et pièces jointes sont conservées jusqu'à 1 an après la clôture du ticket.
+- Les demandes de support sont conservées jusqu'à 1 an après la clôture du ticket.
 - Les journaux de signalements et de sanctions sont conservés jusqu'à 1 an pour éviter la récidive.
 - Les journaux techniques et de sécurité sont conservés jusqu'à 90 jours.
 - Jeton de notification : jusqu'à votre déconnexion, la désinstallation du jeu ou la suppression de votre compte ; les jetons invalides sont supprimés.
